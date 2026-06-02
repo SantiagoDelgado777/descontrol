@@ -1,0 +1,182 @@
+[gd_scene load_steps=13 format=3 uid="uid://b6fn8cj2bt0bw"]
+
+[ext_resource type="Theme" path="res://Resource/assets/settings/theme.tres" id="1_l48gv"]
+[ext_resource type="Script" path="res://Resource/scripts/menu.gd" id="2_ecwwl"]
+[ext_resource type="Shader" path="res://Resource/assets/shaders/crt_shader.gdshader" id="3_kk3ma"]
+[ext_resource type="Texture2D" path="res://Resource/assets/images/2D/windowsxp.png" id="4_nrnbx"]
+[ext_resource type="AudioStream" path="res://Resource/assets/Sounds/Lo Sideral - Lo Sideräl.mp3" id="5_iqepy"]
+[ext_resource type="AudioStream" path="res://Resource/assets/Sounds/ps2.wav" id="6_h1wq0"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_muljo"]
+shader = ExtResource("3_kk3ma")
+
+[sub_resource type="Theme" id="Theme_tevba"]
+
+[sub_resource type="Animation" id="Animation_f8of5"]
+resource_name = "fade_in"
+
+[sub_resource type="Animation" id="Animation_tevba"]
+resource_name = "fade_out"
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_5llae"]
+_data = {
+&"fade_in": SubResource("Animation_f8of5"),
+&"fade_out": SubResource("Animation_tevba")
+}
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_wrhee"]
+
+[node name="Menu" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("1_l48gv")
+script = ExtResource("2_ecwwl")
+
+[node name="ColorRect2" type="ColorRect" parent="."]
+material = SubResource("ShaderMaterial_muljo")
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="BG" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -333.0
+offset_top = -323.0
+offset_right = 317.0
+offset_bottom = 320.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("4_nrnbx")
+
+[node name="MarginContainer" type="MarginContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Main" type="VBoxContainer" parent="MarginContainer"]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+
+[node name="Title" type="VBoxContainer" parent="MarginContainer/Main"]
+layout_mode = 2
+
+[node name="Shot2" type="AudioStreamPlayer" parent="MarginContainer/Main/Title"]
+
+[node name="Title" type="Label" parent="MarginContainer/Main/Title"]
+layout_mode = 2
+theme = SubResource("Theme_tevba")
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 40
+text = "
+WINDOW OF DEAD"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Title2" type="Label" parent="MarginContainer/Main/Title"]
+layout_mode = 2
+text = "Menu"
+
+[node name="Start" type="Button" parent="MarginContainer/Main/Title"]
+visible = false
+layout_mode = 2
+text = "Shooter 3D"
+
+[node name="2D" type="Button" parent="MarginContainer/Main/Title"]
+visible = false
+layout_mode = 2
+text = "PLAY
+"
+
+[node name="mapgene" type="Button" parent="MarginContainer/Main/Title"]
+visible = false
+layout_mode = 2
+text = "mapgenerador"
+
+[node name="Button" type="Button" parent="MarginContainer/Main/Title"]
+visible = false
+layout_mode = 2
+text = "parkur2"
+
+[node name="MAP1" type="Button" parent="MarginContainer/Main/Title"]
+layout_mode = 2
+text = "START"
+
+[node name="Exit" type="Button" parent="MarginContainer/Main/Title"]
+layout_mode = 2
+text = "EXIT"
+
+[node name="Buttoms" type="HBoxContainer" parent="MarginContainer/Main"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="MarginContainer/Main"]
+layout_mode = 2
+text = "version"
+
+[node name="Label3" type="Label" parent="MarginContainer/Main"]
+layout_mode = 2
+text = "0.0026"
+
+[node name="Fade" type="ColorRect" parent="."]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 1)
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="Fade"]
+libraries = {
+&"": SubResource("AnimationLibrary_5llae")
+}
+next/fade_in = &"fade_in"
+
+[node name="ColorRect" type="ColorRect" parent="."]
+visible = false
+material = SubResource("CanvasItemMaterial_wrhee")
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+color = Color(0, 0, 0, 1)
+
+[node name="Settings" type="Node" parent="."]
+
+[node name="Sounds" type="Node" parent="Settings"]
+
+[node name="StartSound" type="AudioStreamPlayer2D" parent="Settings/Sounds"]
+stream = ExtResource("5_iqepy")
+volume_db = -10.0
+
+[node name="Menu1" type="AudioStreamPlayer2D" parent="Settings/Sounds"]
+stream = ExtResource("6_h1wq0")
+
+[connection signal="mouse_entered" from="MarginContainer/Main/Title/Title" to="." method="_on_title_mouse_entered"]
+[connection signal="mouse_entered" from="MarginContainer/Main/Title/Start" to="." method="_on_start_mouse_entered"]
+[connection signal="pressed" from="MarginContainer/Main/Title/Start" to="." method="_on_start_pressed"]
+[connection signal="mouse_entered" from="MarginContainer/Main/Title/2D" to="." method="_on_d_mouse_entered"]
+[connection signal="pressed" from="MarginContainer/Main/Title/2D" to="." method="_on_d_pressed"]
+[connection signal="pressed" from="MarginContainer/Main/Title/mapgene" to="." method="_on_mapgene_pressed"]
+[connection signal="pressed" from="MarginContainer/Main/Title/Button" to="." method="_on_button_pressed"]
+[connection signal="pressed" from="MarginContainer/Main/Title/MAP1" to="." method="_on_map_1_pressed"]
+[connection signal="mouse_entered" from="MarginContainer/Main/Title/Exit" to="." method="_on_exit_mouse_entered"]
+[connection signal="pressed" from="MarginContainer/Main/Title/Exit" to="." method="_on_exit_pressed"]
+[connection signal="animation_finished" from="Fade/AnimationPlayer" to="." method="_on_animation_player_animation_finished"]

@@ -1,0 +1,12 @@
+{
+"classname" "worldspawn"
+// Cubo con texturas visibles (common/caulk es invisible, mejor usar una textura real)
+{
+( 0 0 0 ) ( 512 0 0 ) ( 0 512 0 ) common/floor [ 1 0 0 0 ] [ 0 1 0 0 ] 0 1 1
+( 0 0 128 ) ( 512 0 128 ) ( 0 512 128 ) common/floor [ 1 0 0 0 ] [ 0 1 0 0 ] 0 1 1
+( 0 0 0 ) ( 0 0 128 ) ( 0 512 0 ) common/wall [ 0 1 0 0 ] [ 0 0 1 0 ] 0 1 1
+( 512 0 0 ) ( 512 0 128 ) ( 512 512 0 ) common/wall [ 0 1 0 0 ] [ 0 0 1 0 ] 0 1 1
+( 0 0 0 ) ( 512 0 0 ) ( 0 0 128 ) common/wall [ 1 0 0 0 ] [ 0 0 1 0 ] 0 1 1
+( 0 512 0 ) ( 512 512 0 ) ( 0 512 128 ) common/wall [ 1 0 0 0 ] [ 0 0 1 0 ] 0 1 1
+}
+}

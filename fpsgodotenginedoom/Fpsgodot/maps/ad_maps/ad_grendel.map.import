@@ -1,0 +1,14 @@
+[remap]
+
+importer="func_godot.map"
+type="Resource"
+uid="uid://cfl4f12g8mtcy"
+path="res://.godot/imported/ad_grendel.map-4c6dfe733c7c64cae093157b4160e8e3.tres"
+
+[deps]
+
+source_file="res://maps/ad_maps/ad_grendel.map"
+dest_files=["res://.godot/imported/ad_grendel.map-4c6dfe733c7c64cae093157b4160e8e3.tres"]
+
+[params]
+

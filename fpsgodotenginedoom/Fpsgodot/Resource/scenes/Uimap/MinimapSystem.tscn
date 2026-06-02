@@ -1,0 +1,30 @@
+[gd_scene load_steps=4 format=3 uid="uid://bjv4gm5ifpb10"]
+
+[ext_resource type="Script" uid="uid://c54xc1mgbssj4" path="res://Resource/scripts/uimap/MinimapSystem.gd" id="1_qw6py"]
+[ext_resource type="Texture2D" uid="uid://n84nqrqrl0b3" path="res://icon.svg" id="2_i1dfs"]
+[ext_resource type="Texture2D" uid="uid://bf06ou2sug04d" path="res://Resource/assets/uimap/uimapplayer.png" id="2_jo6vm"]
+
+[node name="MinimapSystem" type="CanvasLayer"]
+script = ExtResource("1_qw6py")
+
+[node name="MinimapContainer" type="Panel" parent="."]
+offset_left = 6.0
+offset_top = 7.0
+offset_right = 134.0
+offset_bottom = 133.0
+
+[node name="MapBackground" type="TextureRect" parent="MinimapContainer"]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+texture = ExtResource("2_i1dfs")
+
+[node name="PlayerMarker" type="TextureRect" parent="MinimapContainer"]
+layout_mode = 0
+offset_left = 55.0
+offset_top = 53.0
+offset_right = 71.0
+offset_bottom = 69.0
+texture = ExtResource("2_jo6vm")
+
+[node name="EnemyMarkers" type="Node2D" parent="MinimapContainer"]

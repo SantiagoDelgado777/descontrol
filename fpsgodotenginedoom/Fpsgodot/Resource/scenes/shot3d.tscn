@@ -1,0 +1,25 @@
+[gd_scene load_steps=4 format=3 uid="uid://d3vhala4hehgl"]
+
+[ext_resource type="Script" uid="uid://fqnsd5oeswhn" path="res://bullet3d.gd" id="1_86qsh"]
+[ext_resource type="Texture2D" uid="uid://gv0wf4cdmprj" path="res://Resource/assets/images/bulletlaser.png" id="2_xphfo"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_omgvl"]
+size = Vector3(3, 3, 3)
+
+[node name="Shot3d" type="Area3D"]
+collision_layer = 2
+script = ExtResource("1_86qsh")
+
+[node name="Sprite3D" type="Sprite3D" parent="."]
+transform = Transform3D(0.866026, -5.85622e-09, 0.5, 0.5, 2.18557e-08, -0.866026, -5.85622e-09, 1, 2.18557e-08, 0, 0, 0)
+texture = ExtResource("2_xphfo")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, -4.37114e-08, -1, 0, 1, -4.37114e-08, 0, 0, 0)
+shape = SubResource("BoxShape3D_omgvl")
+
+[node name="VisibleOnScreenEnabler3D" type="VisibleOnScreenEnabler3D" parent="."]
+enable_node_path = NodePath("../CollisionShape3D")
+
+[connection signal="area_entered" from="." to="." method="_on_area_entered"]
+[connection signal="screen_exited" from="VisibleOnScreenEnabler3D" to="." method="_on_visible_on_screen_enabler_3d_screen_exited"]

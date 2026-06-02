@@ -1,0 +1,18 @@
+[gd_scene load_steps=4 format=3 uid="uid://c7ynksla6qdhw"]
+
+[ext_resource type="Script" uid="uid://dhx3oachxjhft" path="res://Resource/scenes/Ladder/ladder_00.gd" id="1_gaipt"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_lmbtf"]
+size = Vector3(1, 10, 0.1)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_gaipt"]
+size = Vector3(1, 10, 0.1)
+
+[node name="Ladder" type="Area3D" groups=["stairs"]]
+script = ExtResource("1_gaipt")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="."]
+mesh = SubResource("BoxMesh_lmbtf")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+shape = SubResource("BoxShape3D_gaipt")

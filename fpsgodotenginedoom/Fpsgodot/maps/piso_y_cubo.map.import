@@ -1,0 +1,14 @@
+[remap]
+
+importer="func_godot.map"
+type="Resource"
+uid="uid://bp6jf7cy4c5c6"
+path="res://.godot/imported/piso_y_cubo.map-232d6d3a14bb68fae48d34c981482968.tres"
+
+[deps]
+
+source_file="res://maps/piso_y_cubo.map"
+dest_files=["res://.godot/imported/piso_y_cubo.map-232d6d3a14bb68fae48d34c981482968.tres"]
+
+[params]
+

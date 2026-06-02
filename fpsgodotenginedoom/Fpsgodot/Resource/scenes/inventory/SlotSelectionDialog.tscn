@@ -1,0 +1,24 @@
+[gd_scene load_steps=2 format=3 uid="uid://56cgh4ywa5g"]
+
+[ext_resource type="Script" uid="uid://ctxave1f67b7n" path="res://Resource/scripts/inventory/SlotSelectionDialog.gd" id="1_tfrar"]
+
+[node name="SlotSelectionDialog" type="Panel"]
+offset_right = 108.0
+offset_bottom = 67.0
+script = ExtResource("1_tfrar")
+
+[node name="MarginContainer" type="MarginContainer" parent="."]
+layout_mode = 0
+offset_right = 107.0
+offset_bottom = 66.0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer"]
+layout_mode = 2
+
+[node name="SlotButtons" type="Button" parent="MarginContainer/VBoxContainer"]
+layout_mode = 2
+text = "slot"
+
+[node name="CancelButton" type="Button" parent="MarginContainer/VBoxContainer"]
+layout_mode = 2
+text = "canel"

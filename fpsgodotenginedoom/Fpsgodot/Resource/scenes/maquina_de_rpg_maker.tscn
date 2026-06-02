@@ -1,0 +1,38 @@
+[gd_scene load_steps=6 format=3 uid="uid://c1vyx4740hg1v"]
+
+[ext_resource type="Texture2D" uid="uid://bs0wh0n6k3y84" path="res://icon.svg" id="1_5vhc4"]
+[ext_resource type="Script" uid="uid://dc64nu2cd0ej" path="res://Resource/scripts/DamageSystem.gd" id="1_pyynt"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_g7g45"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_pyynt"]
+albedo_texture = ExtResource("1_5vhc4")
+
+[sub_resource type="BoxMesh" id="BoxMesh_5vhc4"]
+material = SubResource("StandardMaterial3D_pyynt")
+
+[node name="Maquina de rpg maker" type="Node3D"]
+script = ExtResource("1_pyynt")
+character_name = null
+level = null
+exp = null
+exp_base = null
+exp_extra = null
+exp_acceleration = null
+max_hp = null
+max_mp = null
+attack = null
+defense = null
+magic_attack = null
+magic_defense = null
+agility = null
+luck = null
+
+[node name="Area3D" type="Area3D" parent="."]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Area3D"]
+shape = SubResource("BoxShape3D_g7g45")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Area3D"]
+mesh = SubResource("BoxMesh_5vhc4")
+skeleton = NodePath("../..")

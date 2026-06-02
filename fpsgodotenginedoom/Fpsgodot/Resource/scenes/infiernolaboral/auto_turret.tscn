@@ -1,0 +1,53 @@
+[gd_scene load_steps=10 format=3 uid="uid://chnbqcryres4x"]
+
+[ext_resource type="Script" uid="uid://bari55y38w7gb" path="res://Resource/scripts/enemy/auto_turret.gd" id="1_xqxly"]
+[ext_resource type="Shader" uid="uid://8tgd0nrehl33" path="res://textures/liquids/agua_retro.gdshadeagua_movimiento.gdshader" id="2_xese0"]
+[ext_resource type="Texture2D" uid="uid://dt5bt0lr8gc6i" path="res://textures/0.1/balse azul.jpg" id="3_rsuyd"]
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_xqxly"]
+radius = 1.0
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_edu5x"]
+albedo_color = Color(0.6955032, 0.6955031, 0.6955031, 1)
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_xese0"]
+material = SubResource("StandardMaterial3D_edu5x")
+top_radius = 1.0
+bottom_radius = 1.0
+
+[sub_resource type="SphereMesh" id="SphereMesh_xese0"]
+radius = 5.0
+height = 8.883
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_0jcmh"]
+render_priority = 0
+shader = ExtResource("2_xese0")
+shader_parameter/textura_agua = ExtResource("3_rsuyd")
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_xqxly"]
+radius = 5.108
+
+[node name="AutoTurret" type="CharacterBody3D"]
+collision_mask = 15
+script = ExtResource("1_xqxly")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+shape = SubResource("CylinderShape3D_xqxly")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="."]
+mesh = SubResource("CylinderMesh_xese0")
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.26488137, 0)
+mesh = SubResource("SphereMesh_xese0")
+surface_material_override/0 = SubResource("ShaderMaterial_0jcmh")
+
+[node name="DetectionArea" type="Area3D" parent="."]
+collision_mask = 7
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="DetectionArea"]
+shape = SubResource("SphereShape3D_xqxly")
+
+[node name="TurretHead" type="Node3D" parent="."]
+
+[node name="Muzzle" type="Node3D" parent="TurretHead"]

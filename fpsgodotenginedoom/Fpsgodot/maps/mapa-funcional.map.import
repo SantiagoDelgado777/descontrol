@@ -1,0 +1,14 @@
+[remap]
+
+importer="func_godot.map"
+type="Resource"
+uid="uid://cny2rls1hoke1"
+path="res://.godot/imported/mapa-funcional.map-35877ad5da355300eaaf69853a33c7d9.tres"
+
+[deps]
+
+source_file="res://maps/mapa-funcional.map"
+dest_files=["res://.godot/imported/mapa-funcional.map-35877ad5da355300eaaf69853a33c7d9.tres"]
+
+[params]
+

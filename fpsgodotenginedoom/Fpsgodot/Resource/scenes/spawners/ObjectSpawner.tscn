@@ -1,0 +1,42 @@
+[gd_scene load_steps=8 format=3 uid="uid://dy4cc5qypgs7l"]
+
+[ext_resource type="Script" uid="uid://cnc4afbvqbrpu" path="res://Resource/scripts/Systems/ObjectSpawner.gd" id="1_12pmi"]
+[ext_resource type="Texture2D" uid="uid://qgrdwmgn7kxo" path="res://textures/0.1/Dark/texture_04.png" id="2_ebwxe"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_12pmi"]
+albedo_color = Color(0.546375, 0.203598, 0.264087, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_c5otg"]
+material = SubResource("StandardMaterial3D_12pmi")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_pi8ws"]
+albedo_texture = ExtResource("2_ebwxe")
+uv1_scale = Vector3(1000, 1000, 1000)
+uv2_offset = Vector3(0.445, 0, 0)
+
+[sub_resource type="BoxMesh" id="BoxMesh_ind1o"]
+material = SubResource("StandardMaterial3D_pi8ws")
+size = Vector3(2000, 1, 2000)
+
+[sub_resource type="ConcavePolygonShape3D" id="ConcavePolygonShape3D_6wbh6"]
+data = PackedVector3Array(-1000, 0.5, 1000, 1000, 0.5, 1000, -1000, -0.5, 1000, 1000, 0.5, 1000, 1000, -0.5, 1000, -1000, -0.5, 1000, 1000, 0.5, -1000, -1000, 0.5, -1000, 1000, -0.5, -1000, -1000, 0.5, -1000, -1000, -0.5, -1000, 1000, -0.5, -1000, 1000, 0.5, 1000, 1000, 0.5, -1000, 1000, -0.5, 1000, 1000, 0.5, -1000, 1000, -0.5, -1000, 1000, -0.5, 1000, -1000, 0.5, -1000, -1000, 0.5, 1000, -1000, -0.5, -1000, -1000, 0.5, 1000, -1000, -0.5, 1000, -1000, -0.5, -1000, 1000, 0.5, 1000, -1000, 0.5, 1000, 1000, 0.5, -1000, -1000, 0.5, 1000, -1000, 0.5, -1000, 1000, 0.5, -1000, -1000, -0.5, 1000, 1000, -0.5, 1000, -1000, -0.5, -1000, 1000, -0.5, 1000, 1000, -0.5, -1000, -1000, -0.5, -1000)
+
+[node name="ObjectSpawner" type="Node3D"]
+script = ExtResource("1_12pmi")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="."]
+mesh = SubResource("BoxMesh_c5otg")
+
+[node name="Timer" type="Timer" parent="."]
+autostart = true
+
+[node name="base" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1.0021513, 0)
+mesh = SubResource("BoxMesh_ind1o")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="base"]
+collision_layer = 2
+collision_mask = 7
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="base/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_6wbh6")

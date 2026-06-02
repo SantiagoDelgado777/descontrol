@@ -1,0 +1,135 @@
+[gd_scene load_steps=13 format=3 uid="uid://clt4au3mxi5qr"]
+
+[ext_resource type="PackedScene" uid="uid://brg7kpef85jag" path="res://scenes/Player/Player.tscn" id="1_it0eu"]
+[ext_resource type="Texture2D" uid="uid://bjfah0ufv6ys8" path="res://assets/sprites/kitchen1_floor.jpg" id="2_ca35e"]
+[ext_resource type="PackedScene" uid="uid://dpkatrg82vwdw" path="res://scenes/ingrediente.tscn" id="2_oxlyo"]
+[ext_resource type="PackedScene" uid="uid://uby4mkcr0vyw" path="res://scenes/estaciones/EstacionCortar.tscn" id="3_sku0e"]
+[ext_resource type="PackedScene" uid="uid://dn1mgb0bqe2f1" path="res://scenes/estaciones/EstacionCocinarCarne.tscn" id="4_5skoo"]
+[ext_resource type="PackedScene" uid="uid://dntkthp3kwtx2" path="res://scenes/estaciones/EstacionCocinarPasta.tscn" id="5_ca35e"]
+[ext_resource type="PackedScene" uid="uid://8mgqu14btoti" path="res://scenes/estaciones/EstacionMezcla.tscn" id="6_fn4x1"]
+[ext_resource type="PackedScene" uid="uid://cq06idjrtj38n" path="res://scenes/Objetos/PlatoCarneAsada.tscn" id="6_nsnis"]
+[ext_resource type="PackedScene" uid="uid://dlfw7jv3ffgf3" path="res://scenes/estaciones/EstacionDerretir.tscn" id="7_yrt6v"]
+[ext_resource type="PackedScene" uid="uid://dui453le7govh" path="res://scenes/Objetos/PlatoEnsalada.tscn" id="7_yvlyk"]
+[ext_resource type="PackedScene" uid="uid://wpgp7igj5kjs" path="res://scenes/Objetos/PlatoFetuccini.tscn" id="8_sku0e"]
+[ext_resource type="PackedScene" uid="uid://b2exwbltfg8u7" path="res://scenes/estaciones/EstacionCocina.tscn" id="11_5skoo"]
+
+[node name="Nivel3" type="Node2D"]
+position = Vector2(-285, -167)
+
+[node name="Player" parent="." instance=ExtResource("1_it0eu")]
+position = Vector2(235, 85)
+
+[node name="Fondo" type="Sprite2D" parent="."]
+position = Vector2(308.25, 139.75)
+scale = Vector2(4.40608, 2.5442)
+texture = ExtResource("2_ca35e")
+
+[node name="EstacionesCocina" type="Node2D" parent="."]
+
+[node name="EstacionCortar" parent="." instance=ExtResource("3_sku0e")]
+position = Vector2(-291, 150)
+ingredientes_aceptados = Array[String](["Lechuga", "Jitomate", "Cebolla", "Pepino", "Ajo", "Cilantro"])
+
+[node name="EstacionCocinarCarne" parent="." instance=ExtResource("4_5skoo")]
+position = Vector2(402, 21)
+
+[node name="EstacionCocinarPasta" parent="." instance=ExtResource("5_ca35e")]
+position = Vector2(319, 19)
+
+[node name="EstacionMezcla" parent="." instance=ExtResource("6_fn4x1")]
+position = Vector2(582, 41)
+ingredientes_aceptados = Array[String](["Mantequilla", "Crema", "QuesoParmesano"])
+
+[node name="EstacionDerretir" parent="." instance=ExtResource("7_yrt6v")]
+position = Vector2(495, 31)
+ingredientes_aceptados = Array[String](["Crema", "Mantequilla", "QuesoParmesano"])
+
+[node name="PlatoCarneAsada" parent="." instance=ExtResource("6_nsnis")]
+position = Vector2(126, 149)
+
+[node name="PlatoEnsalada" parent="." instance=ExtResource("7_yvlyk")]
+position = Vector2(221, 149)
+
+[node name="PlatoFetuccini" parent="." instance=ExtResource("8_sku0e")]
+position = Vector2(319, 151)
+
+[node name="EstacionCocina" parent="." instance=ExtResource("11_5skoo")]
+position = Vector2(292, -199)
+
+[node name="Ingredientes" type="Node2D" parent="."]
+
+[node name="Carne" parent="Ingredientes" instance=ExtResource("2_oxlyo")]
+position = Vector2(275, 245)
+nombre = "Carne"
+tipo_interaccion = 3
+
+[node name="Sal" parent="Ingredientes" instance=ExtResource("2_oxlyo")]
+position = Vector2(308, 217)
+nombre = "Sal"
+
+[node name="Pimienta" parent="Ingredientes" instance=ExtResource("2_oxlyo")]
+position = Vector2(270, 218)
+nombre = "Pimienta"
+
+[node name="Lechuga" parent="Ingredientes" instance=ExtResource("2_oxlyo")]
+position = Vector2(462, 253)
+nombre = "Lechuga"
+tipo_interaccion = 1
+
+[node name="Jitomate" parent="Ingredientes" instance=ExtResource("2_oxlyo")]
+position = Vector2(430, 250)
+nombre = "Jitomate"
+tipo_interaccion = 1
+
+[node name="Cebolla" parent="Ingredientes" instance=ExtResource("2_oxlyo")]
+position = Vector2(466, 219)
+nombre = "Cebolla"
+tipo_interaccion = 1
+
+[node name="Pepino" parent="Ingredientes" instance=ExtResource("2_oxlyo")]
+position = Vector2(416, 213)
+nombre = "Pepino"
+tipo_interaccion = 1
+
+[node name="Pasta" parent="Ingredientes" instance=ExtResource("2_oxlyo")]
+position = Vector2(-2, 181)
+nombre = "Pasta"
+tipo_interaccion = 3
+
+[node name="Mantequilla" parent="Ingredientes" instance=ExtResource("2_oxlyo")]
+position = Vector2(140, 190)
+nombre = "Mantequilla"
+tipo_interaccion = 4
+
+[node name="Crema" parent="Ingredientes" instance=ExtResource("2_oxlyo")]
+position = Vector2(23, 214)
+nombre = "Crema"
+tipo_interaccion = 2
+
+[node name="QuesoParmesano" parent="Ingredientes" instance=ExtResource("2_oxlyo")]
+position = Vector2(39, 245)
+nombre = "QuesoParmesano"
+tipo_interaccion = 2
+
+[node name="Sal2" parent="Ingredientes" instance=ExtResource("2_oxlyo")]
+position = Vector2(83, 182)
+nombre = "Sal"
+
+[node name="Polvo de Ajo" parent="Ingredientes" instance=ExtResource("2_oxlyo")]
+position = Vector2(91, 221)
+nombre = "Polvo de Ajo"
+
+[node name="Ajo" parent="Ingredientes" instance=ExtResource("2_oxlyo")]
+position = Vector2(25, 182)
+nombre = "Ajo"
+tipo_interaccion = 1
+
+[node name="Cebolla2" parent="Ingredientes" instance=ExtResource("2_oxlyo")]
+position = Vector2(56, 180)
+nombre = "Cebolla"
+tipo_interaccion = 1
+
+[node name="Cilantro" parent="Ingredientes" instance=ExtResource("2_oxlyo")]
+position = Vector2(61, 216)
+nombre = "Cilantro"
+tipo_interaccion = 1

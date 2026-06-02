@@ -1,0 +1,14 @@
+[remap]
+
+importer="func_godot.map"
+type="Resource"
+uid="uid://cc46plvbabkc"
+path="res://.godot/imported/descontrol.10.map-c1f20fcb922570a35397a4e26f229075.tres"
+
+[deps]
+
+source_file="res://maps/autosave/descontrol.10.map"
+dest_files=["res://.godot/imported/descontrol.10.map-c1f20fcb922570a35397a4e26f229075.tres"]
+
+[params]
+

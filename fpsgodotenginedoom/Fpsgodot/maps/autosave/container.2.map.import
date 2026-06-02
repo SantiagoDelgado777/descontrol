@@ -1,0 +1,14 @@
+[remap]
+
+importer="func_godot.map"
+type="Resource"
+uid="uid://dg50a08ky1xv4"
+path="res://.godot/imported/container.2.map-9aa5aa40abc7ab0c81a4b02338271670.tres"
+
+[deps]
+
+source_file="res://maps/autosave/container.2.map"
+dest_files=["res://.godot/imported/container.2.map-9aa5aa40abc7ab0c81a4b02338271670.tres"]
+
+[params]
+

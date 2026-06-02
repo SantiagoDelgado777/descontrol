@@ -1,0 +1,14 @@
+[remap]
+
+importer="func_godot.map"
+type="Resource"
+uid="uid://cvtuvyujqiyg7"
+path="res://.godot/imported/mapa-funcgodot-geometria.map-eb9f2cec5001fe806efddfacf5c4fc04.tres"
+
+[deps]
+
+source_file="res://maps/mapa-funcgodot-geometria.map"
+dest_files=["res://.godot/imported/mapa-funcgodot-geometria.map-eb9f2cec5001fe806efddfacf5c4fc04.tres"]
+
+[params]
+

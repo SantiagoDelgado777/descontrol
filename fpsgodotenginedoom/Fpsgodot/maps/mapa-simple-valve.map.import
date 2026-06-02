@@ -1,0 +1,14 @@
+[remap]
+
+importer="func_godot.map"
+type="Resource"
+uid="uid://wen77reodxi6"
+path="res://.godot/imported/mapa-simple-valve.map-b508ee3cedf8366f870ddd72f572d86a.tres"
+
+[deps]
+
+source_file="res://maps/mapa-simple-valve.map"
+dest_files=["res://.godot/imported/mapa-simple-valve.map-b508ee3cedf8366f870ddd72f572d86a.tres"]
+
+[params]
+

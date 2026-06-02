@@ -1,0 +1,16 @@
+[gd_scene load_steps=4 format=3 uid="uid://cjk8euc3ienih"]
+
+[ext_resource type="Script" uid="uid://xlclvgx7x5fb" path="res://Resource/scripts/saw/saw_04.gd" id="1_xjkpx"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_5yb6f"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_nl106"]
+
+[node name="saw04" type="RigidBody3D"]
+script = ExtResource("1_xjkpx")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="."]
+mesh = SubResource("BoxMesh_5yb6f")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+shape = SubResource("BoxShape3D_nl106")

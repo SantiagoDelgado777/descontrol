@@ -1,0 +1,14 @@
+[remap]
+
+importer="func_godot.map"
+type="Resource"
+uid="uid://8x8t6jlab1nq"
+path="res://.godot/imported/qbj2_euclidius.map-f73a9c93cf61b6ef0ac53b26f72f4440.tres"
+
+[deps]
+
+source_file="res://maps/qbj2_euclidius.map"
+dest_files=["res://.godot/imported/qbj2_euclidius.map-f73a9c93cf61b6ef0ac53b26f72f4440.tres"]
+
+[params]
+

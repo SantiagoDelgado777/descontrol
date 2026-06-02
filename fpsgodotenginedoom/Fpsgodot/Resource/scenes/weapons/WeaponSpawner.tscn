@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://bkxa2b88mvds8"]
+
+[ext_resource type="Script" uid="uid://bbxg2ubdifnhl" path="res://Resource/scripts/Weapons/WeaponSpawner.gd" id="1_sng3y"]
+
+[node name="WeaponSpawner" type="Node3D"]
+script = ExtResource("1_sng3y")

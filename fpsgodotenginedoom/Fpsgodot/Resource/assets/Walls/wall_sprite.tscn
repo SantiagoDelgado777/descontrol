@@ -1,0 +1,18 @@
+[gd_scene load_steps=4 format=3 uid="uid://yitpxnoksq4t"]
+
+[ext_resource type="Script" uid="uid://6hd36nn6jkn2" path="res://Resource/scripts/Walls/wall_sprite.gd" id="1_7wp1j"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ppjog"]
+transparency = 1
+albedo_color = Color(0.905882, 0, 0, 0.215686)
+
+[sub_resource type="BoxMesh" id="BoxMesh_7wp1j"]
+material = SubResource("StandardMaterial3D_ppjog")
+size = Vector3(2, 2, 1)
+
+[node name="WallSprite" type="Node3D"]
+script = ExtResource("1_7wp1j")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
+mesh = SubResource("BoxMesh_7wp1j")

@@ -1,0 +1,11 @@
+[gd_resource type="StandardMaterial3D" load_steps=2 format=3 uid="uid://dipi52sur3ibg"]
+
+[ext_resource type="Texture2D" uid="uid://eim08t0bpvox" path="res://Resource/assets/Materials/wool_colored_silver.png" id="1_ux71g"]
+
+[resource]
+albedo_texture = ExtResource("1_ux71g")
+metallic = 1.0
+metallic_texture = ExtResource("1_ux71g")
+roughness_texture = ExtResource("1_ux71g")
+uv1_scale = Vector3(0.3, 0.3, 0.3)
+uv1_triplanar = true

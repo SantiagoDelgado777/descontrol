@@ -1,0 +1,14 @@
+[remap]
+
+importer="func_godot.map"
+type="Resource"
+uid="uid://dypgqvi1n8u8d"
+path="res://.godot/imported/ad_column1.map-1ba71c0cbfe926049fe5a1ccba92153d.tres"
+
+[deps]
+
+source_file="res://maps/ad_maps/ad_column1.map"
+dest_files=["res://.godot/imported/ad_column1.map-1ba71c0cbfe926049fe5a1ccba92153d.tres"]
+
+[params]
+

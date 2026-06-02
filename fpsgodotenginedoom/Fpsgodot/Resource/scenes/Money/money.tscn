@@ -1,0 +1,18 @@
+[gd_scene load_steps=4 format=3 uid="uid://b4t2244eo7cwl"]
+
+[ext_resource type="Texture2D" uid="uid://bi6xpsxe60iae" path="res://Resource/assets/Texure/Money/money.png" id="2_6rd7n"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_161ug"]
+albedo_texture = ExtResource("2_6rd7n")
+uv1_scale = Vector3(3, 2, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_5n0p0"]
+material = SubResource("StandardMaterial3D_161ug")
+size = Vector3(0.8, 0.4, 0.1)
+
+[node name="Money" type="Node3D"]
+transform = Transform3D(1, 0, 0, 0, -4.37114e-08, -1, 0, 1, -4.37114e-08, 0, 0, 0)
+
+[node name="Money" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.519935, 0, -0.387028)
+mesh = SubResource("BoxMesh_5n0p0")

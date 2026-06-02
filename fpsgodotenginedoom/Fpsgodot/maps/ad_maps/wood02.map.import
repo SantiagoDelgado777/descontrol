@@ -1,0 +1,14 @@
+[remap]
+
+importer="func_godot.map"
+type="Resource"
+uid="uid://dybnc5enixphc"
+path="res://.godot/imported/wood02.map-b37e0442b3e174105cf65f19e2a1d382.tres"
+
+[deps]
+
+source_file="res://maps/ad_maps/wood02.map"
+dest_files=["res://.godot/imported/wood02.map-b37e0442b3e174105cf65f19e2a1d382.tres"]
+
+[params]
+

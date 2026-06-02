@@ -1,0 +1,49 @@
+extends Node
+class_name AnimationComponent
+
+var animated_sprite: AnimatedSprite3D
+var enemy_type: String = "basic"
+
+func update_animation(state: String) -> void:
+	if not animated_sprite:
+		return
+	
+	var anim_name = get_animation_name(state)
+	
+	if animated_sprite.sprite_frames and animated_sprite.sprite_frames.has_animation(anim_name):
+		if animated_sprite.animation != anim_name:
+			animated_sprite.play(anim_name)
+	else:
+		play_fallback(state)
+
+func get_animation_name(state: String) -> String:
+	var anim_map = {
+		"idle": "%s_idle",
+		"patrol": "%s_walk",
+		"chase": "%s_walk",
+		"attack": "%s_attack",
+		"flee": "%s_run",
+		"hit": "%s_hit",
+		"dead": "%s_die"
+	}
+	
+	var anim_template = anim_map.get(state, "%s_idle")
+	return anim_template % enemy_type
+
+func play_fallback(state: String) -> void:
+	if not animated_sprite:
+		return
+	
+	var animations = animated_sprite.sprite_frames.get_animation_names()
+	var fallback_anim = "%s_idle" % enemy_type
+	
+	if fallback_anim in animations:
+		animated_sprite.play(fallback_anim)
+	elif animations.size() > 0:
+		animated_sprite.play(animations[0])
+
+func play_hit() -> void:
+	if animated_sprite:
+		var hit_anim = "%s_hit" % enemy_type
+		if animated_sprite.sprite_frames and animated_sprite.sprite_frames.has_animation(hit_anim):
+			animated_sprite.play(hit_anim)

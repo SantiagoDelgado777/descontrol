@@ -1,0 +1,30 @@
+[gd_scene load_steps=2 format=3 uid="uid://d0xxql6mumclu"]
+
+[ext_resource type="Script" uid="uid://bc5ask6erx3cn" path="res://Resource/scripts/inventory/ReplaceConfirmationDialog.gd" id="1_1rd7o"]
+
+[node name="ReplaceConfirmationDialog" type="Panel"]
+offset_right = 112.0
+offset_bottom = 80.0
+script = ExtResource("1_1rd7o")
+
+[node name="MarginContainer" type="MarginContainer" parent="."]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer"]
+layout_mode = 2
+
+[node name="MessageLabel" type="Label" parent="MarginContainer/VBoxContainer"]
+layout_mode = 2
+text = "messagelabel"
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer/VBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 4
+
+[node name="ConfirmButton" type="Button" parent="MarginContainer/VBoxContainer/HBoxContainer"]
+layout_mode = 2
+
+[node name="CancelButton" type="Button" parent="MarginContainer/VBoxContainer/HBoxContainer"]
+layout_mode = 2

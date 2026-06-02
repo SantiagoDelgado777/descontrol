@@ -1,0 +1,27 @@
+[gd_scene load_steps=6 format=3 uid="uid://d3g6mhl1f4hno"]
+
+[ext_resource type="Script" uid="uid://dah5tkvc60yx7" path="res://Resource/scripts/enemy_spawner.gd" id="1_rxteh"]
+[ext_resource type="Texture2D" uid="uid://l5veuj4eyinl" path="res://textures/0.1/texturetron.png" id="2_rxteh"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_2yo4y"]
+albedo_texture = ExtResource("2_rxteh")
+uv1_scale = Vector3(9, 9, 9)
+
+[sub_resource type="BoxMesh" id="BoxMesh_dq0un"]
+material = SubResource("StandardMaterial3D_2yo4y")
+size = Vector3(2.5, 100, 2.5)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_2yo4y"]
+size = Vector3(2.5, 1, 2.5)
+
+[node name="Pillar" type="StaticBody3D"]
+collision_layer = 2
+collision_mask = 7
+script = ExtResource("1_rxteh")
+show_spawn_debug = true
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="."]
+mesh = SubResource("BoxMesh_dq0un")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+shape = SubResource("BoxShape3D_2yo4y")

@@ -1,0 +1,14 @@
+[remap]
+
+importer="func_godot.map"
+type="Resource"
+uid="uid://bbfpjcbhgyv87"
+path="res://.godot/imported/rock31.map-aae63c5a488874ca0886fcc0e12ae786.tres"
+
+[deps]
+
+source_file="res://maps/ad_maps/rock31.map"
+dest_files=["res://.godot/imported/rock31.map-aae63c5a488874ca0886fcc0e12ae786.tres"]
+
+[params]
+

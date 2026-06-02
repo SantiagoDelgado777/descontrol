@@ -1,0 +1,22 @@
+[gd_scene load_steps=6 format=3 uid="uid://c0hvgtxndcrba"]
+
+[ext_resource type="Script" uid="uid://476t1wejnjrb" path="res://Resource/scripts/Effects/OptimizedGoreSystem.gd" id="1_cpr31"]
+[ext_resource type="Texture2D" uid="uid://deue4ylhg86ys" path="res://textures/gore/bone_sheet.png" id="1_npxau"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_l2plk"]
+albedo_texture = ExtResource("1_npxau")
+
+[sub_resource type="QuadMesh" id="QuadMesh_iwk6w"]
+material = SubResource("StandardMaterial3D_l2plk")
+size = Vector2(150, 150)
+
+[sub_resource type="MultiMesh" id="MultiMesh_4rggy"]
+mesh = SubResource("QuadMesh_iwk6w")
+
+[node name="GibChunk" type="MultiMeshInstance3D"]
+multimesh = SubResource("MultiMesh_4rggy")
+script = ExtResource("1_cpr31")
+lifetime = 1.8
+particle_count = 3
+gib_type = "bone"
+auto_play = true

@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="FuncGodotMapSettings" load_steps=5 format=3 uid="uid://bkhxcqsquw1yg"]
+
+[ext_resource type="Material" uid="uid://bwt4fu25mag48" path="res://textures/0.1/Green/texture_09.tres" id="1_576s4"]
+[ext_resource type="Script" uid="uid://boqbsrwk8oitu" path="res://addons/func_godot/src/map/func_godot_map_settings.gd" id="1_dlf23"]
+[ext_resource type="Resource" uid="uid://crgpdahjaj" path="res://addons/func_godot/fgd/func_godot_fgd.tres" id="2_hf4oi"]
+[ext_resource type="Script" uid="uid://dl3s06h0l0leu" path="res://addons/func_godot/src/import/quake_wad_file.gd" id="4_576s4"]
+
+[resource]
+script = ExtResource("1_dlf23")
+base_material_dir = "res://textures"

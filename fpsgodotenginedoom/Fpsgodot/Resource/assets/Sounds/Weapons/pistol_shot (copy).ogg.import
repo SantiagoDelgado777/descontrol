@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://s6ry3iua0dcf"
+path="res://.godot/imported/pistol_shot (copy).ogg-d4a00b7f93ba3a1411a51cd3cd34700c.oggvorbisstr"
+
+[deps]
+
+source_file="res://Resource/assets/Sounds/Weapons/pistol_shot (copy).ogg"
+dest_files=["res://.godot/imported/pistol_shot (copy).ogg-d4a00b7f93ba3a1411a51cd3cd34700c.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

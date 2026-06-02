@@ -1,0 +1,12 @@
+[gd_resource type="StandardMaterial3D" load_steps=3 format=3 uid="uid://c00opa68bi2tc"]
+
+[ext_resource type="Texture2D" uid="uid://d0pipxip74y37" path="res://Resource/assets/Texure/Red/texture_01.png" id="1_kgfkl"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_wse8f"]
+albedo_texture = ExtResource("1_kgfkl")
+uv1_triplanar = true
+
+[resource]
+next_pass = SubResource("StandardMaterial3D_wse8f")
+transparency = 1
+albedo_color = Color(1, 1, 1, 0.862745)

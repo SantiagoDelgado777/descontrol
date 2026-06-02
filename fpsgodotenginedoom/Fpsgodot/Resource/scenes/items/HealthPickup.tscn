@@ -1,0 +1,44 @@
+[gd_scene load_steps=8 format=3 uid="uid://8rb858jwdpiq"]
+
+[ext_resource type="Script" uid="uid://b4r78f4smtvhg" path="res://Resource/scenes/items/HealthPickup.gd" id="1_6xsji"]
+[ext_resource type="AudioStream" uid="uid://cosq41fu6lnjn" path="res://Resource/assets/Sounds/Pickup/ammo_pick_up.ogg" id="1_rcp5u"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_6xsji"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_dqiir"]
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_76spo"]
+spread = 180.0
+initial_velocity_min = 5.0
+initial_velocity_max = 8.0
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_6xsji"]
+albedo_color = Color(0.662745, 0, 0, 1)
+billboard_mode = 3
+particles_anim_h_frames = 1
+particles_anim_v_frames = 1
+particles_anim_loop = false
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_pwe7p"]
+material = SubResource("StandardMaterial3D_6xsji")
+size = Vector2(0.1, 0.1)
+orientation = 2
+
+[node name="HealthPickup" type="Area3D"]
+script = ExtResource("1_6xsji")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+shape = SubResource("BoxShape3D_6xsji")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="."]
+mesh = SubResource("BoxMesh_dqiir")
+
+[node name="AudioStreamPlayer3D" type="AudioStreamPlayer3D" parent="."]
+stream = ExtResource("1_rcp5u")
+
+[node name="PickupParticles" type="GPUParticles3D" parent="."]
+emitting = false
+one_shot = true
+explosiveness = 1.0
+process_material = SubResource("ParticleProcessMaterial_76spo")
+draw_pass_1 = SubResource("PlaneMesh_pwe7p")

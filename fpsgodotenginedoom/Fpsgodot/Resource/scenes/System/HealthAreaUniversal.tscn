@@ -1,0 +1,21 @@
+[gd_scene load_steps=5 format=3 uid="uid://cv07ndk4suq5b"]
+
+[ext_resource type="Script" uid="uid://b5twos3drhqvr" path="res://Resource/scripts/Systems/Weapon/HealthArea.gd" id="1_f0o2h"]
+[ext_resource type="Material" uid="uid://bgauytu4qw8r2" path="res://textures/11f2.tres" id="2_5b4tl"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_cw4lp"]
+size = Vector3(10, 10, 10)
+
+[sub_resource type="BoxMesh" id="BoxMesh_np74p"]
+material = ExtResource("2_5b4tl")
+size = Vector3(10, 10, 10)
+
+[node name="Health" type="Area3D"]
+collision_layer = 9
+script = ExtResource("1_f0o2h")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+shape = SubResource("BoxShape3D_cw4lp")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="."]
+mesh = SubResource("BoxMesh_np74p")

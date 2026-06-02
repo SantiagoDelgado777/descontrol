@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://b35k8euvh4cwf"]
+
+[ext_resource type="Script" uid="uid://cduohlo0ceie" path="res://Resource/scripts/CameraShake.gd" id="1_07ll3"]
+
+[node name="CameraShake" type="Node"]
+script = ExtResource("1_07ll3")

@@ -1,0 +1,14 @@
+[remap]
+
+importer="func_godot.map"
+type="Resource"
+uid="uid://14aqavitco7f"
+path="res://.godot/imported/mapa-ultrasimple.map-8deaaabfa3df4a951c3fc24debfcc73f.tres"
+
+[deps]
+
+source_file="res://maps/mapa-ultrasimple.map"
+dest_files=["res://.godot/imported/mapa-ultrasimple.map-8deaaabfa3df4a951c3fc24debfcc73f.tres"]
+
+[params]
+

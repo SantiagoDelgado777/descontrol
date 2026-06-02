@@ -1,0 +1,13 @@
+[gd_scene load_steps=2 format=3 uid="uid://c10jdkl3ikyrp"]
+
+[ext_resource type="Script" uid="uid://du16345qfgcff" path="res://Resource/scripts/Weapons/grenade_launcher.gd" id="1_1cnlm"]
+
+[node name="GrenadeLauncher" type="Node3D"]
+script = ExtResource("1_1cnlm")
+
+[node name="RayCast3D" type="RayCast3D" parent="."]
+
+[node name="Muzzle" type="Node3D" parent="."]
+
+[node name="GrenadeSpawn" type="Node3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.5, -0.5, -2)

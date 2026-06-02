@@ -1,0 +1,14 @@
+[remap]
+
+importer="func_godot.map"
+type="Resource"
+uid="uid://d1wmae4sfdhdy"
+path="res://.godot/imported/mapa-quake-completo.map-3c9edbf4be57d030235b8e27fb9eb592.tres"
+
+[deps]
+
+source_file="res://maps/mapa-quake-completo.map"
+dest_files=["res://.godot/imported/mapa-quake-completo.map-3c9edbf4be57d030235b8e27fb9eb592.tres"]
+
+[params]
+

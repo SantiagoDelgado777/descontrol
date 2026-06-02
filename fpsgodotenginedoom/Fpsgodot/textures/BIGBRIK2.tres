@@ -1,0 +1,8 @@
+[gd_resource type="StandardMaterial3D" load_steps=2 format=3 uid="uid://bp107dy6o3cuc"]
+
+[ext_resource type="Texture2D" uid="uid://c5dsr7iefowjl" path="res://textures/BIGBRIK2.png" id="1_6m4uo"]
+
+[resource]
+albedo_texture = ExtResource("1_6m4uo")
+metallic_specular = 0.0
+texture_filter = 2

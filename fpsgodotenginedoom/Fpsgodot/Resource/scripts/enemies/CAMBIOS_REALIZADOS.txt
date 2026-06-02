@@ -1,0 +1,49 @@
+=========================================
+CAMBIOS REALIZADOS DESDE CONSOLA
+=========================================
+
+FECHA: $(date)
+
+1. BEHAVIORS CREADOS (10 nuevos):
+   - investigate_behavior.gd
+   - dodge_behavior.gd
+   - aim_behavior.gd
+   - throw_behavior.gd
+   - heal_behavior.gd
+   - place_turret_behavior.gd
+   - charge_behavior.gd
+   - berserk_behavior.gd
+   - stealth_behavior.gd
+   - command_behavior.gd
+
+2. COMPONENTES CREADOS (2 nuevos):
+   - buff_component.gd
+   - navigation_component.gd
+
+3. TIPOS DE ENEMIGOS CREADOS (5 nuevos):
+   - grenadier_enemy.gd
+   - berserker_enemy.gd
+   - commander_enemy.gd
+   - rusher_enemy.gd
+   - fast_enemy.gd
+
+4. SISTEMAS CREADOS (1 nuevo):
+   - lod_system.gd
+
+5. ARCHIVOS MODIFICADOS:
+   - base_enemy.gd (agregados nuevos behaviors y métodos)
+   - components/animation_component.gd (mapa completo de animaciones)
+   - factories/enemy_factory.gd (agregados todos los tipos)
+   - behaviors/chase_behavior.gd (usa investigate en lugar de patrol)
+   - resources/enemy_stats.gd (todas las propiedades necesarias)
+
+6. BACKUPS CREADOS:
+   - base_enemy.gd.backup
+   - animation_component.gd.backup
+   - enemy_factory.gd.backup
+   - chase_behavior.gd.backup
+   - enemy_stats.gd.backup
+
+=========================================
+TODO ESTÁ LISTO PARA ABRIR EN GODOT
+=========================================

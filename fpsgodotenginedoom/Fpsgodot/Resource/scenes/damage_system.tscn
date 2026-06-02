@@ -1,0 +1,23 @@
+[gd_scene load_steps=2 format=3 uid="uid://c25do0myb88fq"]
+
+[ext_resource type="Script" uid="uid://dc64nu2cd0ej" path="res://Resource/scripts/DamageSystem.gd" id="1_tt7e6"]
+
+[node name="DamageSystem" type="Node"]
+script = ExtResource("1_tt7e6")
+character_name = null
+level = null
+is_active = null
+max_hp = null
+max_mp = null
+attack = null
+defense = null
+magic_attack = null
+magic_defense = null
+agility = null
+luck = null
+exp_value = null
+exp_base = null
+exp_extra = null
+exp_acceleration = null
+damage_variation = null
+critical_chance = null

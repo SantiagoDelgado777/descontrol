@@ -1,0 +1,22 @@
+[gd_scene load_steps=4 format=3 uid="uid://bowyn5tyfsj16"]
+
+[ext_resource type="Script" uid="uid://dk5ou0p7vhfb1" path="res://Resource/scenes/weapons/WeaponPickupSpawned.gd" id="1_7x5dg"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_7x5dg"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_sl6c2"]
+
+[node name="WeaponPickupSpawned" type="RigidBody3D"]
+script = ExtResource("1_7x5dg")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+shape = SubResource("BoxShape3D_7x5dg")
+
+[node name="Area3D" type="Area3D" parent="."]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Area3D"]
+shape = SubResource("BoxShape3D_sl6c2")
+
+[node name="TimerDespawnTimer" type="Timer" parent="."]
+
+[node name="Label3D" type="Label3D" parent="."]

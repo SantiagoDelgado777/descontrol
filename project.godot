@@ -1,0 +1,3 @@
+
+[autoload]
+NetworkManager="*res://Resource/scripts/Network/NetworkManager.gd"

@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://ncrp2t2xf6lt"]
+
+[ext_resource type="Script" uid="uid://dwrggyydfq4jk" path="res://Resource/scripts/player_system.gd" id="1_so04q"]
+
+[node name="PlayerSystem" type="Node"]
+script = ExtResource("1_so04q")

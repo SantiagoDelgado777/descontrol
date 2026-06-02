@@ -1,0 +1,14 @@
+[remap]
+
+importer="func_godot.map"
+type="Resource"
+uid="uid://crvv36u5ka8mc"
+path="res://.godot/imported/ad_azad.map-17a717f4e9254828b72453a582b0e4a5.tres"
+
+[deps]
+
+source_file="res://maps/ad_maps/ad_azad.map"
+dest_files=["res://.godot/imported/ad_azad.map-17a717f4e9254828b72453a582b0e4a5.tres"]
+
+[params]
+

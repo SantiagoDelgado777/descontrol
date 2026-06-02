@@ -1,0 +1,167 @@
+[gd_scene load_steps=20 format=3 uid="uid://cnp0kmgbsitn8"]
+
+[ext_resource type="PackedScene" uid="uid://brg7kpef85jag" path="res://scenes/Player/Player.tscn" id="1_iq8dg"]
+[ext_resource type="PackedScene" uid="uid://dpkatrg82vwdw" path="res://scenes/ingrediente.tscn" id="2_d6con"]
+[ext_resource type="Texture2D" uid="uid://bjfah0ufv6ys8" path="res://assets/sprites/kitchen1_floor.jpg" id="2_iq8dg"]
+[ext_resource type="PackedScene" uid="uid://b2exwbltfg8u7" path="res://scenes/estaciones/EstacionCocina.tscn" id="5_sg5bd"]
+[ext_resource type="PackedScene" uid="uid://cmske65fpuwnf" path="res://scenes/Objetos/PlatoOmelette.tscn" id="6_d6con"]
+[ext_resource type="PackedScene" uid="uid://ipufxb5itawd" path="res://scenes/Objetos/PlatoHotcakes.tscn" id="7_iq8dg"]
+[ext_resource type="PackedScene" uid="uid://uby4mkcr0vyw" path="res://scenes/estaciones/EstacionCortar.tscn" id="7_wiqf5"]
+[ext_resource type="Texture2D" uid="uid://dd4lw3ay52wyg" path="res://assets/sprites/LEVELS/INGREDIENTS/huevo.png" id="8_jct7s"]
+[ext_resource type="Texture2D" uid="uid://6kagfea1q8lh" path="res://assets/tacho.png" id="8_l2xqy"]
+[ext_resource type="Texture2D" uid="uid://cdrkpsyqpcli2" path="res://assets/sprites/LEVELS/INGREDIENTS/salero.png" id="9_wydpo"]
+[ext_resource type="Texture2D" uid="uid://2vsblj2jhdfb" path="res://assets/sprites/LEVELS/INGREDIENTS/pimienta.png" id="10_1g4d5"]
+[ext_resource type="Texture2D" uid="uid://bsmnug176dmh7" path="res://assets/sprites/LEVELS/INGREDIENTS/tocino.png" id="11_n3cg4"]
+[ext_resource type="Texture2D" uid="uid://bttjr6kdweiie" path="res://assets/sprites/LEVELS/INGREDIENTS/tomato.png" id="12_0l0gb"]
+[ext_resource type="Texture2D" uid="uid://bkahor85whn5g" path="res://assets/sprites/LEVELS/INGREDIENTS/tomato_cut.png" id="13_5n7oi"]
+[ext_resource type="Texture2D" uid="uid://c1htbxlwfprqu" path="res://assets/sprites/LEVELS/INGREDIENTS/harina.png" id="14_33oid"]
+[ext_resource type="Texture2D" uid="uid://q3e3sckw7hw4" path="res://assets/sprites/LEVELS/INGREDIENTS/mantequilla.png" id="15_ym38r"]
+[ext_resource type="Texture2D" uid="uid://cds741qt52oro" path="res://assets/sprites/LEVELS/INGREDIENTS/onion.png" id="16_88vco"]
+[ext_resource type="Texture2D" uid="uid://bkndf6q1f4hcb" path="res://assets/sprites/LEVELS/INGREDIENTS/onion_cut.png" id="17_g7lje"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_jct7s"]
+
+[node name="Nivel2" type="Node2D"]
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(38, -18.5)
+scale = Vector2(7.59116, 4.35912)
+texture = ExtResource("2_iq8dg")
+
+[node name="EstacionesCocina" type="Node2D" parent="."]
+position = Vector2(-110, 100)
+
+[node name="SartenHotcakes" parent="EstacionesCocina" instance=ExtResource("5_sg5bd")]
+position = Vector2(-346, -471)
+
+[node name="Platos" type="Node2D" parent="."]
+position = Vector2(305, -62)
+
+[node name="PlatoOmelet" parent="Platos" instance=ExtResource("6_d6con")]
+position = Vector2(295, 13)
+scale = Vector2(5, 5)
+
+[node name="PlatoHotcakes" parent="Platos" instance=ExtResource("7_iq8dg")]
+position = Vector2(294, 199)
+scale = Vector2(5, 5)
+
+[node name="ZonaBasura" type="Area2D" parent="."]
+position = Vector2(-309, 26)
+metadata/_edit_group_ = true
+
+[node name="Sprite2D" type="Sprite2D" parent="ZonaBasura"]
+texture = ExtResource("8_l2xqy")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="ZonaBasura"]
+shape = SubResource("RectangleShape2D_jct7s")
+
+[node name="EstacionCortar" parent="." instance=ExtResource("7_wiqf5")]
+position = Vector2(-666, 40)
+
+[node name="Ingredientes" type="Node2D" parent="."]
+position = Vector2(-275, -142)
+
+[node name="Huevo" parent="Ingredientes" instance=ExtResource("2_d6con")]
+position = Vector2(68, -134)
+nombre = "Huevo"
+tipo_interaccion = 3
+texture_crudo = ExtResource("8_jct7s")
+texture_cocinado = ExtResource("8_jct7s")
+
+[node name="Sal" parent="Ingredientes" instance=ExtResource("2_d6con")]
+position = Vector2(445, 96)
+nombre = "Sal"
+texture_crudo = ExtResource("9_wydpo")
+texture_listo = ExtResource("9_wydpo")
+
+[node name="Pimienta" parent="Ingredientes" instance=ExtResource("2_d6con")]
+position = Vector2(604, 66)
+nombre = "Pimienta"
+texture_crudo = ExtResource("10_1g4d5")
+texture_listo = ExtResource("10_1g4d5")
+
+[node name="Tocino" parent="Ingredientes" instance=ExtResource("2_d6con")]
+position = Vector2(262, 333)
+nombre = "Tocino"
+tipo_interaccion = 1
+texture_crudo = ExtResource("11_n3cg4")
+texture_cocinado = ExtResource("11_n3cg4")
+
+[node name="Jitomate" parent="Ingredientes" instance=ExtResource("2_d6con")]
+position = Vector2(299, 125)
+nombre = "Jitomate"
+tipo_interaccion = 1
+texture_crudo = ExtResource("12_0l0gb")
+texture_cortado = ExtResource("13_5n7oi")
+
+[node name="Harina" parent="Ingredientes" instance=ExtResource("2_d6con")]
+position = Vector2(360, 484)
+nombre = "Harina"
+texture_crudo = ExtResource("14_33oid")
+texture_hervido = ExtResource("14_33oid")
+
+[node name="Levadura" parent="Ingredientes" instance=ExtResource("2_d6con")]
+position = Vector2(254, 462)
+nombre = "Levadura"
+texture_crudo = ExtResource("14_33oid")
+texture_listo = ExtResource("14_33oid")
+
+[node name="Azucar" parent="Ingredientes" instance=ExtResource("2_d6con")]
+position = Vector2(622, 462)
+nombre = "Azucar"
+texture_crudo = ExtResource("14_33oid")
+texture_listo = ExtResource("14_33oid")
+
+[node name="Vainilla" parent="Ingredientes" instance=ExtResource("2_d6con")]
+position = Vector2(469, 456)
+nombre = "Vainilla"
+texture_crudo = ExtResource("10_1g4d5")
+texture_listo = ExtResource("10_1g4d5")
+
+[node name="Mantequilla" parent="Ingredientes" instance=ExtResource("2_d6con")]
+position = Vector2(-1, 471)
+nombre = "Mantequilla"
+tipo_interaccion = 4
+texture_crudo = ExtResource("15_ym38r")
+texture_cocinado = ExtResource("15_ym38r")
+texture_derretida = ExtResource("15_ym38r")
+
+[node name="Leche" parent="Ingredientes" instance=ExtResource("2_d6con")]
+position = Vector2(150, 453)
+nombre = "Leche"
+
+[node name="Cebolla" parent="Ingredientes" instance=ExtResource("2_d6con")]
+position = Vector2(430, 285)
+nombre = "Cebolla"
+tipo_interaccion = 1
+texture_crudo = ExtResource("16_88vco")
+texture_cocinado = ExtResource("17_g7lje")
+
+[node name="Huevo2" parent="Ingredientes" instance=ExtResource("2_d6con")]
+position = Vector2(47, 78)
+nombre = "Huevo"
+tipo_interaccion = 3
+texture_crudo = ExtResource("8_jct7s")
+texture_listo = ExtResource("8_jct7s")
+
+[node name="Huevo3" parent="Ingredientes" instance=ExtResource("2_d6con")]
+position = Vector2(-27, 317)
+nombre = "Huevo"
+tipo_interaccion = 3
+texture_crudo = ExtResource("8_jct7s")
+texture_cocinado = ExtResource("8_jct7s")
+
+[node name="Huevo4" parent="Ingredientes" instance=ExtResource("2_d6con")]
+position = Vector2(120, 283)
+nombre = "Huevo"
+tipo_interaccion = 3
+texture_crudo = ExtResource("8_jct7s")
+texture_cocinado = ExtResource("8_jct7s")
+
+[node name="Player" parent="." instance=ExtResource("1_iq8dg")]
+position = Vector2(-274, -184)
+
+[node name="EstacionCocina" parent="." instance=ExtResource("5_sg5bd")]
+position = Vector2(48, -341)
+
+[editable path="Platos/PlatoOmelet"]

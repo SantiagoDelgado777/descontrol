@@ -1,0 +1,14 @@
+[remap]
+
+importer="func_godot.map"
+type="Resource"
+uid="uid://bn7eqmvslun24"
+path="res://.godot/imported/piso_4_paredes.map-ac7bccb7d5fa79cebbea5d3a890c0e4c.tres"
+
+[deps]
+
+source_file="res://maps/piso_4_paredes.map"
+dest_files=["res://.godot/imported/piso_4_paredes.map-ac7bccb7d5fa79cebbea5d3a890c0e4c.tres"]
+
+[params]
+

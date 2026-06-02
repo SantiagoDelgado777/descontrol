@@ -1,0 +1,113 @@
+[gd_scene load_steps=2 format=3 uid="uid://bqtwh46vvdk67"]
+
+[ext_resource type="Script" uid="uid://f38ew51w2xth" path="res://Resource/scripts/ui/performance_menu.gd" id="1_okh7o"]
+
+[node name="PerformanceMenu" type="Control"]
+layout_mode = 3
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_okh7o")
+
+[node name="Panel" type="Panel" parent="."]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -309.0
+offset_top = -184.0
+offset_right = 337.0
+offset_bottom = 221.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Panel2" type="Panel" parent="."]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -293.0
+offset_top = -169.0
+offset_right = 325.0
+offset_bottom = 208.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Panel2"]
+layout_mode = 0
+offset_right = 611.0
+offset_bottom = 389.0
+
+[node name="Title" type="Label" parent="Panel2/VBoxContainer"]
+layout_mode = 2
+
+[node name="HSeparator" type="HSeparator" parent="Panel2/VBoxContainer"]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+
+[node name="UltraLowContainer" type="HBoxContainer" parent="Panel2/VBoxContainer/HSeparator"]
+layout_mode = 0
+offset_top = 54.0
+offset_right = 611.0
+offset_bottom = 78.0
+
+[node name="UltraLowLabel" type="Label" parent="Panel2/VBoxContainer/HSeparator/UltraLowContainer"]
+layout_mode = 2
+text = "Modo Ultra-Low Spec"
+
+[node name="UltraLowToggle" type="CheckButton" parent="Panel2/VBoxContainer/HSeparator/UltraLowContainer"]
+layout_mode = 2
+
+[node name="InfoLabel" type="Label" parent="Panel2/VBoxContainer"]
+layout_mode = 2
+text = "info"
+
+[node name="Separator2" type="HSeparator" parent="Panel2/VBoxContainer"]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+
+[node name="ShadowOption" type="OptionButton" parent="Panel2/VBoxContainer"]
+layout_mode = 2
+
+[node name="TextureOption" type="OptionButton" parent="Panel2/VBoxContainer"]
+layout_mode = 2
+
+[node name="ParticlesOption" type="OptionButton" parent="Panel2/VBoxContainer"]
+layout_mode = 2
+
+[node name="DecalsOption" type="OptionButton" parent="Panel2/VBoxContainer"]
+layout_mode = 2
+
+[node name="Separator3" type="HSeparator" parent="Panel2/VBoxContainer"]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+
+[node name="FPSLabel" type="Label" parent="Panel2/VBoxContainer"]
+layout_mode = 2
+text = "fps"
+
+[node name="ButtonsContainer" type="HBoxContainer" parent="Panel2/VBoxContainer"]
+layout_mode = 2
+
+[node name="ApplyButton" type="Button" parent="Panel2/VBoxContainer/ButtonsContainer"]
+layout_mode = 2
+text = "Aplicar"
+
+[node name="ApplyRestartButton" type="Button" parent="Panel2/VBoxContainer/ButtonsContainer"]
+layout_mode = 2
+text = "Aplicar y reiniciar"
+
+[node name="CloseButton" type="Button" parent="Panel2/VBoxContainer/ButtonsContainer"]
+layout_mode = 2
+text = "close"
+
+[node name="MarginContainer" type="MarginContainer" parent="Panel2/VBoxContainer"]
+layout_mode = 2

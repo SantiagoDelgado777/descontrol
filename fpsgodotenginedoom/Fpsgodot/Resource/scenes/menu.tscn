@@ -1,0 +1,300 @@
+[gd_scene load_steps=15 format=3 uid="uid://ity0ck2f2cw5"]
+
+[ext_resource type="Theme" uid="uid://cdri7f47vlimr" path="res://Resource/assets/settings/theme.tres" id="1_f8of5"]
+[ext_resource type="Script" uid="uid://biw2vdemll6yb" path="res://Resource/scripts/menu.gd" id="2_tevba"]
+[ext_resource type="Texture2D" uid="uid://bgy47j4tioc4n" path="res://Resource/assets/images/jugador_curious (another copy).png" id="3_5llae"]
+[ext_resource type="Texture2D" uid="uid://bfhl5mci2w3qs" path="res://Resource/assets/images/2D/background/menu/Screenshot from 2026-03-21 17-45-32.png" id="3_wrhee"]
+[ext_resource type="Texture2D" uid="uid://dlh4c5n425dek" path="res://Resource/assets/images/2D/background/menu/Screenshot from 2026-03-21 17-52-39.png" id="4_ikegy"]
+[ext_resource type="PackedScene" uid="uid://3khdhyiwp2el" path="res://Resource/scripts/Systems/SaveSlot.tscn" id="5_ikegy"]
+[ext_resource type="AudioStream" uid="uid://bou4hbeaj70yx" path="res://Resource/assets/Sounds/backgroundmap1/hellvanking.ogg" id="5_wrhee"]
+[ext_resource type="AudioStream" uid="uid://xjbtiw1uo1xn" path="res://Resource/assets/Sounds/Backctrack/DESPUESDEUNDIAGRIS.mp3" id="7_muljo"]
+
+[sub_resource type="Theme" id="Theme_tevba"]
+
+[sub_resource type="Animation" id="Animation_f8of5"]
+resource_name = "fade_in"
+
+[sub_resource type="Animation" id="Animation_tevba"]
+resource_name = "fade_out"
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_5llae"]
+_data = {
+&"fade_in": SubResource("Animation_f8of5"),
+&"fade_out": SubResource("Animation_tevba")
+}
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_wrhee"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_muljo"]
+animations = [{
+"frames": [],
+"loop": true,
+"name": &"idle",
+"speed": 5.0
+}]
+
+[node name="Menu" type="Control"]
+layout_direction = 2
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 0
+size_flags_vertical = 4
+theme = ExtResource("1_f8of5")
+script = ExtResource("2_tevba")
+
+[node name="TextureRect" type="TextureRect" parent="."]
+visible = false
+layout_mode = 0
+offset_right = 1920.0
+offset_bottom = 1088.0
+texture = ExtResource("3_wrhee")
+
+[node name="TextureRect2" type="TextureRect" parent="."]
+visible = false
+layout_mode = 0
+offset_left = 527.0
+offset_top = 221.0
+offset_right = 1377.0
+offset_bottom = 699.0
+texture = ExtResource("4_ikegy")
+
+[node name="BG" type="TextureRect" parent="."]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 9.0
+offset_top = -10.0
+offset_right = 10.0
+offset_bottom = 14.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("3_5llae")
+
+[node name="Title" type="VBoxContainer" parent="."]
+layout_mode = 0
+offset_right = 573.0
+offset_bottom = 106.0
+size_flags_horizontal = 0
+size_flags_vertical = 0
+
+[node name="Shot2" type="AudioStreamPlayer" parent="Title"]
+
+[node name="Title" type="Label" parent="Title"]
+layout_mode = 2
+theme = SubResource("Theme_tevba")
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 40
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Title2" type="Label" parent="Title"]
+layout_mode = 2
+
+[node name="Start" type="Button" parent="Title"]
+visible = false
+layout_mode = 2
+text = "Shooter 3D"
+
+[node name="2D" type="Button" parent="Title"]
+visible = false
+layout_mode = 2
+text = "PLAY
+"
+
+[node name="mapgene" type="Button" parent="Title"]
+visible = false
+layout_mode = 2
+text = "mapgenerador"
+
+[node name="Button" type="Button" parent="Title"]
+visible = false
+layout_mode = 2
+text = "parkur2"
+
+[node name="MAP1" type="Button" parent="Title"]
+visible = false
+layout_mode = 2
+text = "START"
+
+[node name="Exit" type="Button" parent="Title"]
+visible = false
+layout_mode = 2
+text = "EXIT"
+
+[node name="MarginContainer" type="MarginContainer" parent="."]
+layout_mode = 1
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = 847.0
+offset_top = -169.0
+offset_right = 1068.0
+offset_bottom = -114.0
+grow_vertical = 2
+
+[node name="Main" type="VBoxContainer" parent="MarginContainer"]
+layout_mode = 2
+metadata/_edit_lock_ = true
+
+[node name="Buttoms" type="HBoxContainer" parent="MarginContainer/Main"]
+layout_mode = 2
+
+[node name="StartButton" type="Button" parent="MarginContainer/Main"]
+layout_mode = 2
+text = "PLAY"
+
+[node name="LoadButton" type="Button" parent="MarginContainer/Main"]
+visible = false
+layout_mode = 2
+text = "REENCARNA"
+
+[node name="SettingsButton" type="Button" parent="MarginContainer/Main"]
+visible = false
+layout_mode = 2
+text = "MANTENIMIENTO DEL SISTEMA"
+
+[node name="ExitButton" type="Button" parent="MarginContainer/Main"]
+layout_mode = 2
+text = "EXIT"
+
+[node name="LoadGame" type="VBoxContainer" parent="MarginContainer"]
+visible = false
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+
+[node name="Label" type="Label" parent="MarginContainer/LoadGame"]
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+text = "CARGAR PARTIDA"
+
+[node name="ScrollContainer" type="ScrollContainer" parent="MarginContainer/LoadGame"]
+custom_minimum_size = Vector2(256, 256)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+
+[node name="SaveSlots" parent="MarginContainer/LoadGame/ScrollContainer" instance=ExtResource("5_ikegy")]
+custom_minimum_size = Vector2(128, 128)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+
+[node name="NoSavesLabel" type="Label" parent="MarginContainer/LoadGame"]
+layout_mode = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer/LoadGame"]
+custom_minimum_size = Vector2(128, 128)
+layout_mode = 2
+
+[node name="BackButton" type="Button" parent="MarginContainer/LoadGame/HBoxContainer"]
+custom_minimum_size = Vector2(32, 32)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+text = "Volver"
+
+[node name="RefreshButton" type="Button" parent="MarginContainer/LoadGame/HBoxContainer"]
+custom_minimum_size = Vector2(32, 32)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+text = "reresh"
+
+[node name="Settings" type="VBoxContainer" parent="MarginContainer"]
+visible = false
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 4
+
+[node name="Title" type="Label" parent="MarginContainer/Settings"]
+layout_mode = 2
+text = "MANTENIMIENTO DEL SISTEMA"
+
+[node name="VolumeSlider" type="HSlider" parent="MarginContainer/Settings"]
+layout_mode = 2
+
+[node name="BackButton" type="Button" parent="MarginContainer/Settings"]
+layout_mode = 2
+text = "DESCONEXIÓN"
+
+[node name="Label" type="Label" parent="."]
+visible = false
+layout_mode = 0
+offset_top = 116.0
+offset_right = 206.0
+offset_bottom = 137.0
+text = "version"
+
+[node name="Label3" type="Label" parent="."]
+layout_mode = 0
+offset_left = 35.0
+offset_top = 1033.0
+offset_right = 293.0
+offset_bottom = 1073.0
+text = "v0.8.5.1 Alpha - Build Estable
+"
+
+[node name="Fade" type="ColorRect" parent="."]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 1)
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="Fade"]
+libraries = {
+&"": SubResource("AnimationLibrary_5llae")
+}
+next/fade_in = &"fade_in"
+
+[node name="ColorRect" type="ColorRect" parent="."]
+visible = false
+material = SubResource("CanvasItemMaterial_wrhee")
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+color = Color(0, 0, 0, 1)
+
+[node name="Settings" type="Node" parent="."]
+
+[node name="Sounds" type="Node" parent="Settings"]
+
+[node name="StartSound" type="AudioStreamPlayer2D" parent="Settings/Sounds"]
+stream = ExtResource("7_muljo")
+volume_db = -10.0
+
+[node name="Menu1" type="AudioStreamPlayer2D" parent="Settings/Sounds"]
+stream = ExtResource("5_wrhee")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+sprite_frames = SubResource("SpriteFrames_muljo")
+animation = &"idle"
+
+[node name="MusicPlayer" type="AudioStreamPlayer2D" parent="."]
+stream = ExtResource("7_muljo")
+volume_db = -10.0
+
+[connection signal="mouse_entered" from="Title/Title" to="." method="_on_title_mouse_entered"]
+[connection signal="mouse_entered" from="Title/Start" to="." method="_on_start_mouse_entered"]
+[connection signal="pressed" from="Title/Start" to="." method="_on_start_pressed"]
+[connection signal="mouse_entered" from="Title/2D" to="." method="_on_d_mouse_entered"]
+[connection signal="pressed" from="Title/2D" to="." method="_on_d_pressed"]
+[connection signal="pressed" from="Title/mapgene" to="." method="_on_mapgene_pressed"]
+[connection signal="pressed" from="Title/Button" to="." method="_on_button_pressed"]
+[connection signal="pressed" from="Title/MAP1" to="." method="_on_map_1_pressed"]
+[connection signal="mouse_entered" from="Title/Exit" to="." method="_on_exit_mouse_entered"]
+[connection signal="pressed" from="Title/Exit" to="." method="_on_exit_pressed"]
+[connection signal="pressed" from="MarginContainer/LoadGame/HBoxContainer/BackButton" to="." method="_on_back_button_pressed"]
+[connection signal="animation_finished" from="Fade/AnimationPlayer" to="." method="_on_animation_player_animation_finished"]

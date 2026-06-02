@@ -1,0 +1,14 @@
+// Game: Quake
+// Format: Standard
+{
+"classname" "worldspawn"
+// Cubo de 128x128x128 centrado en el origen
+{
+( -64 -64 -64 ) ( 64 -64 -64 ) ( -64 64 -64 ) common/caulk 0 0 0 1 1
+( -64 -64 64 ) ( 64 -64 64 ) ( -64 64 64 ) common/caulk 0 0 0 1 1
+( -64 -64 -64 ) ( -64 -64 64 ) ( -64 64 -64 ) common/caulk 0 0 0 1 1
+( 64 -64 -64 ) ( 64 -64 64 ) ( 64 64 -64 ) common/caulk 0 0 0 1 1
+( -64 -64 -64 ) ( 64 -64 -64 ) ( -64 -64 64 ) common/caulk 0 0 0 1 1
+( -64 64 -64 ) ( 64 64 -64 ) ( -64 64 64 ) common/caulk 0 0 0 1 1
+}
+}

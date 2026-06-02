@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://c0dhvme2yxdd6"]
+
+[ext_resource type="Script" uid="uid://v1vat8uj4fax" path="res://Resource/scripts/weapones/WeaponSystem.gd" id="1_du465"]
+
+[node name="WeaponSystem" type="Node"]
+script = ExtResource("1_du465")

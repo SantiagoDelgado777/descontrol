@@ -1,0 +1,14 @@
+[remap]
+
+importer="func_godot.map"
+type="Resource"
+uid="uid://bial7rbwvpbdi"
+path="res://.godot/imported/mapa-texturas.map-bd98bf8eed248e2778d4d8ec19cbcc04.tres"
+
+[deps]
+
+source_file="res://maps/mapa-texturas.map"
+dest_files=["res://.godot/imported/mapa-texturas.map-bd98bf8eed248e2778d4d8ec19cbcc04.tres"]
+
+[params]
+

@@ -1,0 +1,18 @@
+[gd_scene load_steps=4 format=3 uid="uid://bleq86238fmag"]
+
+[ext_resource type="Script" uid="uid://tkpk0dw0uwet" path="res://Resource/scripts/enemy/explosion.gd" id="1_wic43"]
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_wic43"]
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_wic43"]
+
+[node name="Explosion" type="Node3D"]
+script = ExtResource("1_wic43")
+
+[node name="Area3D" type="Area3D" parent="."]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Area3D"]
+shape = SubResource("SphereShape3D_wic43")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="."]
+mesh = SubResource("CapsuleMesh_wic43")

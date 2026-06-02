@@ -1,0 +1,19 @@
+[gd_scene load_steps=4 format=3 uid="uid://cask2t8nfp2j8"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_e7656"]
+albedo_color = Color(0.54509807, 0.39215687, 0.2627451, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_8vgrp"]
+material = SubResource("StandardMaterial3D_e7656")
+size = Vector3(20, 10, 10)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_e7656"]
+size = Vector3(20, 10, 10)
+
+[node name="Chest" type="StaticBody3D"]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="."]
+mesh = SubResource("BoxMesh_8vgrp")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+shape = SubResource("BoxShape3D_e7656")

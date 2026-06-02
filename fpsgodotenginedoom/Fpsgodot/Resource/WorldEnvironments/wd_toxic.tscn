@@ -1,0 +1,10 @@
+[gd_scene load_steps=2 format=3 uid="uid://bl075nn4lb52n"]
+
+[sub_resource type="Environment" id="Environment_suwwe"]
+fog_enabled = true
+fog_light_color = Color(0.17359182, 0.18064702, 0.1524508, 1)
+fog_light_energy = 1.52
+fog_height = -1024.0
+
+[node name="WorldEnvironment" type="WorldEnvironment"]
+environment = SubResource("Environment_suwwe")

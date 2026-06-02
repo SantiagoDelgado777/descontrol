@@ -1,0 +1,134 @@
+[gd_scene load_steps=6 format=3 uid="uid://cwv7tt4jo7lvx"]
+
+[ext_resource type="Script" uid="uid://ct3hj68enl0ra" path="res://Resource/scripts/Shop/core/ShopUI.gd" id="1_nc1tx"]
+[ext_resource type="Texture2D" uid="uid://dpecr0rtol4fr" path="res://Resource/assets/SPRITES/UI/weapontarget.png" id="2_i0jav"]
+
+[sub_resource type="Animation" id="Animation_i0jav"]
+resource_name = "close"
+
+[sub_resource type="Animation" id="Animation_nc1tx"]
+resource_name = "open"
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_vlmbe"]
+_data = {
+&"close": SubResource("Animation_i0jav"),
+&"open": SubResource("Animation_nc1tx")
+}
+
+[node name="ShopUI" type="CanvasLayer"]
+script = ExtResource("1_nc1tx")
+
+[node name="ShopPanel" type="Panel" parent="."]
+self_modulate = Color(1, 1, 1, 0.431373)
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -310.5
+offset_top = -281.5
+offset_right = 310.5
+offset_bottom = 281.5
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="TextureRect" type="TextureRect" parent="ShopPanel"]
+layout_mode = 0
+offset_left = -88.5
+offset_top = -125.5
+offset_right = 689.5
+offset_bottom = 604.5
+texture = ExtResource("2_i0jav")
+
+[node name="Background" type="ColorRect" parent="ShopPanel"]
+layout_mode = 0
+offset_right = 611.0
+offset_bottom = 563.0
+color = Color(1, 1, 1, 0.047058824)
+
+[node name="MarginContainer" type="MarginContainer" parent="ShopPanel"]
+custom_minimum_size = Vector2(256, 256)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 23.0
+offset_top = 61.0
+offset_right = -49.0
+offset_bottom = -74.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="ShopPanel/MarginContainer"]
+custom_minimum_size = Vector2(256, 256)
+layout_mode = 2
+
+[node name="Header" type="HBoxContainer" parent="ShopPanel/MarginContainer/VBoxContainer"]
+custom_minimum_size = Vector2(256, 64)
+layout_mode = 2
+
+[node name="ShopTitle" type="Label" parent="ShopPanel/MarginContainer/VBoxContainer/Header"]
+layout_mode = 2
+text = "Shop"
+
+[node name="PlayerMoneyContainer" type="HBoxContainer" parent="ShopPanel/MarginContainer/VBoxContainer/Header"]
+layout_mode = 2
+
+[node name="PlayerMoneyLabel" type="Label" parent="ShopPanel/MarginContainer/VBoxContainer/Header/PlayerMoneyContainer"]
+layout_mode = 2
+text = "123123"
+
+[node name="CloseButton" type="Button" parent="ShopPanel/MarginContainer/VBoxContainer/Header"]
+layout_mode = 2
+text = "close"
+
+[node name="Spacer" type="Button" parent="ShopPanel/MarginContainer/VBoxContainer/Header"]
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+text = "spacer"
+
+[node name="TabContainer" type="TabContainer" parent="ShopPanel/MarginContainer/VBoxContainer"]
+custom_minimum_size = Vector2(256, 32)
+layout_mode = 2
+current_tab = 2
+tabs_rearrange_group = 0
+
+[node name="Comprar" type="Control" parent="ShopPanel/MarginContainer/VBoxContainer/TabContainer"]
+visible = false
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+metadata/_tab_index = 0
+
+[node name="Vender" type="Control" parent="ShopPanel/MarginContainer/VBoxContainer/TabContainer"]
+visible = false
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+metadata/_tab_index = 1
+
+[node name="Municion" type="Control" parent="ShopPanel/MarginContainer/VBoxContainer/TabContainer"]
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+metadata/_tab_index = 2
+
+[node name="ScrollContainer" type="ScrollContainer" parent="ShopPanel/MarginContainer/VBoxContainer"]
+custom_minimum_size = Vector2(64, 356)
+layout_mode = 2
+
+[node name="ItemsContainer" type="VBoxContainer" parent="ShopPanel/MarginContainer/VBoxContainer/ScrollContainer"]
+custom_minimum_size = Vector2(256, 256)
+layout_mode = 2
+
+[node name="Footer" type="HBoxContainer" parent="ShopPanel/MarginContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="MessageLabel" type="Label" parent="ShopPanel/MarginContainer/VBoxContainer/Footer"]
+layout_mode = 2
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
+libraries = {
+&"": SubResource("AnimationLibrary_vlmbe")
+}
+
+[node name="HoverSound" type="AudioStreamPlayer" parent="."]
+
+[node name="ClickSound" type="AudioStreamPlayer" parent="."]

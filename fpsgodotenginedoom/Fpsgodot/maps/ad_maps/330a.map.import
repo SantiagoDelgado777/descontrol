@@ -1,0 +1,14 @@
+[remap]
+
+importer="func_godot.map"
+type="Resource"
+uid="uid://0t0bmo405cyh"
+path="res://.godot/imported/330a.map-db1a8fab455540048f9f46782a811fab.tres"
+
+[deps]
+
+source_file="res://maps/ad_maps/330a.map"
+dest_files=["res://.godot/imported/330a.map-db1a8fab455540048f9f46782a811fab.tres"]
+
+[params]
+

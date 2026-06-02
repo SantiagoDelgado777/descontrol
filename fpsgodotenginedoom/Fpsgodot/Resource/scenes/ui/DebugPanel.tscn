@@ -1,0 +1,86 @@
+[gd_scene load_steps=2 format=3 uid="uid://d3njn0edvlwwr"]
+
+[ext_resource type="Script" uid="uid://b4m13cbeoqfdv" path="res://Resource/scripts/ui/DebugPanel.gd" id="1_rtx6u"]
+
+[node name="CanvasLayer" type="CanvasLayer"]
+script = ExtResource("1_rtx6u")
+
+[node name="Panel" type="Panel" parent="."]
+self_modulate = Color(1, 1, 1, 0.15686275)
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -209.0
+offset_top = -417.0
+offset_right = 464.0
+offset_bottom = 529.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="Panel"]
+layout_mode = 0
+offset_right = 3001.0
+offset_bottom = 964.0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Panel/MarginContainer"]
+layout_mode = 2
+size_flags_vertical = 4
+metadata/_edit_lock_ = true
+
+[node name="InfoLabel" type="RichTextLabel" parent="Panel/MarginContainer/VBoxContainer"]
+custom_minimum_size = Vector2(10, 50)
+layout_mode = 2
+
+[node name="StatsLabel" type="RichTextLabel" parent="Panel/MarginContainer/VBoxContainer"]
+custom_minimum_size = Vector2(10, 128)
+layout_mode = 2
+
+[node name="ObjectsLabel" type="RichTextLabel" parent="Panel/MarginContainer/VBoxContainer"]
+custom_minimum_size = Vector2(10, 128)
+layout_mode = 2
+
+[node name="GenerationLog" type="RichTextLabel" parent="Panel/MarginContainer/VBoxContainer"]
+custom_minimum_size = Vector2(10, 128)
+layout_mode = 2
+
+[node name="MapLabel" type="RichTextLabel" parent="Panel/MarginContainer/VBoxContainer"]
+custom_minimum_size = Vector2(10, 256)
+layout_mode = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="Panel/MarginContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="ToggleButton" type="Button" parent="Panel/MarginContainer/VBoxContainer/HBoxContainer"]
+layout_mode = 2
+text = "Mostrar/Ocultar"
+
+[node name="ClearButton" type="Button" parent="Panel/MarginContainer/VBoxContainer/HBoxContainer"]
+layout_mode = 2
+text = "Limpiar Log"
+
+[node name="ExportButton" type="Button" parent="Panel/MarginContainer/VBoxContainer/HBoxContainer"]
+layout_mode = 2
+text = "exportar"
+
+[node name="MapStyleButton" type="Button" parent="Panel/MarginContainer/VBoxContainer/HBoxContainer"]
+layout_mode = 2
+text = "mapSTYLE
+"
+
+[node name="MapButton" type="Button" parent="Panel/MarginContainer/VBoxContainer/HBoxContainer"]
+layout_mode = 2
+text = "MAP
+
+"
+
+[node name="Container" type="Container" parent="Panel/MarginContainer/VBoxContainer"]
+custom_minimum_size = Vector2(128, 128)
+layout_mode = 2
+
+[node name="MapDisplay" type="RichTextLabel" parent="Panel/MarginContainer/VBoxContainer/Container"]
+layout_mode = 2
+
+[node name="MapVisual" type="TextureRect" parent="Panel/MarginContainer/VBoxContainer/Container"]
+layout_mode = 2

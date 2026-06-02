@@ -1,0 +1,16 @@
+[gd_scene load_steps=3 format=3 uid="uid://c3w3bii60ukiv"]
+
+[ext_resource type="PackedScene" uid="uid://bryh8v6sk63g6" path="res://Resource/scenes/infiernolaboral/enemy_base.tscn" id="1_base"]
+[ext_resource type="Script" uid="uid://cwmrpb184g6mc" path="res://Resource/scripts/enemies/types/technician_enemy.gd" id="2_script"]
+
+[node name="TechnicianEnemy" instance=ExtResource("1_base")]
+collision_layer = 1
+collision_mask = 6
+script = ExtResource("2_script")
+stats_resource = null
+type_override = null
+avoidance_radius = null
+avoidance_strength = null
+
+[node name="AnimatedSprite3D" parent="." index="0"]
+animation = &"basic_walk_w"

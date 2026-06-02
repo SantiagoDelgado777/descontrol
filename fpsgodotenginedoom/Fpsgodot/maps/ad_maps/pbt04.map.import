@@ -1,0 +1,14 @@
+[remap]
+
+importer="func_godot.map"
+type="Resource"
+uid="uid://cbvrfbjvb584q"
+path="res://.godot/imported/pbt04.map-b54b813abd0c84a71b8bebeb7562334c.tres"
+
+[deps]
+
+source_file="res://maps/ad_maps/pbt04.map"
+dest_files=["res://.godot/imported/pbt04.map-b54b813abd0c84a71b8bebeb7562334c.tres"]
+
+[params]
+

@@ -1,0 +1,14 @@
+[remap]
+
+importer="func_godot.map"
+type="Resource"
+uid="uid://cs51w252d5h2k"
+path="res://.godot/imported/m_chains4.map-dc7292dd59dc923e49a6903fd4de8d78.tres"
+
+[deps]
+
+source_file="res://maps/ad_maps/m_chains4.map"
+dest_files=["res://.godot/imported/m_chains4.map-dc7292dd59dc923e49a6903fd4de8d78.tres"]
+
+[params]
+

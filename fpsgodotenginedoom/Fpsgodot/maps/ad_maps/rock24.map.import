@@ -1,0 +1,14 @@
+[remap]
+
+importer="func_godot.map"
+type="Resource"
+uid="uid://b6isnel20xj4w"
+path="res://.godot/imported/rock24.map-ef79768a6f8ef5d3307dfcea1e26e212.tres"
+
+[deps]
+
+source_file="res://maps/ad_maps/rock24.map"
+dest_files=["res://.godot/imported/rock24.map-ef79768a6f8ef5d3307dfcea1e26e212.tres"]
+
+[params]
+

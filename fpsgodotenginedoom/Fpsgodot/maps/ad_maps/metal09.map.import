@@ -1,0 +1,14 @@
+[remap]
+
+importer="func_godot.map"
+type="Resource"
+uid="uid://bu25xw4vsph0"
+path="res://.godot/imported/metal09.map-114d49309a5c1d33fe17053c00a6b4bf.tres"
+
+[deps]
+
+source_file="res://maps/ad_maps/metal09.map"
+dest_files=["res://.godot/imported/metal09.map-114d49309a5c1d33fe17053c00a6b4bf.tres"]
+
+[params]
+

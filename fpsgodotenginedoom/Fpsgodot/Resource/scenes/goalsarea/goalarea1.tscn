@@ -1,0 +1,20 @@
+[gd_scene load_steps=5 format=3 uid="uid://bmpfpk1rgvr6s"]
+
+[ext_resource type="Script" uid="uid://cct7flomevyid" path="res://Resource/scripts/goalsarea/goalarea_1.gd" id="1_lalfx"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_qfwvv"]
+albedo_color = Color(0.839186, 0.622217, 0.650782, 1)
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_mffmf"]
+material = SubResource("StandardMaterial3D_qfwvv")
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_42jpc"]
+
+[node name="GoalArea" type="Area3D" groups=["goal"]]
+script = ExtResource("1_lalfx")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="."]
+mesh = SubResource("PlaneMesh_mffmf")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+shape = SubResource("BoxShape3D_42jpc")

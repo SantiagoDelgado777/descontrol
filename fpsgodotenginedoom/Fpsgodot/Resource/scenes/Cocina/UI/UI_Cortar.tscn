@@ -1,0 +1,100 @@
+[gd_scene load_steps=4 format=3 uid="uid://dq4k42kfuj78k"]
+
+[ext_resource type="Script" uid="uid://dyr6pfhqbfag8" path="res://Resource/scenes/Cocina/UI/UI_Cortar.gd" id="1_1v07f"]
+[ext_resource type="Texture2D" uid="uid://dgctnxykxvbi" path="res://Resource/assets/SPRITES/COCINA/kitchen1_picar_mesa1.PNG" id="2_xupr6"]
+[ext_resource type="PackedScene" uid="uid://nvoiba5hbqhq" path="res://Resource/scenes/Cocina/UI/UI_ingredientes.tscn" id="4_813h5"]
+
+[node name="UI_Cortar" type="Control"]
+layout_mode = 3
+anchors_preset = 0
+script = ExtResource("1_1v07f")
+
+[node name="Fondo" type="Panel" parent="."]
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 184.0
+offset_top = -276.0
+offset_right = 919.0
+offset_bottom = 240.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="ColorRect" type="ColorRect" parent="Fondo"]
+layout_mode = 0
+offset_left = -112.0
+offset_top = 52.0
+offset_right = -72.0
+offset_bottom = 92.0
+color = Color(0.176471, 0.176471, 0.176471, 0.784314)
+
+[node name="TextureRect2" type="TextureRect" parent="Fondo"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -5.0
+offset_right = -82.0
+offset_bottom = -5.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(1.1, 1.1)
+texture = ExtResource("2_xupr6")
+
+[node name="TextureRect4" type="TextureRect" parent="Fondo"]
+visible = false
+layout_mode = 1
+anchors_preset = -1
+anchor_left = -0.11489
+anchor_top = -0.0919952
+anchor_right = -0.11489
+anchor_bottom = -0.0919952
+offset_left = 132.0
+offset_top = -55.0
+offset_right = 1126.0
+offset_bottom = 234.0
+scale = Vector2(1.1, 1.1)
+expand_mode = 1
+metadata/_edit_use_anchors_ = true
+
+[node name="Node2D" type="Node2D" parent="."]
+
+[node name="Ingredientes" parent="Node2D" instance=ExtResource("4_813h5")]
+
+[node name="PuntosCorte" type="Node2D" parent="."]
+position = Vector2(0, -400)
+
+[node name="ProgressBar" type="ProgressBar" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 437.0
+offset_top = -201.0
+offset_right = 591.0
+offset_bottom = -166.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Label" type="Label" parent="ProgressBar"]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 23.0
+text = "Progreso"
+
+[node name="LabelInstrucciones" type="Label" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 432.0
+offset_top = -227.0
+offset_right = 582.0
+offset_bottom = -204.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "LabelInstrucciones "
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="."]

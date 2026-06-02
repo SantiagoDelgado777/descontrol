@@ -1,0 +1,28 @@
+[gd_scene load_steps=4 format=3 uid="uid://bryh8v6sk63g6"]
+
+[ext_resource type="Script" uid="uid://1rhq5tlpki52" path="res://Resource/scripts/enemies/base/enemy_base.gd" id="1_knnqe"]
+[ext_resource type="SpriteFrames" uid="uid://csnnri7tqqid1" path="res://Resource/scenes/infiernolaboral/enemy_kuka.tres" id="2_knnqe"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_default"]
+height = 1.7178711
+
+[node name="Enemy" type="CharacterBody3D"]
+transform = Transform3D(0.7, 0, 0, 0, 0.7, 0, 0, 0, 0.7, 0, 0, 0)
+collision_layer = 2
+collision_mask = 3
+motion_mode = 1
+script = ExtResource("1_knnqe")
+
+[node name="AnimatedSprite3D" type="AnimatedSprite3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.0838027, 0)
+sprite_frames = ExtResource("2_knnqe")
+animation = &"basic_hit_launch_s"
+frame_progress = 0.4722628
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
+shape = SubResource("CapsuleShape3D_default")
+
+[node name="AudioStreamPlayer3D" type="AudioStreamPlayer3D" parent="."]
+attenuation_model = 1
+max_distance = 20.0

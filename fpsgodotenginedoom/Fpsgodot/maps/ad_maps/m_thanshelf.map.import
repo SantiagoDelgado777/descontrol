@@ -1,0 +1,14 @@
+[remap]
+
+importer="func_godot.map"
+type="Resource"
+uid="uid://1i3kr76t3osy"
+path="res://.godot/imported/m_thanshelf.map-8664cb4b063243f9a24ee82f6a5763e0.tres"
+
+[deps]
+
+source_file="res://maps/ad_maps/m_thanshelf.map"
+dest_files=["res://.godot/imported/m_thanshelf.map-8664cb4b063243f9a24ee82f6a5763e0.tres"]
+
+[params]
+

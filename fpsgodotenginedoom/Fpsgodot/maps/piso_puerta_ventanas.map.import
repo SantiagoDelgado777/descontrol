@@ -1,0 +1,14 @@
+[remap]
+
+importer="func_godot.map"
+type="Resource"
+uid="uid://bfbpjr8nbti2c"
+path="res://.godot/imported/piso_puerta_ventanas.map-ec880b768a421007b5097df9ddd55037.tres"
+
+[deps]
+
+source_file="res://maps/piso_puerta_ventanas.map"
+dest_files=["res://.godot/imported/piso_puerta_ventanas.map-ec880b768a421007b5097df9ddd55037.tres"]
+
+[params]
+

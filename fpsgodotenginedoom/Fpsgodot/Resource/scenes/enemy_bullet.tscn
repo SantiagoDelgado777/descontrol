@@ -1,0 +1,18 @@
+[gd_scene load_steps=4 format=3 uid="uid://srcgpkwxln3b"]
+
+[ext_resource type="Script" uid="uid://qv1pot5pxdd8" path="res://Resource/scripts/enemy_bullet.gd" id="1_62x0p"]
+[ext_resource type="Texture2D" uid="uid://gv0wf4cdmprj" path="res://Resource/assets/images/bulletlaser.png" id="2_iwv58"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_fnnax"]
+
+[node name="enemy_bullet" type="Area3D"]
+script = ExtResource("1_62x0p")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+shape = SubResource("BoxShape3D_fnnax")
+
+[node name="Sprite3D" type="Sprite3D" parent="."]
+transform = Transform3D(0.866026, -5.85622e-09, 0.5, 0.5, 2.18557e-08, -0.866026, -5.85622e-09, 1, 2.18557e-08, 0, 0, 0)
+texture = ExtResource("2_iwv58")
+
+[node name="VisibleOnScreenNotifier3D" type="VisibleOnScreenNotifier3D" parent="."]

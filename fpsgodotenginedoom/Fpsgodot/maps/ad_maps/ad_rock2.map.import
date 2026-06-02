@@ -1,0 +1,14 @@
+[remap]
+
+importer="func_godot.map"
+type="Resource"
+uid="uid://bfty6ux7kwkgk"
+path="res://.godot/imported/ad_rock2.map-e2f78684f9c78fdfe73fa88a9fa1196f.tres"
+
+[deps]
+
+source_file="res://maps/ad_maps/ad_rock2.map"
+dest_files=["res://.godot/imported/ad_rock2.map-e2f78684f9c78fdfe73fa88a9fa1196f.tres"]
+
+[params]
+

@@ -1,0 +1,14 @@
+[remap]
+
+importer="func_godot.map"
+type="Resource"
+uid="uid://ce5m2seb4h2a3"
+path="res://.godot/imported/hills.map-cf434474422f56d438494f2bcb49f38c.tres"
+
+[deps]
+
+source_file="res://maps/hills.map"
+dest_files=["res://.godot/imported/hills.map-cf434474422f56d438494f2bcb49f38c.tres"]
+
+[params]
+

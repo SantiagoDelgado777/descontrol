@@ -1,0 +1,14 @@
+[remap]
+
+importer="func_godot.map"
+type="Resource"
+uid="uid://dv6rnasp40yxs"
+path="res://.godot/imported/plat_brk.map-a3bb696d8285b0bd6324e005a42a30ad.tres"
+
+[deps]
+
+source_file="res://maps/ad_maps/plat_brk.map"
+dest_files=["res://.godot/imported/plat_brk.map-a3bb696d8285b0bd6324e005a42a30ad.tres"]
+
+[params]
+

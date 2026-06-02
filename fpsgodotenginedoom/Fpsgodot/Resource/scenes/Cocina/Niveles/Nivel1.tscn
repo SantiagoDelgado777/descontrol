@@ -1,0 +1,119 @@
+[gd_scene load_steps=17 format=3 uid="uid://10xl0ktglsuv"]
+
+[ext_resource type="Script" uid="uid://bj01tunopydvk" path="res://Resource/scenes/Cocina/Niveles/Nivel1Autonomo.gd" id="1_0cejd"]
+[ext_resource type="PackedScene" uid="uid://brg7kpef85jag" path="res://Resource/scenes/Cocina/Player/Player.tscn" id="4_ld8jb"]
+[ext_resource type="PackedScene" uid="uid://dnu788cxxd67q" path="res://Resource/scenes/Cocina/Objetos/PlatoSandwich.tscn" id="5_2xusu"]
+[ext_resource type="PackedScene" uid="uid://bpydaobsngcmv" path="res://Resource/scenes/Cocina/Objetos/ingrediente.tscn" id="6_kgcl6"]
+[ext_resource type="Texture2D" uid="uid://cds741qt52oro" path="res://Resource/assets/SPRITES/INGREDIENTS/onion.png" id="7_qyjbq"]
+[ext_resource type="PackedScene" uid="uid://uby4mkcr0vyw" path="res://Resource/scenes/Cocina/Estaciones/EstacionCortar.tscn" id="7_y2kn1"]
+[ext_resource type="Texture2D" uid="uid://bkndf6q1f4hcb" path="res://Resource/assets/SPRITES/INGREDIENTS/onion_cut.png" id="8_xhyrf"]
+[ext_resource type="Texture2D" uid="uid://bttjr6kdweiie" path="res://Resource/assets/SPRITES/INGREDIENTS/tomato.png" id="9_7sccp"]
+[ext_resource type="Texture2D" uid="uid://bkahor85whn5g" path="res://Resource/assets/SPRITES/INGREDIENTS/tomato_cut.png" id="10_78o7g"]
+[ext_resource type="Texture2D" uid="uid://b02x72mx4doqo" path="res://Resource/assets/SPRITES/INGREDIENTS/lettuce.png" id="13_sawd0"]
+[ext_resource type="Texture2D" uid="uid://drs53axl8jne6" path="res://Resource/assets/SPRITES/INGREDIENTS/lettuce_cut.png" id="14_glji8"]
+[ext_resource type="PackedScene" uid="uid://dg3116ix5narj" path="res://Resource/scenes/Cocina/Estaciones/MesaConfirmacion.tscn" id="15_vsdx1"]
+[ext_resource type="Script" uid="uid://gq3hlb7h37aw" path="res://Resource/scenes/Cocina/Niveles/SistemaTiempoEconomia.gd" id="16_sawd0"]
+[ext_resource type="PackedScene" uid="uid://cl1xungbcnq46" path="res://Resource/scenes/Cocina/Estaciones/Heladera.tscn" id="17_glji8"]
+[ext_resource type="PackedScene" uid="uid://b2exwbltfg8u7" path="res://Resource/scenes/Cocina/Estaciones/EstacionCocina.tscn" id="17_gtek0"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_kyajb"]
+
+[node name="Nivel1" type="Node2D"]
+script = ExtResource("1_0cejd")
+
+[node name="EstacionCocina" parent="." instance=ExtResource("17_gtek0")]
+position = Vector2(18, -210)
+
+[node name="EstacionCortar" parent="." instance=ExtResource("7_y2kn1")]
+position = Vector2(-626, 171)
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(15.9999, -6.00003)
+scale = Vector2(6.32044, 3.59116)
+
+[node name="ZonaBasura" type="Area2D" parent="."]
+position = Vector2(-379, -198)
+metadata/_edit_group_ = true
+
+[node name="Sprite2D" type="Sprite2D" parent="ZonaBasura"]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="ZonaBasura"]
+shape = SubResource("RectangleShape2D_kyajb")
+
+[node name="Ingredientes" type="Node2D" parent="."]
+position = Vector2(-78.6213, 24.6332)
+
+[node name="Camera2D" type="Camera2D" parent="."]
+position = Vector2(15.0001, -2.00003)
+zoom = Vector2(0.5, 0.5)
+
+[node name="Player" parent="." instance=ExtResource("4_ld8jb")]
+position = Vector2(-85, 111)
+
+[node name="Cebolla" parent="." instance=ExtResource("6_kgcl6")]
+position = Vector2(-218, 98)
+nombre = "Cebolla"
+texture_crudo = ExtResource("7_qyjbq")
+texture_cortado = ExtResource("8_xhyrf")
+
+[node name="Plato" parent="." instance=ExtResource("5_2xusu")]
+position = Vector2(-24, 163)
+
+[node name="Jitomate" parent="." instance=ExtResource("6_kgcl6")]
+position = Vector2(-102, 236)
+nombre = "Jitomate"
+texture_crudo = ExtResource("9_7sccp")
+texture_cortado = ExtResource("10_78o7g")
+
+[node name="Plato2" parent="." instance=ExtResource("5_2xusu")]
+position = Vector2(43, 286)
+
+[node name="Cebolla2" parent="." instance=ExtResource("6_kgcl6")]
+position = Vector2(-117, 420)
+nombre = "Cebolla"
+texture_crudo = ExtResource("7_qyjbq")
+texture_cortado = ExtResource("8_xhyrf")
+
+[node name="Lechuga" parent="." instance=ExtResource("6_kgcl6")]
+position = Vector2(-208, 204)
+scale = Vector2(2.25, 2.25)
+nombre = "Lechuga"
+texture_crudo = ExtResource("13_sawd0")
+texture_cortado = ExtResource("14_glji8")
+
+[node name="Plato3" parent="." instance=ExtResource("5_2xusu")]
+position = Vector2(-116, 44)
+
+[node name="Lechuga2" parent="." instance=ExtResource("6_kgcl6")]
+position = Vector2(-210, 302)
+scale = Vector2(2.25, 2.25)
+nombre = "Lechuga"
+texture_crudo = ExtResource("13_sawd0")
+texture_cortado = ExtResource("14_glji8")
+
+[node name="Cebolla3" parent="." instance=ExtResource("6_kgcl6")]
+position = Vector2(-224, 419)
+nombre = "Cebolla"
+texture_crudo = ExtResource("7_qyjbq")
+texture_cortado = ExtResource("8_xhyrf")
+
+[node name="Jitomate2" parent="." instance=ExtResource("6_kgcl6")]
+position = Vector2(-105, 316)
+nombre = "Jitomate"
+texture_crudo = ExtResource("9_7sccp")
+texture_cortado = ExtResource("10_78o7g")
+
+[node name="SistemaTiempoEconomia" type="Node" parent="."]
+script = ExtResource("16_sawd0")
+
+[node name="LabelTiempo" type="Label" parent="."]
+offset_left = -21.0
+offset_top = -28.0
+offset_right = 19.0
+offset_bottom = -5.0
+
+[node name="Heladera" parent="." instance=ExtResource("17_glji8")]
+position = Vector2(-414, -215)
+
+[node name="MesaConfirmacion" parent="." instance=ExtResource("15_vsdx1")]
+position = Vector2(317, 246)

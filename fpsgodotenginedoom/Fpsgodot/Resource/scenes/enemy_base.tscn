@@ -1,0 +1,44 @@
+[gd_scene load_steps=5 format=3 uid="uid://oj8vh6m3qb0"]
+
+[ext_resource type="Script" uid="uid://7bbtntx3ss7r" path="res://Resource/scripts/EnemyBase.gd" id="1_8h2mo"]
+[ext_resource type="Texture2D" uid="uid://dychytbb75fg3" path="res://Resource/assets/doom2dsrptie/enemys/Zombie.png" id="2_py73x"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_2orlp"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_cjsjg"]
+
+[node name="EnemyBase" type="CharacterBody3D"]
+script = ExtResource("1_8h2mo")
+
+[node name="VisualRoot" type="Node3D" parent="."]
+
+[node name="Sprite3D" type="Sprite3D" parent="VisualRoot"]
+flip_h = true
+flip_v = true
+pixel_size = 0.02
+texture = ExtResource("2_py73x")
+region_enabled = true
+region_rect = Rect2(0, 0, 41, 56)
+
+[node name="MuzzleFlash" type="Sprite3D" parent="VisualRoot"]
+
+[node name="DamageNumber" type="Node3D" parent="VisualRoot"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+shape = SubResource("BoxShape3D_2orlp")
+
+[node name="DetectionArea" type="Area3D" parent="."]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="DetectionArea"]
+shape = SubResource("BoxShape3D_cjsjg")
+
+[node name="VisionCone" type="Area3D" parent="."]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="VisionCone"]
+shape = SubResource("BoxShape3D_cjsjg")
+
+[node name="AI_Controller" type="Node" parent="."]
+
+[node name="StateMachine" type="Node" parent="."]
+
+[node name="AudioStreamPlayer3D" type="AudioStreamPlayer3D" parent="."]

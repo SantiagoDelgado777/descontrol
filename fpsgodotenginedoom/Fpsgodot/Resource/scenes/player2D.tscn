@@ -1,0 +1,134 @@
+[gd_scene load_steps=10 format=3 uid="uid://dj1fcuyh7gjo6"]
+
+[ext_resource type="Script" uid="uid://ccfwqphk4gwp2" path="res://Resource/scripts/player2D.gd" id="1_a1msb"]
+[ext_resource type="Texture2D" uid="uid://bf83bsl18eas2" path="res://Resource/assets/images/2D/playerspace/naveidle1-Sheet.png" id="2_4cg3m"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_a1msb"]
+radius = 53.46
+height = 116.0
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_vy0e3"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": null
+}, {
+"duration": 1.0,
+"texture": null
+}],
+"loop": false,
+"name": &"Flash",
+"speed": 10.0
+}]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_03fyp"]
+atlas = ExtResource("2_4cg3m")
+region = Rect2(0, 0, 264, 276)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5qwmh"]
+atlas = ExtResource("2_4cg3m")
+region = Rect2(264, 0, 264, 276)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_a1msb"]
+atlas = ExtResource("2_4cg3m")
+region = Rect2(528, 0, 264, 276)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_j21pa"]
+atlas = ExtResource("2_4cg3m")
+region = Rect2(792, 0, 264, 276)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_2nyjv"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_03fyp")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5qwmh")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_a1msb")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_j21pa")
+}],
+"loop": true,
+"name": &"Down",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_03fyp")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5qwmh")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_a1msb")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_j21pa")
+}],
+"loop": true,
+"name": &"Idle",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_03fyp")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5qwmh")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_a1msb")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_j21pa")
+}],
+"loop": true,
+"name": &"Up",
+"speed": 5.0
+}]
+
+[node name="Player" type="CharacterBody2D" groups=["Player"]]
+motion_mode = 1
+script = ExtResource("1_a1msb")
+
+[node name="Collision" type="CollisionShape2D" parent="."]
+position = Vector2(-1, 2)
+shape = SubResource("CapsuleShape2D_a1msb")
+debug_color = Color(0, 0.718059, 0.836083, 0.42)
+
+[node name="Flash" type="AnimatedSprite2D" parent="."]
+position = Vector2(43, 27)
+rotation = 1.5708
+sprite_frames = SubResource("SpriteFrames_vy0e3")
+animation = &"Flash"
+frame = 1
+frame_progress = 1.0
+
+[node name="Flash2" type="AnimatedSprite2D" parent="."]
+visible = false
+position = Vector2(-19, -19)
+rotation = 1.5708
+sprite_frames = SubResource("SpriteFrames_vy0e3")
+animation = &"Flash"
+frame = 1
+
+[node name="Settings" type="Node2D" parent="."]
+
+[node name="ShootSpawn" type="Marker2D" parent="Settings"]
+position = Vector2(43, 27)
+
+[node name="AudioShot" type="AudioStreamPlayer2D" parent="Settings"]
+visible = false
+volume_db = -12.0
+
+[node name="SpaceShip" type="AnimatedSprite2D" parent="."]
+z_index = 1
+scale = Vector2(0.5, 0.5)
+sprite_frames = SubResource("SpriteFrames_2nyjv")
+animation = &"Up"
+autoplay = "Idle"
+speed_scale = 6.0

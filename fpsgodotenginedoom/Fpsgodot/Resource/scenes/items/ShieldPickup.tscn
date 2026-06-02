@@ -1,0 +1,43 @@
+[gd_scene load_steps=8 format=3 uid="uid://dnbtk4nx7332v"]
+
+[ext_resource type="Script" uid="uid://bt1ogghl3e7y2" path="res://Resource/scenes/items/ShieldPickup.gd" id="1_74mv1"]
+[ext_resource type="AudioStream" uid="uid://fk2hay46mq58" path="res://Resource/assets/Sounds/Pickup/ammo_pick_up.ogg" id="1_kmwq1"]
+[ext_resource type="PackedScene" uid="uid://dbqxl0wv875vn" path="res://Resource/assets/OBJECTS/SHIELD.tscn" id="3_6jy0f"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_74mv1"]
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_povmg"]
+spread = 180.0
+initial_velocity_min = 5.0
+initial_velocity_max = 8.0
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_2atit"]
+albedo_color = Color(0.662745, 0, 0, 1)
+billboard_mode = 3
+particles_anim_h_frames = 1
+particles_anim_v_frames = 1
+particles_anim_loop = false
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_wapnm"]
+material = SubResource("StandardMaterial3D_2atit")
+size = Vector2(0.1, 0.1)
+orientation = 2
+
+[node name="ShieldPickup" type="Area3D"]
+script = ExtResource("1_74mv1")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+shape = SubResource("BoxShape3D_74mv1")
+
+[node name="AudioStreamPlayer3D" type="AudioStreamPlayer3D" parent="."]
+stream = ExtResource("1_kmwq1")
+
+[node name="PickupParticles" type="GPUParticles3D" parent="."]
+emitting = false
+one_shot = true
+explosiveness = 1.0
+process_material = SubResource("ParticleProcessMaterial_povmg")
+draw_pass_1 = SubResource("PlaneMesh_wapnm")
+
+[node name="entity_0_mesh_instance" parent="." instance=ExtResource("3_6jy0f")]
+transform = Transform3D(-4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 0, 0, 1, 0.33484253, 0.6955726, 0.21194951)

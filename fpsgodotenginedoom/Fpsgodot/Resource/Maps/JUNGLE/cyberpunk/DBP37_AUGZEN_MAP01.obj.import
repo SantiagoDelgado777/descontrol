@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://c4ctyj5oc7j84"
+path="res://.godot/imported/DBP37_AUGZEN_MAP01.obj-159899ada49104461d7b5aa818efa83f.mesh"
+
+[deps]
+
+files=["res://.godot/imported/DBP37_AUGZEN_MAP01.obj-159899ada49104461d7b5aa818efa83f.mesh"]
+
+source_file="res://Resource/Maps/JUNGLE/cyberpunk/DBP37_AUGZEN_MAP01.obj"
+dest_files=["res://.godot/imported/DBP37_AUGZEN_MAP01.obj-159899ada49104461d7b5aa818efa83f.mesh", "res://.godot/imported/DBP37_AUGZEN_MAP01.obj-159899ada49104461d7b5aa818efa83f.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

@@ -1,0 +1,155 @@
+[gd_scene load_steps=25 format=3 uid="uid://blo24831ja288"]
+
+[ext_resource type="Script" uid="uid://fbjhiu1hri3v" path="res://Resource/scenes/items/AmmoPickup.gd" id="1_8hruf"]
+[ext_resource type="Texture2D" uid="uid://dnaopvtsx8ovx" path="res://Resource/assets/images/2D/bulletbox.jpg" id="2_l77qi"]
+[ext_resource type="Texture2D" uid="uid://dfppi1atbe7tw" path="res://Resource/assets/SPRITES/ITEMS/AMMO/RCKTC0.png" id="3_sns3v"]
+[ext_resource type="Texture2D" uid="uid://bkb8456fyelqj" path="res://Resource/assets/SPRITES/ITEMS/AMMO/AMMOA0.png" id="4_f2dq2"]
+[ext_resource type="Texture2D" uid="uid://bqch3as24cilb" path="res://Resource/assets/SPRITES/ITEMS/AMMO/AMMOB0.png" id="5_8gmte"]
+[ext_resource type="Texture2D" uid="uid://cc4yckmkftm6v" path="res://Resource/assets/SPRITES/ITEMS/AMMO/AMMOC0.png" id="6_mtf86"]
+[ext_resource type="Texture2D" uid="uid://m1hp8d5mwch2" path="res://Resource/assets/SPRITES/ITEMS/AMMO/AMMOD0.png" id="7_1cutu"]
+[ext_resource type="Texture2D" uid="uid://b4bcdrxqmht0o" path="res://Resource/assets/SPRITES/ITEMS/AMMO/SHELD0.png" id="8_y1xgo"]
+[ext_resource type="Texture2D" uid="uid://cvokn13hdamjv" path="res://Resource/assets/SPRITES/ITEMS/AMMO/BBOXB0.png" id="9_pvq34"]
+[ext_resource type="Texture2D" uid="uid://pd0gxo8vchdu" path="res://Resource/assets/SPRITES/ITEMS/AMMO/BBOXC0.png" id="10_4ivkn"]
+[ext_resource type="Texture2D" uid="uid://cv0f6fnvd36s6" path="res://Resource/assets/SPRITES/ITEMS/AMMO/BBOXD0.png" id="11_an5js"]
+[ext_resource type="Texture2D" uid="uid://sy01khhnifmw" path="res://Resource/assets/SPRITES/ITEMS/AMMO/BBOXE0.png" id="12_8epml"]
+[ext_resource type="Texture2D" uid="uid://qfpim4rn1jky" path="res://Resource/assets/SPRITES/ITEMS/AMMO/BBOXF0.png" id="13_4ths2"]
+[ext_resource type="Texture2D" uid="uid://1l8qgfpgq2me" path="res://Resource/assets/SPRITES/ITEMS/AMMO/BBOXG0.png" id="14_6kdbf"]
+[ext_resource type="Texture2D" uid="uid://cql7edxq8hmgh" path="res://Resource/assets/SPRITES/ITEMS/AMMO/BBOXH0.png" id="15_haplm"]
+[ext_resource type="Texture2D" uid="uid://c78yjs3i4pyu6" path="res://Resource/assets/SPRITES/ITEMS/AMMO/RBOXC0.png" id="16_jf3dp"]
+[ext_resource type="Texture2D" uid="uid://bukvf10sajaom" path="res://Resource/assets/SPRITES/ITEMS/AMMO/BPAKA0.png" id="17_7ax60"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_8hruf"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_auyfk"]
+albedo_texture = ExtResource("2_l77qi")
+
+[sub_resource type="BoxMesh" id="BoxMesh_l77qi"]
+material = SubResource("StandardMaterial3D_auyfk")
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_auyfk"]
+spread = 180.0
+initial_velocity_min = 5.0
+initial_velocity_max = 8.0
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_snnd5"]
+albedo_color = Color(0.662745, 0, 0, 1)
+billboard_mode = 3
+particles_anim_h_frames = 1
+particles_anim_v_frames = 1
+particles_anim_loop = false
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_415br"]
+material = SubResource("StandardMaterial3D_snnd5")
+size = Vector2(0.1, 0.1)
+orientation = 2
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_6ujnd"]
+animations = [{
+"frames": [],
+"loop": true,
+"name": &"generic_ammo",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("3_sns3v")
+}],
+"loop": true,
+"name": &"grenade_ammo",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("4_f2dq2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_8gmte")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_mtf86")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_1cutu")
+}],
+"loop": true,
+"name": &"pistol_ammo",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("8_y1xgo")
+}],
+"loop": true,
+"name": &"shotgun_ammo",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("9_pvq34")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_4ivkn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_an5js")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_8epml")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_4ths2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_6kdbf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_haplm")
+}],
+"loop": true,
+"name": &"smg_ammo",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("16_jf3dp")
+}],
+"loop": true,
+"name": &"sniper_ammo",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("17_7ax60")
+}],
+"loop": true,
+"name": &"turret_ammo",
+"speed": 5.0
+}]
+
+[node name="AmmoPickup" type="Area3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.19097322, 0)
+script = ExtResource("1_8hruf")
+ammo_amount = 5
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.4179085, 0)
+shape = SubResource("BoxShape3D_8hruf")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="."]
+visible = false
+mesh = SubResource("BoxMesh_l77qi")
+
+[node name="AudioStreamPlayer3D" type="AudioStreamPlayer3D" parent="."]
+
+[node name="PickupParticles" type="GPUParticles3D" parent="."]
+emitting = false
+one_shot = true
+explosiveness = 1.0
+process_material = SubResource("ParticleProcessMaterial_auyfk")
+draw_pass_1 = SubResource("PlaneMesh_415br")
+
+[node name="AnimatedSprite3D" type="AnimatedSprite3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.0116119, 0)
+billboard = 1
+sprite_frames = SubResource("SpriteFrames_6ujnd")
+animation = &"smg_ammo"

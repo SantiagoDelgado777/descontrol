@@ -1,0 +1,14 @@
+[remap]
+
+importer="func_godot.map"
+type="Resource"
+uid="uid://ckhtpegg6xlke"
+path="res://.godot/imported/mapa-completo.map-c7b56dc5e3185571311f1e4578b365dd.tres"
+
+[deps]
+
+source_file="res://maps/mapa-completo.map"
+dest_files=["res://.godot/imported/mapa-completo.map-c7b56dc5e3185571311f1e4578b365dd.tres"]
+
+[params]
+

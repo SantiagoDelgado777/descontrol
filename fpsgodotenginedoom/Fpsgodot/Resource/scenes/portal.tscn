@@ -1,0 +1,53 @@
+[gd_scene load_steps=8 format=3 uid="uid://dq2phxkue2hyo"]
+
+[ext_resource type="Script" uid="uid://b3x0t4skws4uk" path="res://Resource/scripts/portal.gd" id="1_opfod"]
+[ext_resource type="Texture2D" uid="uid://dm43xau5o7lus" path="res://Resource/assets/SPRITES/PORTAL/SPR_PORTAL_GREEN.png" id="2_sp72m"]
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_sp72m"]
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_sp72m"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vwcda"]
+atlas = ExtResource("2_sp72m")
+region = Rect2(0, 0, 1024, 747)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_yhhqd"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_vwcda")
+}],
+"loop": true,
+"name": &"default",
+"speed": 12.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_sp72m"]
+
+[node name="Portal" type="Area3D"]
+script = ExtResource("1_opfod")
+portal_color = Color(0.8062145, 0.66312325, 0.8767588, 1)
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="."]
+mesh = SubResource("PlaneMesh_sp72m")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+transform = Transform3D(5, 0, 0, 0, 0.1, 0, 0, 0, 5, 0, 2, -2.3717422)
+shape = SubResource("CylinderShape3D_sp72m")
+
+[node name="AnimatedSprite3D" type="AnimatedSprite3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 1.8587754, -2.0941358)
+rotation_order = 0
+sprite_frames = SubResource("SpriteFrames_yhhqd")
+
+[node name="AudioStreamPlayer3D" type="AudioStreamPlayer3D" parent="."]
+
+[node name="GPUParticles3D" type="GPUParticles3D" parent="."]
+sub_emitter = NodePath(".")
+
+[node name="OmniLight3D" type="OmniLight3D" parent="."]
+
+[node name="AudioStreamPlayer3D_Effect" type="AudioStreamPlayer3D" parent="."]
+
+[node name="animation_player" type="AnimatedSprite3D" parent="."]
+sprite_frames = SubResource("SpriteFrames_sp72m")

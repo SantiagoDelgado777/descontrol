@@ -1,0 +1,178 @@
+[gd_scene load_steps=24 format=3 uid="uid://cd6xyqn8oxnms"]
+
+[ext_resource type="Script" uid="uid://dupsuuq08pab1" path="res://Resource/scripts/player/playerparkur.gd" id="1_l3bew"]
+[ext_resource type="Texture2D" uid="uid://b77fhkde0fgpf" path="res://Resource/assets/images/damageblood/damageblood.png" id="2_ud308"]
+[ext_resource type="Texture2D" uid="uid://ct001uohy6til" path="res://Resource/assets/images/shieldanimated/shieldbreak.png" id="3_jobvs"]
+[ext_resource type="Texture2D" uid="uid://dnf35ujltv8le" path="res://Resource/assets/images/shieldanimated/shieldhit.png" id="4_naqql"]
+[ext_resource type="Script" uid="uid://c86p1y5yle3g4" path="res://Resource/scripts/weapones/subfusil.gd" id="5_akgl5"]
+[ext_resource type="PackedScene" uid="uid://blhlysgmo0d43" path="res://Resource/Gun.glb" id="6_h2nbt"]
+[ext_resource type="AudioStream" uid="uid://4sw1hd4l4lwo" path="res://Resource/Gun.wav" id="7_l4agb"]
+[ext_resource type="Texture2D" uid="uid://d2yqufgy4y1mp" path="res://Resource/Effect.png" id="8_hfj4q"]
+[ext_resource type="ArrayMesh" uid="uid://dfphfpurl6o2y" path="res://Resource/assets/weapones/Subfusil/Subfusil.obj" id="9_haxo6"]
+[ext_resource type="Texture2D" uid="uid://dqbdbaobu0exw" path="res://Resource/assets/Texure/Metal007_1K-JPG/Metal007_1K-JPG_Roughness.jpg" id="10_nok04"]
+[ext_resource type="PackedScene" uid="uid://brhsu5cg366r2" path="res://Resource/scenes/Weapones/subfusil.tscn" id="11_3ykwy"]
+[ext_resource type="AudioStream" uid="uid://c2gf2x783kgru" path="res://Resource/assets/Sounds/soundspritekutter.wav" id="12_caes7"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_uypq0"]
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_ug80d"]
+gravity = Vector3(0, 0, 0)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_iw2sr"]
+transparency = 1
+shading_mode = 0
+albedo_texture = ExtResource("8_hfj4q")
+texture_filter = 0
+billboard_mode = 3
+particles_anim_h_frames = 1
+particles_anim_v_frames = 1
+particles_anim_loop = false
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_osyw6"]
+material = SubResource("StandardMaterial3D_iw2sr")
+size = Vector2(0.2, 0.2)
+orientation = 2
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_e7wqa"]
+metallic = 1.0
+metallic_specular = 0.51
+roughness_texture = ExtResource("10_nok04")
+uv1_scale = Vector3(0.5, 0.5, 0.5)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_qpmie"]
+albedo_color = Color(0.44308, 0.359388, 0.152018, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_8hpti"]
+material = SubResource("StandardMaterial3D_qpmie")
+size = Vector3(0.1, 1, 0.1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_vqu2x"]
+albedo_color = Color(0.310617, 0.310617, 0.310617, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_iymge"]
+material = SubResource("StandardMaterial3D_vqu2x")
+size = Vector3(0.2, 0.2, 0.4)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_xoxqq"]
+albedo_color = Color(0.309804, 0.309804, 0.309804, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_v8oso"]
+material = SubResource("StandardMaterial3D_xoxqq")
+size = Vector3(0.1, 0.8, 0.4)
+
+[node name="playerparkur" type="CharacterBody3D"]
+script = ExtResource("1_l3bew")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
+shape = SubResource("CapsuleShape3D_uypq0")
+
+[node name="Head" type="Node3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.7, 0)
+
+[node name="Camera3D" type="Camera3D" parent="Head"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 4.87352e-10, 0)
+fov = 109.3
+near = 0.005
+far = 100.0
+
+[node name="Blood" type="TextureRect" parent="Head/Camera3D"]
+modulate = Color(1, 1, 1, 0)
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_ud308")
+
+[node name="ShieldBreak" type="TextureRect" parent="Head/Camera3D"]
+modulate = Color(1, 1, 1, 0)
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("3_jobvs")
+
+[node name="ShieldHit" type="TextureRect" parent="Head/Camera3D"]
+modulate = Color(1, 1, 1, 0)
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("4_naqql")
+
+[node name="RayCast3D" type="RayCast3D" parent="Head/Camera3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.387176)
+target_position = Vector3(0, 0, -50)
+
+[node name="HitBox" type="RayCast3D" parent="Head/Camera3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.00624023, -0.0103304, -0.371877)
+target_position = Vector3(0, 0, -2)
+
+[node name="Gun" type="Node3D" parent="Head"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.0983973)
+script = ExtResource("5_akgl5")
+
+[node name="Gun2" parent="Head/Gun" instance=ExtResource("6_h2nbt")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.223013, -0.293887, -0.638555)
+
+[node name="Armature" parent="Head/Gun/Gun2" index="0"]
+visible = false
+
+[node name="Skeleton3D" parent="Head/Gun/Gun2/Armature" index="0"]
+bones/0/position = Vector3(-7.54845e-18, 0.0219356, 0.531404)
+bones/0/rotation = Quaternion(-0.707733, -9.20948e-17, -9.16537e-17, 0.70648)
+
+[node name="FireSound" type="AudioStreamPlayer" parent="Head/Gun"]
+stream = ExtResource("7_l4agb")
+volume_db = -3.628
+
+[node name="FireEffect" type="GPUParticles3D" parent="Head/Gun"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.222146, -0.256354, -1.50773)
+emitting = false
+amount = 1
+lifetime = 0.05
+one_shot = true
+process_material = SubResource("ParticleProcessMaterial_ug80d")
+draw_pass_1 = SubResource("PlaneMesh_osyw6")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Head/Gun"]
+
+[node name="Subfusil" type="MeshInstance3D" parent="Head/Gun"]
+transform = Transform3D(-3.61944e-06, 6.31776e-08, 1, 0.0174524, 0.999848, 0, -0.999848, 0.0174524, -3.61999e-06, 0.660493, -2.1865, -1.1255)
+visible = false
+layers = 129
+mesh = ExtResource("9_haxo6")
+surface_material_override/0 = SubResource("StandardMaterial3D_e7wqa")
+
+[node name="Subfusil2" parent="Head/Gun" instance=ExtResource("11_3ykwy")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1, 0)
+visible = false
+
+[node name="InteractionRayCast3D" type="RayCast3D" parent="Head"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.165872, 0)
+visible = false
+target_position = Vector3(0, -1, -1)
+
+[node name="spray" type="AudioStreamPlayer" parent="Head"]
+stream = ExtResource("12_caes7")
+
+[node name="MeleeWeapone" type="Node3D" parent="Head"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, -0.382, -0.62)
+visible = false
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Head/MeleeWeapone"]
+mesh = SubResource("BoxMesh_8hpti")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Head/MeleeWeapone/MeshInstance3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.351755, 0)
+mesh = SubResource("BoxMesh_iymge")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Head/MeleeWeapone/MeshInstance3D/MeshInstance3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.00719917, -0.28342)
+mesh = SubResource("BoxMesh_v8oso")
+
+[editable path="Head/Gun/Gun2"]
+[editable path="Head/Gun/Subfusil2"]

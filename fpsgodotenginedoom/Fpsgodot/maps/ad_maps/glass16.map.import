@@ -1,0 +1,14 @@
+[remap]
+
+importer="func_godot.map"
+type="Resource"
+uid="uid://bc6a4hajnof7j"
+path="res://.godot/imported/glass16.map-6fce5da863532c6132b5273e96480c96.tres"
+
+[deps]
+
+source_file="res://maps/ad_maps/glass16.map"
+dest_files=["res://.godot/imported/glass16.map-6fce5da863532c6132b5273e96480c96.tres"]
+
+[params]
+

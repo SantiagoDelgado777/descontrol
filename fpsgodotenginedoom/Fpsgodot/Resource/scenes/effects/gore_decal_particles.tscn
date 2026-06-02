@@ -1,0 +1,21 @@
+[gd_scene load_steps=6 format=3 uid="uid://7eqdbad10ebh"]
+
+[ext_resource type="Texture2D" uid="uid://b5s852tlx8sku" path="res://icon.svg" id="1_nphs0"]
+[ext_resource type="Script" uid="uid://cphb07kmnkrp3" path="res://Resource/scripts/Effects/OptimizedParticleSystem.gd" id="2_ojat7"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_qxbew"]
+albedo_texture = ExtResource("1_nphs0")
+
+[sub_resource type="QuadMesh" id="QuadMesh_p0fx7"]
+material = SubResource("StandardMaterial3D_qxbew")
+size = Vector2(4, 4)
+
+[sub_resource type="MultiMesh" id="MultiMesh_ipdl4"]
+mesh = SubResource("QuadMesh_p0fx7")
+
+[node name="gore_decal_particles" type="MultiMeshInstance3D"]
+multimesh = SubResource("MultiMesh_ipdl4")
+script = ExtResource("2_ojat7")
+lifetime = 10.0
+particle_count = 1
+effect_type = "gore_decal"

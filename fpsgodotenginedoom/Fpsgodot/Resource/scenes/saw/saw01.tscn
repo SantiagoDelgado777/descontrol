@@ -1,0 +1,35 @@
+[gd_scene load_steps=7 format=3 uid="uid://cih4on3vda6q7"]
+
+[ext_resource type="Script" uid="uid://dwc5busw7mcb0" path="res://Resource/scenes/saw/saw_01.gd" id="1_dlqjy"]
+[ext_resource type="Script" uid="uid://bihcvhd7elmhn" path="res://Resource/scripts/Systems/DamageAreaUniversal.gd" id="2_fw77g"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_nfie8"]
+size = Vector3(20, 5, 3)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_dlqjy"]
+size = Vector3(20, 5, 3)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_cw4lp"]
+size = Vector3(20, 5, 2)
+
+[sub_resource type="BoxMesh" id="BoxMesh_np74p"]
+size = Vector3(20, 5, 3)
+
+[node name="saw01" type="RigidBody3D"]
+script = ExtResource("1_dlqjy")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="."]
+mesh = SubResource("BoxMesh_nfie8")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+shape = SubResource("BoxShape3D_dlqjy")
+
+[node name="Damage" type="Area3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.53663945, 0)
+script = ExtResource("2_fw77g")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Damage"]
+shape = SubResource("BoxShape3D_cw4lp")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Damage"]
+mesh = SubResource("BoxMesh_np74p")

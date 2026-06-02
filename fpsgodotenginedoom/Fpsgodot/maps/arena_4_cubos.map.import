@@ -1,0 +1,14 @@
+[remap]
+
+importer="func_godot.map"
+type="Resource"
+uid="uid://c1spdboed2jw3"
+path="res://.godot/imported/arena_4_cubos.map-91a202e82d3a3d0b8750b252977e5478.tres"
+
+[deps]
+
+source_file="res://maps/arena_4_cubos.map"
+dest_files=["res://.godot/imported/arena_4_cubos.map-91a202e82d3a3d0b8750b252977e5478.tres"]
+
+[params]
+

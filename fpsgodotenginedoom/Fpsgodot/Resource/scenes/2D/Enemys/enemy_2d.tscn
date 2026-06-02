@@ -1,0 +1,80 @@
+[gd_scene load_steps=11 format=3 uid="uid://c75880ysrtur"]
+
+[ext_resource type="Script" uid="uid://r3qcsbb476p7" path="res://Resource/scripts/enemy_2d.gd" id="1_1foyd"]
+[ext_resource type="SpriteFrames" uid="uid://bovinxktdbrvd" path="res://Resource/scenes/2D/Enemys/enemy_2d.tres" id="2_wodek"]
+[ext_resource type="Texture2D" uid="uid://lbhyj6elpfts" path="res://Resource/assets/images/2D/explosion/explosion1.png" id="3_rt8tw"]
+[ext_resource type="Texture2D" uid="uid://dpbftm7fatau3" path="res://Resource/assets/images/2D/explosion/explosion2.png" id="4_i3awl"]
+[ext_resource type="Texture2D" uid="uid://cp25t1svvxq5t" path="res://Resource/assets/images/2D/explosion/explosion3.png" id="5_22r3h"]
+[ext_resource type="Texture2D" uid="uid://brxllbv40kl65" path="res://Resource/assets/images/2D/explosion/explosion4.png" id="6_1foyd"]
+[ext_resource type="Texture2D" uid="uid://dg0dbo8x1263p" path="res://Resource/assets/images/2D/explosion/explosion5.png" id="7_3lbpk"]
+[ext_resource type="Texture2D" uid="uid://cswjada7exolf" path="res://Resource/assets/images/2D/explosion/explosion6.png" id="8_7fveb"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_am8r6"]
+size = Vector2(42, 59)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_yvalb"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("3_rt8tw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_i3awl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_22r3h")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_1foyd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_3lbpk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_7fveb")
+}, {
+"duration": 1.0,
+"texture": null
+}],
+"loop": false,
+"name": &"Explosion",
+"speed": 10.0
+}]
+
+[node name="Enemy2D" type="Node2D" groups=["Enemy"]]
+script = ExtResource("1_1foyd")
+
+[node name="Area2D" type="Area2D" parent="." groups=["Enemy"]]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Area2D"]
+rotation = -6.28319
+scale = Vector2(0.5, 0.5)
+sprite_frames = ExtResource("2_wodek")
+animation = &"naveroja"
+autoplay = "naveroja"
+frame_progress = 0.0693984
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D"]
+visible = false
+position = Vector2(0, -1.5)
+shape = SubResource("RectangleShape2D_am8r6")
+
+[node name="VisibleOnScreenNotifier2D" type="VisibleOnScreenNotifier2D" parent="Area2D"]
+visible = false
+position = Vector2(0, -1.5)
+scale = Vector2(2.1, 2.95)
+
+[node name="Explosion" type="AnimatedSprite2D" parent="."]
+position = Vector2(13, -10)
+sprite_frames = SubResource("SpriteFrames_yvalb")
+animation = &"Explosion"
+frame = 6
+frame_progress = 1.0
+
+[node name="Audio" type="AudioStreamPlayer2D" parent="Explosion" groups=["Enemy"]]
+position = Vector2(-13, 10)
+
+[connection signal="area_entered" from="Area2D" to="." method="_on_area_2d_area_entered"]
+[connection signal="body_entered" from="Area2D" to="." method="_on_area_2d_body_entered"]
+[connection signal="screen_exited" from="Area2D/VisibleOnScreenNotifier2D" to="." method="_on_visible_on_screen_notifier_2d_screen_exited"]
+[connection signal="finished" from="Explosion/Audio" to="." method="_on_audio_stream_player_2d_finished"]

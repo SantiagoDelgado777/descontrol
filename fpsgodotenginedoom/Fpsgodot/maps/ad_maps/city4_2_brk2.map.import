@@ -1,0 +1,14 @@
+[remap]
+
+importer="func_godot.map"
+type="Resource"
+uid="uid://hesmwpyhh835"
+path="res://.godot/imported/city4_2_brk2.map-4e1d8b14213991bfd44b8748efceea28.tres"
+
+[deps]
+
+source_file="res://maps/ad_maps/city4_2_brk2.map"
+dest_files=["res://.godot/imported/city4_2_brk2.map-4e1d8b14213991bfd44b8748efceea28.tres"]
+
+[params]
+

@@ -1,0 +1,14 @@
+[remap]
+
+importer="func_godot.map"
+type="Resource"
+uid="uid://bl7vkfolgfkry"
+path="res://.godot/imported/mapa-completo-trabaja.map-28d2a7479cc11b219e6c7dfd47b8f1f0.tres"
+
+[deps]
+
+source_file="res://maps/mapa-completo-trabaja.map"
+dest_files=["res://.godot/imported/mapa-completo-trabaja.map-28d2a7479cc11b219e6c7dfd47b8f1f0.tres"]
+
+[params]
+

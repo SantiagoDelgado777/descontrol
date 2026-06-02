@@ -1,0 +1,113 @@
+===========================================================================
+Advanced engine needed  : Limit Removing
+Primary purpose         : Single Player
+===========================================================================
+Title                   : AUGER;ZENITH
+Filename                : DBP37_AUGZEN.wad
+Release date            : July 23rd, 2021
+Author                  : Doomer Boards Community
+Email Address           : [redacted]
+Other Files By Author   : DBP 1-36 and even further beyond!
+Misc. Author Info       : This month's project lead was SuperCupcakeTactics.
+Description             : AUGER;ZENITH is a limit-removing project brought to you by us the Doomer Boards planet hackers. AUGER;ZENITH is also the ULTIMATE CYBERPUNK DOOM PROJECT. This MegaWAD features 21 maps of neon-soaked cyberpunk adventure greatness! 
+------------------------------------------------------------------------------------------------------------------
+THIS WAD IS DEDICATED TO ALL THOSE CYBERPUNKS WHO FIGHT AGAINST INJUSTICE AND CORRUPTION EVERY DAY OF THEIR LIVES.
+------------------------------------------------------------------------------------------------------------------
+Additional credits       : id Software, Raven Software, 3D Realms, Banjo Software, SEGA, Konami, Engine Technology CO. LTD, 
+Team TNT, KnightCop (Mount Fuji Vaporwave graphic), NeoWorm (original Blade Runner blaster sprites), Princess Prozac (neon artwork), 
+Astolfo Alter (HOME - Resonance MIDI), Lobo, Ketmar Dark, jazzisthebestformofmusic.tumblr.com, Psyrus, Captain Toenail, Thfpjct, Jimmy, 
+xvertigox, gokuma, LoneAlpha2401, nootrac4571, doom_dude, Gez, Gifty, Solmyr, Dusk, Reactor, Realm667, MrZzul, stxvile, katarn11, MeowgiTV, 
+Colossus_afps, ozymandias81, skepticist, grrfield, galileo31dos01, P41R47, VanaheimRanger, hakros, memfis, and all of you reading this because you all deserve more credit.
+Thank you for your support!
+===========================================================================
+
+Lore: 
+--- Neo Shotkon City 2198 A.D. ---
+
+In the recesses of cyberspace, a maelstrom of evil blood infected the pneumatic tubes of
+global biocomputing. The dark consciousness recruited every semblance of artificial
+intelligence lost within seas of metadata, each spanning across decades of technological
+and societal struggle since the 21st century. Each node resonating with ethereal desires,
+conduits of unknowing interaction between beings of differing worlds. This technology
+opened the door to monsters familiar only to itself: Demonic natures attracting one another,
+wishing for a new home, yearning for their own creators. The Motherboard is lonely no
+more.
+
+* What is included *
+
+New levels              : 21 (+1 "Thanks for Playing" ending credits map)
+Sounds                  : Yes
+Music                   : Yes
+Graphics                : Yes
+Dehacked/BEX Patch      : Yes
+Demos                   : Yes
+Other                   : PLAYPAL, GLDEFs, DECORATE, MAPINFO, SNDINFO, DEHACKED
+Other files required    : None
+
+* Play Information *
+
+Game                    : DOOM 2: Hell on Earth
+Map #                   : MAP01 - MAP22
+Single Player           : Designed for
+Cooperative 2-4 Player  : Yes :)
+Deathmatch 2-4 Player   : Nope
+Other game styles       : None
+Difficulty Settings     : Implemented though not for every map
+
+* Construction *
+
+Base                    : New from scratch
+Build Time              : June - July 2021
+Editor(s) used          : Ultimate Doom Builder, WhackED 4, Slade 3, Piskel, Notepad
+Known Bugs              : none
+May Not Run With        : Vanilla and Chocolate Doom
+Tested With             : Crispy Doom, GZDoom, PRBoom+, Doom Retro, Zandronum, dsda-doom, LZDoom
+Tested by		: SuperCupcakeTactics, 40oz, Matador, Lunch Lunch, JadingTsunami, VigilantDoomer
+
+* Map Details *
+
+MAPxx | Author | Music | Title 
+
+MAP01: SuperCupcakeTactics | One Night in Neo Kobe City | Glass Messiah
+MAP02: 40oz | HOME - Resonance | Financial
+MAP03: Matador | Sonic CD Stardust Speedway House Mix | Starlight Square
+MAP04: Joe-ilya | Gene Gadget Zone: Act 1 from Sonic 3D Blast | Meat Mincer
+MAP05: SuperCupcakeTactics & Redead-ITA | Streets of Rage 1 Stage 1 | Mega-City Vengeance
+MAP06: Lunch Lunch | Psyrus - Crystalline | Android District
+MAP07: Fryuko | Shinobi 3 Whirlwind | Cyberkill
+MAP08: Valkiriforce | Ninja Warriors Stage 4 | Corporate Loophole
+MAP09: Washing Machine Enthusiasts | Undertale CORE | The Last Resort
+MAP10: Chris Moyer | Escape from New York theme | Photon Geyser
+MAP11: JadingTsunami | Streets of Rage 2 Stage 4 1 | Neon Artifacts
+MAP12: 40oz | D_E1M7 from Ultimate Doom | Altered States
+MAP13: Lunch Lunch | Ghost in the Shell - Floating Museum | Lower Salt Lake City
+MAP14: JadingTsunami | Streets of Rage 2 Stage 3 Dreamer | Azure Wasteland
+MAP15: SuperCupcakeTactics | Killer 7 - Rave On | The Vinculum Gate
+MAP16: Peerdolius | Streets of Rage 2 Max Man | Neo-Bronx Rumble
+MAP17: SuperCupcakeTactics | Psyrus - Cybernetic | Luminescent Synapse
+MAP18: Fryuko | Streets of Rage 1 Stage 3 | Miami Anomaly
+MAP19: 40oz | Electric Toothbrush from Jet Set Radio | Sunset Plaza
+MAP20: 40oz | Streets of Rage 2 Stage 1 | Electric Rave
+MAP21: SuperCupcakeTactics | Ninja Warriors - Final Boss | The Cynet Reaper 
+MAP22: SuperCupcakeTactics & JadingTsunami | Twilight of Neo Kobe City | Twilight of Neo Shotkon City
+
+* Info *
+
+This is part of the Doomer Boards Project (DBP) series. If you liked what 
+you played, please consider helping with our future projects! We could 
+always use mappers, testers, and helpful comments. 
+
+* Copyright / Permissions *
+
+Authors MAY use the contents of this file as a base for modification or
+reuse. Provide credit if you do use anything from this WAD, and feel free to
+ask about any of it. Permissions have been obtained from original authors 
+for any of their resources modified or included in this file. 
+
+You MAY distribute this file, provided you include this text file, with no
+modifications.  You may distribute this file in any electronic format (BBS,
+Diskette, CD, etc) as long as you include this file intact.
+
+* Where to get the file that this text file describes *
+
+The Usual: ftp://archives.3dgamers.com/pub/idgames/ and mirrors

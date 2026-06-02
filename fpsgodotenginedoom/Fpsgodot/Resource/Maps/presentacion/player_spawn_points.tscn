@@ -1,0 +1,36 @@
+[gd_scene load_steps=6 format=3 uid="uid://dq1fm6y1h8cdu"]
+
+[ext_resource type="Material" uid="uid://cs0b6fkopuajk" path="res://Resource/assets/Materials/nuevatextura1.tres" id="1_sjrna"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_c2tye"]
+transparency = 1
+albedo_color = Color(0.38039216, 0.105882354, 1, 0.45882353)
+
+[sub_resource type="SphereMesh" id="SphereMesh_sjrna"]
+material = SubResource("StandardMaterial3D_c2tye")
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_o1ws4"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_sjrna"]
+size = Vector3(2, 2, 2)
+
+[node name="PlayerSpawnPoints" type="Node3D"]
+
+[node name="DefaultSpawn" type="Marker3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.4869311, 0)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="."]
+mesh = SubResource("SphereMesh_sjrna")
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.34464055, 0)
+material_override = ExtResource("1_sjrna")
+mesh = SubResource("PlaneMesh_o1ws4")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="MeshInstance3D2"]
+collision_layer = 2
+collision_mask = 7
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="MeshInstance3D2/StaticBody3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1.104852, 0)
+shape = SubResource("BoxShape3D_sjrna")

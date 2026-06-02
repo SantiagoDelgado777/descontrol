@@ -1,0 +1,14 @@
+[remap]
+
+importer="func_godot.map"
+type="Resource"
+uid="uid://bt554kod7qiw8"
+path="res://.godot/imported/wood09.map-af353ad4bc0a83bdff1131f15bd8394f.tres"
+
+[deps]
+
+source_file="res://maps/ad_maps/wood09.map"
+dest_files=["res://.godot/imported/wood09.map-af353ad4bc0a83bdff1131f15bd8394f.tres"]
+
+[params]
+

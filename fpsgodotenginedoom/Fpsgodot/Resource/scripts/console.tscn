@@ -1,0 +1,40 @@
+[gd_scene load_steps=3 format=3 uid="uid://cjtpdheg7sx56"]
+
+[ext_resource type="Script" uid="uid://6k36gbc3aikp" path="res://Resource/scripts/console.gd" id="1_hsvyh"]
+[ext_resource type="Theme" uid="uid://cdri7f47vlimr" path="res://Resource/assets/settings/theme.tres" id="2_fbyd1"]
+
+[node name="Console" type="CanvasLayer"]
+script = ExtResource("1_hsvyh")
+
+[node name="ConsoleContainer" type="ColorRect" parent="."]
+custom_minimum_size = Vector2(50, 50)
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 8
+size_flags_vertical = 0
+
+[node name="MarginContainer" type="MarginContainer" parent="ConsoleContainer"]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="ConsoleContainer/MarginContainer"]
+layout_mode = 2
+
+[node name="OutputLog" type="RichTextLabel" parent="ConsoleContainer/MarginContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="InputField" type="LineEdit" parent="ConsoleContainer/MarginContainer/VBoxContainer"]
+layout_mode = 2
+theme = ExtResource("2_fbyd1")
+placeholder_text = " \"Escribe un comando o mensaje de chat...\""
+
+[node name="ToggleButton" type="Button" parent="."]
+offset_left = 159.0
+offset_top = 6.0
+offset_right = 177.0
+offset_bottom = 37.0
+text = "~"

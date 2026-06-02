@@ -1,0 +1,190 @@
+[gd_scene load_steps=11 format=3 uid="uid://bjxmgswabhbek"]
+
+[ext_resource type="Script" uid="uid://2wbcgtevadlb" path="res://Resource/scripts/ui/subtitle_manager.gd" id="1_hq8cx"]
+[ext_resource type="LabelSettings" uid="uid://0ib44jxxiyxf" path="res://Resource/font/labelsetting/player.tres" id="2_k2kkn"]
+[ext_resource type="AudioStream" uid="uid://dt1urhgo5xjlp" path="res://Resource/assets/Sounds/Sub/1.ogg" id="3_tbea7"]
+[ext_resource type="Texture2D" uid="uid://du16pj6jklivo" path="res://Resource/assets/images/2D/iasinx/iasinxeldesarrollador1-Sheet1.png" id="4_meuwi"]
+[ext_resource type="Texture2D" uid="uid://cd71yuf3bir8n" path="res://Resource/assets/images/2D/iasinx/iasinxeldesarrollador1-Sheet2.png" id="5_81n8d"]
+[ext_resource type="Texture2D" uid="uid://bhi3jjunk5yt1" path="res://Resource/assets/images/2D/iasinx/iasinxeldesarrollador1-Sheet3.png" id="6_rawx7"]
+[ext_resource type="Texture2D" uid="uid://dg4tx04p4nwgu" path="res://Resource/assets/images/2D/iasinx/iasinxeldesarrollador1-Sheet4.png" id="7_ndgn0"]
+[ext_resource type="Texture2D" uid="uid://bmv4fl3sdxued" path="res://Resource/assets/images/2D/iasinx/iasinxeldesarrollador1-Sheet5.png" id="8_p8fft"]
+[ext_resource type="Texture2D" uid="uid://diwdo358mo64d" path="res://Resource/assets/images/2D/iasinx/iasinxeldesarrollador1-Sheet6.png" id="9_bi3yx"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_bf3f4"]
+animations = [{
+"frames": [],
+"loop": false,
+"name": &"disappear",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("4_meuwi")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_81n8d")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_rawx7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_ndgn0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_p8fft")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_bi3yx")
+}],
+"loop": false,
+"name": &"talk",
+"speed": 1.0
+}]
+
+[node name="CanvasLayer" type="CanvasLayer"]
+layer = 10
+script = ExtResource("1_hq8cx")
+
+[node name="SubtitleContainer" type="Panel" parent="."]
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -427.0
+offset_top = -849.0
+offset_right = 493.0
+offset_bottom = -811.0
+grow_horizontal = 2
+grow_vertical = 0
+scale = Vector2(0.9506487, 0.90749305)
+metadata/_edit_use_anchors_ = true
+
+[node name="SubtitleLabel" type="Label" parent="SubtitleContainer"]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.375
+anchor_top = 0.5
+anchor_right = 0.375
+anchor_bottom = 0.5
+offset_left = -346.0
+offset_top = -17.0
+offset_right = 574.0
+offset_bottom = 16.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(0.96281505, 1)
+label_settings = ExtResource("2_k2kkn")
+metadata/_edit_use_anchors_ = true
+
+[node name="ComboContainer" type="Panel" parent="."]
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = 312.0
+offset_top = -611.0
+offset_right = 1232.0
+offset_bottom = -573.0
+grow_horizontal = 2
+grow_vertical = 0
+scale = Vector2(0.9506487, 0.90749305)
+metadata/_edit_use_anchors_ = true
+
+[node name="ComboLabel" type="Label" parent="ComboContainer"]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.375
+anchor_top = 0.5
+anchor_right = 0.375
+anchor_bottom = 0.5
+offset_left = -346.0
+offset_top = -17.0
+offset_right = 574.0
+offset_bottom = 16.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(0.96281505, 1)
+label_settings = ExtResource("2_k2kkn")
+metadata/_edit_use_anchors_ = true
+
+[node name="ItemContainer" type="Panel" parent="."]
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = 292.0
+offset_top = -534.0
+offset_right = 1212.0
+offset_bottom = -496.0
+grow_horizontal = 2
+grow_vertical = 0
+scale = Vector2(0.9506487, 0.90749305)
+metadata/_edit_use_anchors_ = true
+
+[node name="ItemLabel" type="Label" parent="ItemContainer"]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.375
+anchor_top = 0.5
+anchor_right = 0.375
+anchor_bottom = 0.5
+offset_left = -346.0
+offset_top = -17.0
+offset_right = 574.0
+offset_bottom = 16.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(0.96281505, 1)
+label_settings = ExtResource("2_k2kkn")
+metadata/_edit_use_anchors_ = true
+
+[node name="EnemyContainer" type="Panel" parent="."]
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -454.0
+offset_top = -276.0
+offset_right = 466.0
+offset_bottom = -238.0
+grow_horizontal = 2
+grow_vertical = 0
+scale = Vector2(0.9506487, 0.90749305)
+metadata/_edit_use_anchors_ = true
+
+[node name="EnemyLabel" type="Label" parent="EnemyContainer"]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.375
+anchor_top = 0.5
+anchor_right = 0.375
+anchor_bottom = 0.5
+offset_left = -346.0
+offset_top = -17.0
+offset_right = 574.0
+offset_bottom = 16.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(0.96281505, 1)
+label_settings = ExtResource("2_k2kkn")
+metadata/_edit_use_anchors_ = true
+
+[node name="SubtitleTimer" type="Timer" parent="."]
+
+[node name="ComboTimer" type="Timer" parent="."]
+
+[node name="EnemyTimer" type="Timer" parent="."]
+
+[node name="ItemTimer" type="Timer" parent="."]
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer3D" parent="."]
+stream = ExtResource("3_tbea7")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+position = Vector2(944, 422)
+sprite_frames = SubResource("SpriteFrames_bf3f4")
+animation = &"talk"

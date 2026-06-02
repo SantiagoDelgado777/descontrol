@@ -1,0 +1,14 @@
+[remap]
+
+importer="func_godot.map"
+type="Resource"
+uid="uid://bn8lqc3vs4jlq"
+path="res://.godot/imported/mapa-rock-brush.map-3805e18d21edd8873e23bbd4346af455.tres"
+
+[deps]
+
+source_file="res://maps/mapa-rock-brush.map"
+dest_files=["res://.godot/imported/mapa-rock-brush.map-3805e18d21edd8873e23bbd4346af455.tres"]
+
+[params]
+

@@ -1,0 +1,14 @@
+[remap]
+
+importer="func_godot.map"
+type="Resource"
+uid="uid://lj6jyqxwpf8x"
+path="res://.godot/imported/arena_completa.map-37cd5a0d8941d9e4579c0878c6825fa7.tres"
+
+[deps]
+
+source_file="res://maps/arena_completa.map"
+dest_files=["res://.godot/imported/arena_completa.map-37cd5a0d8941d9e4579c0878c6825fa7.tres"]
+
+[params]
+

@@ -1,0 +1,9 @@
+[gd_scene load_steps=3 format=3 uid="uid://c3fy02d8n1g1d"]
+
+[ext_resource type="PackedScene" uid="uid://bryh8v6sk63g6" path="res://Resource/scenes/infiernolaboral/enemy_base.tscn" id="1_base"]
+[ext_resource type="Script" uid="uid://q33y2frproy3" path="res://Resource/scripts/enemies/types/grenadier_enemy.gd" id="2_script"]
+
+[node name="GrenadierEnemy" instance=ExtResource("1_base")]
+collision_layer = 1
+collision_mask = 6
+script = ExtResource("2_script")

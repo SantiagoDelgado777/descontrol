@@ -1,0 +1,18 @@
+[gd_scene load_steps=6 format=3 uid="uid://b1jkds01f411n"]
+
+[ext_resource type="Script" uid="uid://cphb07kmnkrp3" path="res://Resource/scripts/Effects/OptimizedParticleSystem.gd" id="1_ipdl4"]
+[ext_resource type="Texture2D" uid="uid://6ytq7wc1kkhf" path="res://textures/particles/smoke_sheet.png" id="1_pinmx"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_qxbew"]
+albedo_texture = ExtResource("1_pinmx")
+
+[sub_resource type="QuadMesh" id="QuadMesh_p0fx7"]
+material = SubResource("StandardMaterial3D_qxbew")
+
+[sub_resource type="MultiMesh" id="MultiMesh_ipdl4"]
+mesh = SubResource("QuadMesh_p0fx7")
+
+[node name="SparkParticles" type="MultiMeshInstance3D"]
+multimesh = SubResource("MultiMesh_ipdl4")
+script = ExtResource("1_ipdl4")
+effect_type = "spark"

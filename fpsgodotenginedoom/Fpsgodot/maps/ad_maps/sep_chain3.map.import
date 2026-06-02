@@ -1,0 +1,14 @@
+[remap]
+
+importer="func_godot.map"
+type="Resource"
+uid="uid://nfbx2tp4yhi8"
+path="res://.godot/imported/sep_chain3.map-544e63db6cb8996b0f3758b532ffdd00.tres"
+
+[deps]
+
+source_file="res://maps/ad_maps/sep_chain3.map"
+dest_files=["res://.godot/imported/sep_chain3.map-544e63db6cb8996b0f3758b532ffdd00.tres"]
+
+[params]
+

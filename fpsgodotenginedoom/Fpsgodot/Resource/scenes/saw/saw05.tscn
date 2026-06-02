@@ -1,0 +1,31 @@
+[gd_scene load_steps=6 format=3 uid="uid://cke5du17lf2eu"]
+
+[ext_resource type="Script" uid="uid://ve3ps855wi06" path="res://Resource/scenes/saw/saw_05.gd" id="1_amodr"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_s3obo"]
+size = Vector3(2, 10, 2)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_amodr"]
+size = Vector3(2, 0.1, 2)
+
+[sub_resource type="BoxMesh" id="BoxMesh_amodr"]
+size = Vector3(4, 0.5, 4)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_w6cin"]
+size = Vector3(4, 0.5, 4)
+
+[node name="saw05" type="RigidBody3D"]
+script = ExtResource("1_amodr")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="."]
+mesh = SubResource("BoxMesh_s3obo")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+shape = SubResource("BoxShape3D_amodr")
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.996542, 0.244272, -0.138388)
+mesh = SubResource("BoxMesh_amodr")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="MeshInstance3D2"]
+shape = SubResource("BoxShape3D_w6cin")

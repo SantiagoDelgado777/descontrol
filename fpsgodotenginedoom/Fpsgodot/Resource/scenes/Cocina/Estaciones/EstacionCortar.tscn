@@ -1,0 +1,54 @@
+[gd_scene load_steps=6 format=3 uid="uid://uby4mkcr0vyw"]
+
+[ext_resource type="Script" uid="uid://c1ktcusc031bu" path="res://Resource/scenes/Cocina/Estaciones/EstacionCortar.gd" id="1_gxoy4"]
+[ext_resource type="Texture2D" uid="uid://d0e8xvfpq46cx" path="res://Resource/assets/SPRITES/COCINA/kitchen1_picar.png" id="2_27hry"]
+[ext_resource type="Texture2D" uid="uid://n84nqrqrl0b3" path="res://icon.svg" id="2_ablad"]
+[ext_resource type="PackedScene" uid="uid://dq4k42kfuj78k" path="res://Resource/scenes/Cocina/UI/UI_Cortar.tscn" id="3_ablad"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_1tfv7"]
+size = Vector2(308.19, 425.158)
+
+[node name="EstacionCortar" type="Area2D" groups=["estaciones"]]
+collision_layer = 3
+collision_mask = 4
+script = ExtResource("1_gxoy4")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(109, 65.5913)
+scale = Vector2(4.2439, 3.73187)
+texture = ExtResource("2_27hry")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(175, 27.5791)
+shape = SubResource("RectangleShape2D_1tfv7")
+
+[node name="MinijuegoContainer" type="Node2D" parent="."]
+visible = false
+
+[node name="BarraProgreso" type="ProgressBar" parent="MinijuegoContainer"]
+offset_left = 17.0
+offset_top = 60.0
+offset_right = 77.0
+offset_bottom = 87.0
+
+[node name="CursorBarra" type="Sprite2D" parent="MinijuegoContainer"]
+position = Vector2(134, 22)
+scale = Vector2(0.183594, 0.148438)
+texture = ExtResource("2_ablad")
+
+[node name="ZonaObjetivo" type="TextureRect" parent="MinijuegoContainer"]
+offset_left = 37.0
+offset_top = 7.0
+offset_right = 77.0
+offset_bottom = 47.0
+
+[node name="CirculoMinijuego" type="Sprite2D" parent="MinijuegoContainer"]
+position = Vector2(156, 96)
+scale = Vector2(0.21875, 0.203125)
+texture = ExtResource("2_ablad")
+
+[node name="UI_Cortar" parent="." instance=ExtResource("3_ablad")]
+visible = false
+
+[node name="SpriteIngrediente" type="Sprite2D" parent="."]
+visible = false

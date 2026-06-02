@@ -1,0 +1,115 @@
+[gd_scene load_steps=2 format=3 uid="uid://07qtjotan32y"]
+
+[ext_resource type="Script" uid="uid://cux8nsj2mpx30" path="res://Resource/scripts/editor_mapping.gd" id="1_upv5v"]
+
+[node name="EditorMapping" type="Control"]
+layout_mode = 3
+anchors_preset = 0
+script = ExtResource("1_upv5v")
+
+[node name="ColorRect" type="ColorRect" parent="."]
+modulate = Color(1, 1, 1, 0.44313726)
+layout_mode = 0
+offset_right = 499.0
+offset_bottom = 261.0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="."]
+layout_mode = 0
+offset_right = 492.0
+offset_bottom = 256.0
+metadata/_edit_use_anchors_ = true
+
+[node name="HBoxContainer" type="HBoxContainer" parent="VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 0
+
+[node name="Label" type="Label" parent="VBoxContainer/HBoxContainer"]
+layout_mode = 2
+text = "DITOR DE MAPAS"
+
+[node name="ExitButton" type="Button" parent="VBoxContainer/HBoxContainer"]
+layout_mode = 2
+text = "ExitButton"
+
+[node name="HSplitContainer" type="HSplitContainer" parent="VBoxContainer"]
+layout_mode = 2
+collapsed = true
+
+[node name="ToolPanel" type="VBoxContainer" parent="VBoxContainer/HSplitContainer"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="VBoxContainer/HSplitContainer/ToolPanel"]
+layout_mode = 2
+text = "HERRAMIENTAS"
+
+[node name="GridContainer" type="GridContainer" parent="VBoxContainer/HSplitContainer/ToolPanel"]
+layout_mode = 2
+columns = 2
+
+[node name="SelectButton" type="Button" parent="VBoxContainer/HSplitContainer/ToolPanel/GridContainer"]
+layout_mode = 2
+text = "SelectButton"
+
+[node name="LineButton" type="Button" parent="VBoxContainer/HSplitContainer/ToolPanel/GridContainer"]
+layout_mode = 2
+text = "LineButton"
+
+[node name="RectButton" type="Button" parent="VBoxContainer/HSplitContainer/ToolPanel/GridContainer"]
+layout_mode = 2
+text = "RectButton"
+
+[node name="EllipseButton" type="Button" parent="VBoxContainer/HSplitContainer/ToolPanel/GridContainer"]
+layout_mode = 2
+text = "EllipseButton"
+
+[node name="VertexButton" type="Button" parent="VBoxContainer/HSplitContainer/ToolPanel/GridContainer"]
+layout_mode = 2
+text = "VertexButton"
+
+[node name="GridButton" type="Button" parent="VBoxContainer/HSplitContainer/ToolPanel/GridContainer"]
+layout_mode = 2
+text = "GridButton"
+
+[node name="HSeparator" type="HSeparator" parent="VBoxContainer/HSplitContainer/ToolPanel"]
+layout_mode = 2
+
+[node name="TexturePanel" type="VBoxContainer" parent="VBoxContainer/HSplitContainer/ToolPanel"]
+layout_mode = 2
+
+[node name="TEXTURAS SECTOR" type="Label" parent="VBoxContainer/HSplitContainer/ToolPanel/TexturePanel"]
+layout_mode = 2
+text = "TEXTURAS SECTOR"
+
+[node name="FloorTexture" type="Button" parent="VBoxContainer/HSplitContainer/ToolPanel/TexturePanel"]
+layout_mode = 2
+text = "FloorTexture"
+
+[node name="CeilingTexture" type="Button" parent="VBoxContainer/HSplitContainer/ToolPanel/TexturePanel"]
+layout_mode = 2
+text = "CeilingTexture"
+
+[node name="ViewportContainer" type="PanelContainer" parent="VBoxContainer/HSplitContainer"]
+layout_mode = 2
+
+[node name="SubViewport" type="SubViewport" parent="VBoxContainer/HSplitContainer/ViewportContainer"]
+
+[node name="Canvas" type="Control" parent="VBoxContainer/HSplitContainer/ViewportContainer/SubViewport"]
+layout_mode = 3
+anchors_preset = 0
+offset_left = 239.0
+offset_top = 35.0
+offset_right = 492.0
+offset_bottom = 268.0
+
+[node name="HBoxContainer" type="HBoxContainer" parent="VBoxContainer/HSplitContainer"]
+layout_mode = 2
+
+[node name="StatusLabel" type="Label" parent="VBoxContainer/HSplitContainer/HBoxContainer"]
+layout_mode = 2
+text = "StatusLabel"
+
+[node name="Label" type="Label" parent="VBoxContainer/HSplitContainer/HBoxContainer"]
+layout_mode = 2
+text = "rid: 32 | Snap: ON"
+
+[node name="TextureBrowser" type="PopupPanel" parent="."]

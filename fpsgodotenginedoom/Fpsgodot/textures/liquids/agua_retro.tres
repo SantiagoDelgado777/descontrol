@@ -1,0 +1,9 @@
+[gd_resource type="ShaderMaterial" load_steps=3 format=3 uid="uid://c80dakrjn6qjw"]
+
+[ext_resource type="Shader" uid="uid://8tgd0nrehl33" path="res://textures/liquids/agua_retro.gdshadeagua_movimiento.gdshader" id="1_wlaao"]
+[ext_resource type="Texture2D" uid="uid://plo2e2aro50i" path="res://textures/liquids/WATER1.png" id="2_5rq6q"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_wlaao")
+shader_parameter/textura_agua = ExtResource("2_5rq6q")

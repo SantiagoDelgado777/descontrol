@@ -1,0 +1,316 @@
+[gd_scene load_steps=23 format=3 uid="uid://ceri25v3lofk"]
+
+[ext_resource type="Script" uid="uid://c0al3th66wvrr" path="res://Resource/scripts/camera/cameratarget.gd" id="1_wyvrm"]
+[ext_resource type="PackedScene" uid="uid://djxv6bu1bagbx" path="res://Resource/Soldier.glb" id="2_opn12"]
+[ext_resource type="Texture2D" uid="uid://djn7j8ic27kaa" path="res://Resource/assets/images/2D/jobaplication.png" id="3_ed752"]
+[ext_resource type="Script" uid="uid://dp3w84wp11qyk" path="res://guics_16.gd" id="4_noii2"]
+[ext_resource type="Texture2D" uid="uid://cb7ucf7n1qohc" path="res://Resource/assets/images/shield.png" id="5_mfafp"]
+[ext_resource type="Texture2D" uid="uid://7oguejosv1cp" path="res://Resource/assets/images/health.png" id="6_pxomb"]
+[ext_resource type="Texture2D" uid="uid://b5lc4pdp62tw" path="res://Resource/assets/labeerinto/ajopng.png" id="7_g5ckj"]
+[ext_resource type="Texture2D" uid="uid://80w3pjkxx7p3" path="res://Resource/assets/labeerinto/ajodark.png" id="8_4a00o"]
+[ext_resource type="Texture2D" uid="uid://vygk5r2hs0vk" path="res://Resource/assets/images/time.png" id="9_vptug"]
+[ext_resource type="Texture2D" uid="uid://dp68ib4bjtdk5" path="res://Resource/assets/images/bullet.png" id="10_2grln"]
+[ext_resource type="Texture2D" uid="uid://drdt054l53fmw" path="res://Resource/assets/images/m4ai5.png" id="11_vv11h"]
+[ext_resource type="Texture2D" uid="uid://dp3ac5rduwvjv" path="res://Resource/assets/images/map.png" id="12_1ofor"]
+[ext_resource type="Texture2D" uid="uid://cqi5538xvcirk" path="res://Resource/assets/doom2dsrptie/assets/Sprite-0001Gun-Sheet-Sheet.Png" id="13_0ns2h"]
+[ext_resource type="Texture2D" uid="uid://dms51th3nk4tu" path="res://Resource/assets/images/mirita.png" id="14_5g7gj"]
+[ext_resource type="PackedScene" uid="uid://c60ml1ywsevjn" path="res://Resource/scenes/camera/playernormal/camera_playerfps.tscn" id="15_mfafp"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_m3t7v"]
+size = Vector3(1.3, 1.5, 0.1)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_35iej"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("7_g5ckj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_4a00o")
+}],
+"loop": true,
+"name": &"Idle",
+"speed": 5.0
+}]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ds5cf"]
+atlas = ExtResource("13_0ns2h")
+region = Rect2(0, 0, 159, 159)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bb5cc"]
+atlas = ExtResource("13_0ns2h")
+region = Rect2(159, 0, 159, 159)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vvinr"]
+atlas = ExtResource("13_0ns2h")
+region = Rect2(318, 0, 159, 159)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_p31ct"]
+atlas = ExtResource("13_0ns2h")
+region = Rect2(477, 0, 159, 159)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_jt3cg"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ds5cf")
+}],
+"loop": false,
+"name": &"fall",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ds5cf")
+}],
+"loop": false,
+"name": &"idle",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ds5cf")
+}],
+"loop": false,
+"name": &"idle_doom",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ds5cf")
+}],
+"loop": false,
+"name": &"jump",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ds5cf")
+}],
+"loop": false,
+"name": &"run",
+"speed": 1.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bb5cc")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_vvinr")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_p31ct")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ds5cf")
+}],
+"loop": false,
+"name": &"shot",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bb5cc")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_vvinr")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_p31ct")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ds5cf")
+}],
+"loop": false,
+"name": &"shot_dun",
+"speed": 3.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bb5cc")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_vvinr")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_p31ct")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ds5cf")
+}],
+"loop": false,
+"name": &"shot_fall",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bb5cc")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_vvinr")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_p31ct")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ds5cf")
+}],
+"loop": false,
+"name": &"shot_jump",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bb5cc")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_vvinr")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_p31ct")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ds5cf")
+}],
+"loop": false,
+"name": &"shot_stand",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bb5cc")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_vvinr")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_p31ct")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ds5cf")
+}],
+"loop": false,
+"name": &"shot_walk",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ds5cf")
+}],
+"loop": true,
+"name": &"walk",
+"speed": 5.0
+}]
+
+[node name="camerafollow" type="CharacterBody3D" groups=["Enemy", "enemy"]]
+script = ExtResource("1_wyvrm")
+
+[node name="Soldier" parent="." instance=ExtResource("2_opn12")]
+visible = false
+
+[node name="NavigationAgent3D" type="NavigationAgent3D" parent="."]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.934742, 0)
+shape = SubResource("BoxShape3D_m3t7v")
+
+[node name="RayCast3D" type="RayCast3D" parent="."]
+
+[node name="Sprite3D" type="Sprite3D" parent="."]
+transform = Transform3D(0.2, 0, 0, 0, 0.2, 0, 0, 0, 0.2, 0, 0.787216, 0.0330515)
+texture = ExtResource("3_ed752")
+
+[node name="Guics16" type="CanvasLayer" parent="."]
+script = ExtResource("4_noii2")
+
+[node name="GunBase" type="Control" parent="Guics16"]
+layout_mode = 3
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="shield" type="Sprite2D" parent="Guics16/GunBase"]
+position = Vector2(-226, 135)
+texture = ExtResource("5_mfafp")
+
+[node name="health" type="Sprite2D" parent="Guics16/GunBase"]
+position = Vector2(-299, 136)
+texture = ExtResource("6_pxomb")
+
+[node name="ajo" type="AnimatedSprite2D" parent="Guics16/GunBase"]
+visible = false
+position = Vector2(144, 80)
+scale = Vector2(0.553846, 0.504392)
+sprite_frames = SubResource("SpriteFrames_35iej")
+animation = &"Idle"
+flip_h = true
+
+[node name="time" type="Sprite2D" parent="Guics16/GunBase"]
+position = Vector2(-21, -204)
+texture = ExtResource("9_vptug")
+
+[node name="bullet" type="Sprite2D" parent="Guics16/GunBase"]
+
+[node name="Bullet" type="Sprite2D" parent="Guics16/GunBase"]
+position = Vector2(228, 293)
+texture = ExtResource("10_2grln")
+
+[node name="m4" type="Sprite2D" parent="Guics16/GunBase"]
+modulate = Color(1, 1, 1, 0.470588)
+position = Vector2(231, 113)
+texture = ExtResource("11_vv11h")
+
+[node name="map" type="Sprite2D" parent="Guics16/GunBase"]
+modulate = Color(1, 1, 1, 0.470588)
+position = Vector2(-255, -255)
+texture = ExtResource("12_1ofor")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Guics16/GunBase"]
+position = Vector2(35, 81)
+sprite_frames = SubResource("SpriteFrames_jt3cg")
+animation = &"walk"
+autoplay = "idle"
+speed_scale = 3.0
+
+[node name="Mira" type="Sprite2D" parent="Guics16/GunBase"]
+texture = ExtResource("14_5g7gj")
+
+[node name="Health" type="Label" parent="Guics16"]
+unique_name_in_owner = true
+offset_left = 37.0
+offset_top = 443.0
+offset_right = 65.0
+offset_bottom = 466.0
+size_flags_vertical = 8
+text = "100"
+
+[node name="Shield" type="Label" parent="Guics16"]
+unique_name_in_owner = true
+offset_left = 122.0
+offset_top = 447.0
+offset_right = 150.0
+offset_bottom = 496.0
+size_flags_vertical = 8
+text = "100
+"
+
+[node name="Timer" type="Timer" parent="Guics16"]
+
+[node name="ammo_label" type="Label" parent="Guics16"]
+unique_name_in_owner = true
+offset_right = 40.0
+offset_bottom = 23.0
+
+[node name="TimeLabel" type="Label" parent="Guics16"]
+unique_name_in_owner = true
+offset_left = 280.0
+offset_top = 137.0
+offset_right = 321.0
+offset_bottom = 160.0
+text = "00:00"
+
+[node name="Camera3D" parent="." instance=ExtResource("15_mfafp")]

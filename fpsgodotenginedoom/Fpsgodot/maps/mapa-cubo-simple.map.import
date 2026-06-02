@@ -1,0 +1,14 @@
+[remap]
+
+importer="func_godot.map"
+type="Resource"
+uid="uid://cdql5isdshugq"
+path="res://.godot/imported/mapa-cubo-simple.map-f760f6678c1744c61be9639e433a3dbe.tres"
+
+[deps]
+
+source_file="res://maps/mapa-cubo-simple.map"
+dest_files=["res://.godot/imported/mapa-cubo-simple.map-f760f6678c1744c61be9639e433a3dbe.tres"]
+
+[params]
+

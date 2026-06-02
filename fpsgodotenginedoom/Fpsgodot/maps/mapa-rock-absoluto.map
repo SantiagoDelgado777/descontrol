@@ -1,0 +1,16 @@
+// Game: Quake
+// Format: Standard
+// entity 0
+{
+"wad" "e1all.wad"
+"classname" "worldspawn"
+// brush 0
+{
+( 0 0 0 ) ( 128 0 0 ) ( 0 128 0 ) rock18clean 0 0 0 0.75 0.75
+( 0 0 128 ) ( 128 0 128 ) ( 0 128 128 ) rock18clean 0 0 0 0.75 0.75
+( 0 0 0 ) ( 0 0 128 ) ( 0 128 0 ) rock18clean 0 0 0 0.75 0.75
+( 128 0 0 ) ( 128 0 128 ) ( 128 128 0 ) rock18clean 0 0 0 0.75 0.75
+( 0 0 0 ) ( 128 0 0 ) ( 0 0 128 ) rock18clean 0 0 0 0.75 0.75
+( 0 128 0 ) ( 128 128 0 ) ( 0 128 128 ) rock18clean 0 0 0 0.75 0.75
+}
+}

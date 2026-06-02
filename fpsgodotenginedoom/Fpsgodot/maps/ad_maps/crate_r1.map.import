@@ -1,0 +1,14 @@
+[remap]
+
+importer="func_godot.map"
+type="Resource"
+uid="uid://7ifg5hpr0km6"
+path="res://.godot/imported/crate_r1.map-68bdc265e7e34d2af51cf8edf606a436.tres"
+
+[deps]
+
+source_file="res://maps/ad_maps/crate_r1.map"
+dest_files=["res://.godot/imported/crate_r1.map-68bdc265e7e34d2af51cf8edf606a436.tres"]
+
+[params]
+

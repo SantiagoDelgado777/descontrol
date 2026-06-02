@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="PlatoRecipe" load_steps=3 format=3 uid="uid://jabn6ahus5yj"]
+
+[ext_resource type="Script" uid="uid://6u7n8ccjv453" path="res://Resource/scripts/PlatoRecipe.gd" id="1_8bqur"]
+
+[sub_resource type="GDScript" id="GDScript_21iqu"]
+
+[resource]
+script = ExtResource("1_8bqur")
+nombre = "Sandwich Simple"
+ingredientes_requeridos = Array[String](["Cebolla_cortado", "Jitomate_cortado"])
+recetas_alternativas = Array[SubResource("GDScript_21iqu")]([])

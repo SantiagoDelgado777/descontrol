@@ -1,0 +1,52 @@
+// Game: Quake
+// Format: Standard
+// entity 0
+{
+"classname" "worldspawn"
+
+// Brush único que forma toda la habitación con puerta y ventanas
+{
+// Piso
+( -256 -256 0 ) ( 256 -256 0 ) ( -256 256 0 ) rock18clean 0 0 0 1 1
+( -256 -256 16 ) ( 256 -256 16 ) ( -256 256 16 ) rock18clean 0 0 0 1 1
+
+// Techo
+( -256 -256 240 ) ( 256 -256 240 ) ( -256 256 240 ) rock18clean 0 0 0 1 1
+( -256 -256 256 ) ( 256 -256 256 ) ( -256 256 256 ) rock18clean 0 0 0 1 1
+
+// Pared Norte (con puerta) - parte izquierda
+( -256 256 16 ) ( -80 256 16 ) ( -256 256 240 ) rock18clean 0 0 0 1 1
+( -256 256 16 ) ( -256 256 240 ) ( -80 256 16 ) rock18clean 0 0 0 1 1
+
+// Pared Norte - parte derecha
+( 80 256 16 ) ( 256 256 16 ) ( 80 256 240 ) rock18clean 0 0 0 1 1
+( 80 256 16 ) ( 80 256 240 ) ( 256 256 16 ) rock18clean 0 0 0 1 1
+
+// Pared Norte - dintel de puerta
+( -80 256 192 ) ( 80 256 192 ) ( -80 256 240 ) rock18clean 0 0 0 1 1
+( -80 256 192 ) ( -80 256 240 ) ( 80 256 192 ) rock18clean 0 0 0 1 1
+
+// Pared Sur (con ventanas) - parte izquierda
+( -256 -256 16 ) ( -128 -256 16 ) ( -256 -256 96 ) rock18clean 0 0 0 1 1
+( -256 -256 160 ) ( -128 -256 160 ) ( -256 -256 240 ) rock18clean 0 0 0 1 1
+( -256 -256 96 ) ( -128 -256 96 ) ( -256 -256 160 ) rock18clean 0 0 0 1 1
+
+// Pared Sur - parte central
+( -128 -256 16 ) ( 128 -256 16 ) ( -128 -256 96 ) rock18clean 0 0 0 1 1
+( -128 -256 160 ) ( 128 -256 160 ) ( -128 -256 240 ) rock18clean 0 0 0 1 1
+( -128 -256 96 ) ( 128 -256 96 ) ( -128 -256 160 ) rock18clean 0 0 0 1 1
+
+// Pared Sur - parte derecha
+( 128 -256 16 ) ( 256 -256 16 ) ( 128 -256 96 ) rock18clean 0 0 0 1 1
+( 128 -256 160 ) ( 256 -256 160 ) ( 128 -256 240 ) rock18clean 0 0 0 1 1
+( 128 -256 96 ) ( 256 -256 96 ) ( 128 -256 160 ) rock18clean 0 0 0 1 1
+
+// Pared Este
+( 256 -256 16 ) ( 256 256 16 ) ( 256 -256 240 ) rock18clean 0 0 0 1 1
+( 256 -256 16 ) ( 256 -256 240 ) ( 256 256 16 ) rock18clean 0 0 0 1 1
+
+// Pared Oeste
+( -256 -256 16 ) ( -256 256 16 ) ( -256 -256 240 ) rock18clean 0 0 0 1 1
+( -256 -256 16 ) ( -256 -256 240 ) ( -256 256 16 ) rock18clean 0 0 0 1 1
+}
+}

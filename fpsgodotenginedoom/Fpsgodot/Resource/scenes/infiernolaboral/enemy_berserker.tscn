@@ -1,0 +1,7 @@
+[gd_scene load_steps=3 format=3 uid="uid://br0shndb08uj5"]
+
+[ext_resource type="PackedScene" uid="uid://bryh8v6sk63g6" path="res://Resource/scenes/infiernolaboral/enemy_base.tscn" id="1_base"]
+[ext_resource type="Script" uid="uid://c5yxhtmnjjfe4" path="res://Resource/scripts/enemies/types/berserker_enemy.gd" id="2_script"]
+
+[node name="BerserkerEnemy" instance=ExtResource("1_base")]
+script = ExtResource("2_script")

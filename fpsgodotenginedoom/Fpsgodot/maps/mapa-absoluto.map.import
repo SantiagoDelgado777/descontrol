@@ -1,0 +1,14 @@
+[remap]
+
+importer="func_godot.map"
+type="Resource"
+uid="uid://ct7q8xugtvne8"
+path="res://.godot/imported/mapa-absoluto.map-b8703da831c4f64af18aab8bf4a96f2d.tres"
+
+[deps]
+
+source_file="res://maps/mapa-absoluto.map"
+dest_files=["res://.godot/imported/mapa-absoluto.map-b8703da831c4f64af18aab8bf4a96f2d.tres"]
+
+[params]
+

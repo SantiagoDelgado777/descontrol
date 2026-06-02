@@ -1,0 +1,14 @@
+[remap]
+
+importer="func_godot.map"
+type="Resource"
+uid="uid://cleug4txw163"
+path="res://.godot/imported/spdcrate_r1.map-98ab4cfc63b6f88386e4b329cd2d60ae.tres"
+
+[deps]
+
+source_file="res://maps/ad_maps/spdcrate_r1.map"
+dest_files=["res://.godot/imported/spdcrate_r1.map-98ab4cfc63b6f88386e4b329cd2d60ae.tres"]
+
+[params]
+

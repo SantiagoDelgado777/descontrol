@@ -1,0 +1,14 @@
+[remap]
+
+importer="func_godot.map"
+type="Resource"
+uid="uid://bvbx850egqxy7"
+path="res://.godot/imported/door4.map-3dbb0aabee319b0925338a0d1fdd0e96.tres"
+
+[deps]
+
+source_file="res://maps/ad_maps/door4.map"
+dest_files=["res://.godot/imported/door4.map-3dbb0aabee319b0925338a0d1fdd0e96.tres"]
+
+[params]
+

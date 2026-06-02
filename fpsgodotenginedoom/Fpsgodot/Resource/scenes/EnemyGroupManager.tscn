@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://bswu3aox7b5lx"]
+
+[ext_resource type="Script" uid="uid://ffvmnf7h0n4e" path="res://Resource/scripts/EnemyGroupManager.gd" id="1_5xj8m"]
+
+[node name="EnemyGroupManager" type="Node"]
+script = ExtResource("1_5xj8m")

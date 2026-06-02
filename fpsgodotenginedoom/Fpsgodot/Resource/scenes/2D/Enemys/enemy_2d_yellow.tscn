@@ -1,0 +1,86 @@
+[gd_scene load_steps=13 format=3 uid="uid://nwrlqgvx1jmf"]
+
+[ext_resource type="Script" uid="uid://cdxifvhsjak82" path="res://enemy_2_dyellow.gd" id="1_v272t"]
+[ext_resource type="Texture2D" uid="uid://cpj7bqy4vu4q5" path="res://Resource/assets/images/2D/navecazayellow.png" id="2_y5pyu"]
+[ext_resource type="Texture2D" uid="uid://lbhyj6elpfts" path="res://Resource/assets/images/2D/explosion/explosion1.png" id="3_7v77n"]
+[ext_resource type="Texture2D" uid="uid://dpbftm7fatau3" path="res://Resource/assets/images/2D/explosion/explosion2.png" id="4_8cb8q"]
+[ext_resource type="Texture2D" uid="uid://cp25t1svvxq5t" path="res://Resource/assets/images/2D/explosion/explosion3.png" id="5_606l1"]
+[ext_resource type="Texture2D" uid="uid://brxllbv40kl65" path="res://Resource/assets/images/2D/explosion/explosion4.png" id="6_3ue7x"]
+[ext_resource type="Texture2D" uid="uid://dg0dbo8x1263p" path="res://Resource/assets/images/2D/explosion/explosion5.png" id="7_p0sjj"]
+[ext_resource type="Texture2D" uid="uid://cswjada7exolf" path="res://Resource/assets/images/2D/explosion/explosion6.png" id="8_6ltp3"]
+[ext_resource type="AudioStream" uid="uid://dg557h1mhuh8o" path="res://Space Shooter files/Sound FX/explosion.wav" id="9_0xgle"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_bgcvu"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_y5pyu")
+}],
+"loop": true,
+"name": &"Fly",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_am8r6"]
+size = Vector2(42, 59)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_21jh0"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("3_7v77n")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_8cb8q")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_606l1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_3ue7x")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_p0sjj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_6ltp3")
+}, {
+"duration": 1.0,
+"texture": null
+}],
+"loop": false,
+"name": &"Explosion",
+"speed": 10.0
+}]
+
+[node name="Enemy2Dyellow" type="Node2D" groups=["Enemy"]]
+script = ExtResource("1_v272t")
+
+[node name="Area2D" type="Area2D" parent="." groups=["Enemy"]]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Area2D"]
+rotation = 3.14159
+sprite_frames = SubResource("SpriteFrames_bgcvu")
+animation = &"Fly"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D"]
+position = Vector2(0, -1.5)
+shape = SubResource("RectangleShape2D_am8r6")
+
+[node name="VisibleOnScreenNotifier2D" type="VisibleOnScreenNotifier2D" parent="Area2D"]
+position = Vector2(0, -1.5)
+scale = Vector2(2.1, 2.95)
+
+[node name="Explosion" type="AnimatedSprite2D" parent="."]
+position = Vector2(14, -10)
+sprite_frames = SubResource("SpriteFrames_21jh0")
+animation = &"Explosion"
+frame = 6
+
+[node name="Audio" type="AudioStreamPlayer2D" parent="Explosion" groups=["Enemy"]]
+position = Vector2(-13, 10)
+stream = ExtResource("9_0xgle")
+
+[connection signal="area_entered" from="Area2D" to="." method="_on_area_2d_area_entered"]
+[connection signal="body_entered" from="Area2D" to="." method="_on_area_2d_body_entered"]
+[connection signal="screen_exited" from="Area2D/VisibleOnScreenNotifier2D" to="." method="_on_visible_on_screen_notifier_2d_screen_exited"]

@@ -1,0 +1,10 @@
+[gd_scene load_steps=3 format=3 uid="uid://dbgcwwl80dc3h"]
+
+[ext_resource type="Texture2D" uid="uid://bwcis3clt7lm8" path="res://Resource/assets/uimap/circle.png" id="1_4yf2r"]
+[ext_resource type="Script" uid="uid://dxylv4lruqdah" path="res://Resource/scripts/uimap/minimap_enemy_marker.gd" id="2_8nj0n"]
+
+[node name="TextureRect" type="TextureRect"]
+offset_right = 40.0
+offset_bottom = 40.0
+texture = ExtResource("1_4yf2r")
+script = ExtResource("2_8nj0n")

@@ -1,0 +1,282 @@
+[gd_scene load_steps=11 format=3 uid="uid://nvoiba5hbqhq"]
+
+[ext_resource type="Texture2D" uid="uid://cneo6aamf1akk" path="res://Resource/assets/SPRITES/INGREDIENTSUI/beef_cut.png" id="1_ljqmo"]
+[ext_resource type="Texture2D" uid="uid://dh7io85hxyvce" path="res://Resource/assets/SPRITES/INGREDIENTSUI/beef.png" id="2_yc5ij"]
+[ext_resource type="Texture2D" uid="uid://b5hog8yti5g1u" path="res://Resource/assets/SPRITES/INGREDIENTSUI/onion.png" id="3_y5ly0"]
+[ext_resource type="Texture2D" uid="uid://cvpybco7l47f2" path="res://Resource/assets/SPRITES/INGREDIENTSUI/onion_cut.png" id="4_sefwr"]
+[ext_resource type="Texture2D" uid="uid://dc4yy6ulu33rn" path="res://Resource/assets/SPRITES/INGREDIENTSUI/tomato.png" id="5_cya8r"]
+[ext_resource type="Texture2D" uid="uid://bhyc3ivlm0yl" path="res://Resource/assets/SPRITES/INGREDIENTSUI/tomato_cut.png" id="6_6co6w"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_apogs"]
+atlas = ExtResource("1_ljqmo")
+region = Rect2(0, 0, 1024, 1024)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gt76g"]
+region = Rect2(0, 0, 1024, 1024)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1fr6y"]
+region = Rect2(0, 0, 1024, 1024)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_5si3m"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_apogs")
+}],
+"loop": false,
+"name": &"carne_cocida",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_yc5ij")
+}],
+"loop": false,
+"name": &"carne_cocinando",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_apogs")
+}],
+"loop": false,
+"name": &"carne_cruda",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": null
+}],
+"loop": false,
+"name": &"carne_lista",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": null
+}],
+"loop": false,
+"name": &"carne_quemada",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": null
+}],
+"loop": false,
+"name": &"carne_volteando",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("3_y5ly0")
+}],
+"loop": false,
+"name": &"cebolla",
+"speed": 0.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("4_sefwr")
+}],
+"loop": false,
+"name": &"cebolla_picada",
+"speed": 0.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": null
+}],
+"loop": false,
+"name": &"huevo_cocido",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": null
+}],
+"loop": false,
+"name": &"huevo_cocinando",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": null
+}],
+"loop": false,
+"name": &"huevo_crudo",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": null
+}],
+"loop": false,
+"name": &"huevo_listo",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": null
+}],
+"loop": false,
+"name": &"huevo_quemado",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": null
+}],
+"loop": false,
+"name": &"huevo_volteando",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("5_cya8r")
+}],
+"loop": false,
+"name": &"jitomate",
+"speed": 0.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("6_6co6w")
+}],
+"loop": false,
+"name": &"jitomate_picada",
+"speed": 0.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_gt76g")
+}],
+"loop": false,
+"name": &"papa",
+"speed": 0.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1fr6y")
+}],
+"loop": false,
+"name": &"papa_picada",
+"speed": 0.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": null
+}],
+"loop": false,
+"name": &"pimiento",
+"speed": 0.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": null
+}],
+"loop": false,
+"name": &"pimiento_picada",
+"speed": 0.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": null
+}],
+"loop": false,
+"name": &"pollo",
+"speed": 0.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": null
+}],
+"loop": false,
+"name": &"pollo_picada",
+"speed": 0.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": null
+}],
+"loop": false,
+"name": &"res",
+"speed": 0.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": null
+}],
+"loop": false,
+"name": &"res_picada",
+"speed": 0.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": null
+}],
+"loop": false,
+"name": &"tocino_cocido",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": null
+}],
+"loop": false,
+"name": &"tocino_cocinando",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": null
+}],
+"loop": false,
+"name": &"tocino_crudo",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": null
+}],
+"loop": false,
+"name": &"tocino_listo",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": null
+}],
+"loop": false,
+"name": &"tocino_quemado",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": null
+}],
+"loop": false,
+"name": &"tocino_volteando",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": null
+}],
+"loop": false,
+"name": &"zanahoria",
+"speed": 0.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": null
+}],
+"loop": false,
+"name": &"zanahoria_picada",
+"speed": 0.0
+}]
+
+[node name="Ingredientes" type="AnimatedSprite2D"]
+scale = Vector2(0.7, 0.7)
+sprite_frames = SubResource("SpriteFrames_5si3m")
+animation = &"zanahoria"

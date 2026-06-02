@@ -1,0 +1,27 @@
+# MTL for MAP02.wad, map MAP02
+# Created by Ultimate Doom Builder 3.0.0.4241
+
+newmtl BIGBRIK1
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doommaps\BIGBRIK1.png
+
+newmtl STARTAN2
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doommaps\STARTAN2.png
+
+newmtl CEIL1_1
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doommaps\CEIL1_1.png
+
+newmtl CEIL1_2
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doommaps\CEIL1_2.png
+
+newmtl CEIL3_5
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doommaps\CEIL3_5.png
+
+newmtl FLOOR0_1
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doommaps\FLOOR0_1.png
+

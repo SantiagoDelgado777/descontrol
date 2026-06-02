@@ -1,0 +1,14 @@
+[remap]
+
+importer="func_godot.map"
+type="Resource"
+uid="uid://b35jomvnrir5x"
+path="res://.godot/imported/azr1.map-7fb5a50cd44919828b0d14dfd7c7ef73.tres"
+
+[deps]
+
+source_file="res://maps/ad_maps/azr1.map"
+dest_files=["res://.godot/imported/azr1.map-7fb5a50cd44919828b0d14dfd7c7ef73.tres"]
+
+[params]
+

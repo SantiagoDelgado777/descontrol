@@ -1,0 +1,14 @@
+[remap]
+
+importer="func_godot.map"
+type="Resource"
+uid="uid://dxgomllo1lrp1"
+path="res://.godot/imported/mapa-cubo-centro.map-29e133f3757e010e9babc1c11c56e402.tres"
+
+[deps]
+
+source_file="res://maps/mapa-cubo-centro.map"
+dest_files=["res://.godot/imported/mapa-cubo-centro.map-29e133f3757e010e9babc1c11c56e402.tres"]
+
+[params]
+

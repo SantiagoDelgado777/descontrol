@@ -1,0 +1,14 @@
+[remap]
+
+importer="func_godot.map"
+type="Resource"
+uid="uid://d2ah4513yyyeb"
+path="res://.godot/imported/tech10_2d1.map-b3c87993b84d1eb68cb935866c47fe75.tres"
+
+[deps]
+
+source_file="res://maps/ad_maps/tech10_2d1.map"
+dest_files=["res://.godot/imported/tech10_2d1.map-b3c87993b84d1eb68cb935866c47fe75.tres"]
+
+[params]
+

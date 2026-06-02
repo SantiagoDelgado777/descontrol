@@ -1,0 +1,42 @@
+[gd_scene load_steps=7 format=3 uid="uid://bsg7pm1lnfw8l"]
+
+[ext_resource type="Script" uid="uid://caouhce3voy8c" path="res://Resource/scripts/Systems/Shop.gd" id="1_4lpk0"]
+[ext_resource type="Texture2D" uid="uid://b5s852tlx8sku" path="res://icon.svg" id="2_e77pw"]
+[ext_resource type="AudioStream" uid="uid://cvs1iol1hr4ih" path="res://Resource/assets/Sounds/Impacts/bullet_impact_wall.ogg" id="3_e77pw"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_3kh18"]
+size = Vector3(1, 2, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_b43lg"]
+albedo_color = Color(0.100752, 0.435149, 0, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_ohahj"]
+material = SubResource("StandardMaterial3D_b43lg")
+size = Vector3(1, 2, 1)
+
+[node name="Shop" type="Area3D" groups=["Shop"]]
+collision_layer = 5
+collision_mask = 5
+script = ExtResource("1_4lpk0")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.01723, 0)
+shape = SubResource("BoxShape3D_3kh18")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.01723, 0)
+mesh = SubResource("BoxMesh_ohahj")
+skeleton = NodePath("../CollisionShape3D")
+
+[node name="InteractionPrompt" type="Node3D" parent="."]
+
+[node name="Sprite3D" type="Sprite3D" parent="InteractionPrompt"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.13139, 0.59468)
+texture = ExtResource("2_e77pw")
+
+[node name="Label3D" type="Label3D" parent="InteractionPrompt"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.27357, 0.924513)
+text = "E"
+
+[node name="AudioStreamPlayer3D" type="AudioStreamPlayer3D" parent="."]
+stream = ExtResource("3_e77pw")

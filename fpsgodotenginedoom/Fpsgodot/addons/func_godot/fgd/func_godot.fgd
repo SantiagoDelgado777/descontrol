@@ -1,0 +1,3 @@
+// FuncGodot FGD for TrenchBroom
+@SolidClass = worldspawn : "World entity" []
+@SolidClass = func_godot_box : "A simple box" []

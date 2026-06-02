@@ -1,0 +1,8 @@
+[gd_resource type="StandardMaterial3D" load_steps=2 format=3 uid="uid://dqhupwdbam6j1"]
+
+[ext_resource type="Texture2D" uid="uid://dh22f5mxveqt4" path="res://textures/wall_bunker.png" id="1_0hi3r"]
+
+[resource]
+albedo_texture = ExtResource("1_0hi3r")
+metallic_specular = 0.0
+texture_filter = 2

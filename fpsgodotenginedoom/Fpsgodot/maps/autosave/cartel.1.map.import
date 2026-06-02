@@ -1,0 +1,14 @@
+[remap]
+
+importer="func_godot.map"
+type="Resource"
+uid="uid://xenkiu78pqmo"
+path="res://.godot/imported/cartel.1.map-10bc0f026a5aff94b7e039cb2db82798.tres"
+
+[deps]
+
+source_file="res://maps/autosave/cartel.1.map"
+dest_files=["res://.godot/imported/cartel.1.map-10bc0f026a5aff94b7e039cb2db82798.tres"]
+
+[params]
+

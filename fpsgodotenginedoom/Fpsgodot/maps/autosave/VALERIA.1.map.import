@@ -1,0 +1,14 @@
+[remap]
+
+importer="func_godot.map"
+type="Resource"
+uid="uid://b663ukwbmldhn"
+path="res://.godot/imported/VALERIA.1.map-2c7cdb3243442b096f6e639e348e319c.tres"
+
+[deps]
+
+source_file="res://maps/autosave/VALERIA.1.map"
+dest_files=["res://.godot/imported/VALERIA.1.map-2c7cdb3243442b096f6e639e348e319c.tres"]
+
+[params]
+

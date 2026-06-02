@@ -1,0 +1,42 @@
+class_name ChaseBehavior
+extends EnemyBehavior
+
+var flee_health_threshold: float = 0.3
+var custom_update: Callable
+
+func enter() -> void:
+	pass
+
+func update(delta: float) -> void:
+	if custom_update and custom_update.is_valid():
+		custom_update.call(delta)
+		return
+	
+	default_update(delta)
+
+func default_update(delta: float) -> void:
+	if not enemy:
+		return
+	
+	var target = enemy.vision_component.get_target()
+	if not target or not is_instance_valid(target):
+		enemy.change_behavior("patrol")
+		return
+	
+	if not enemy.vision_component.can_see_target():
+		enemy.change_behavior("patrol")
+		return
+	
+	if enemy.health_component and enemy.health_component.get_percentage() <= flee_health_threshold:
+		enemy.change_behavior("flee")
+		return
+	
+	var target_pos = enemy.vision_component.get_target_position()
+	enemy.movement_component.move_towards(target_pos)
+	
+	var distance = enemy.global_position.distance_to(target_pos)
+	if distance <= enemy.enemy_stats.attack_range:
+		enemy.change_behavior("attack")
+
+func get_state_name() -> String:
+	return "chase"

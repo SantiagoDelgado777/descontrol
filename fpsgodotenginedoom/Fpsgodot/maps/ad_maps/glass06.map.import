@@ -1,0 +1,14 @@
+[remap]
+
+importer="func_godot.map"
+type="Resource"
+uid="uid://cubowrpdfmsg2"
+path="res://.godot/imported/glass06.map-5617a9680946b499373b0fc0d20b752b.tres"
+
+[deps]
+
+source_file="res://maps/ad_maps/glass06.map"
+dest_files=["res://.godot/imported/glass06.map-5617a9680946b499373b0fc0d20b752b.tres"]
+
+[params]
+

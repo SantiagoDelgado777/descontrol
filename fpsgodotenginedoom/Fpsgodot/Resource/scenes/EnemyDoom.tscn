@@ -1,0 +1,5 @@
+[gd_scene format=3 uid="uid://djexwo5fa7tvq"]
+
+[node name="EnemyDoom" type="CharacterBody3D"]
+
+[node name="Sprite3D" type="Sprite3D" parent="."]

@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://bhx3hkusg5sxv"]
+
+[ext_resource type="Script" uid="uid://dhqj4bcmlex4w" path="res://Resource/scripts/AnimationSystem.gd" id="1_3evhs"]
+
+[node name="AnimationSystem" type="Node"]
+script = ExtResource("1_3evhs")

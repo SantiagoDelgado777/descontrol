@@ -1,0 +1,14 @@
+[remap]
+
+importer="func_godot.map"
+type="Resource"
+uid="uid://dlp8p6jmf70a7"
+path="res://.godot/imported/grate_r1.map-cdb51b0161bedb6839c7accb1257b69c.tres"
+
+[deps]
+
+source_file="res://maps/ad_maps/grate_r1.map"
+dest_files=["res://.godot/imported/grate_r1.map-cdb51b0161bedb6839c7accb1257b69c.tres"]
+
+[params]
+

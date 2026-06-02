@@ -1,0 +1,14 @@
+[remap]
+
+importer="func_godot.map"
+type="Resource"
+uid="uid://7xlwftr3ape0"
+path="res://.godot/imported/misc_radar.map-7153d478fc0b04da59a2dd74a01a2b7d.tres"
+
+[deps]
+
+source_file="res://maps/ad_maps/misc_radar.map"
+dest_files=["res://.godot/imported/misc_radar.map-7153d478fc0b04da59a2dd74a01a2b7d.tres"]
+
+[params]
+

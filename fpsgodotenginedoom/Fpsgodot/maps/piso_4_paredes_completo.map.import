@@ -1,0 +1,14 @@
+[remap]
+
+importer="func_godot.map"
+type="Resource"
+uid="uid://xeicw6u7v3gl"
+path="res://.godot/imported/piso_4_paredes_completo.map-6ef5d1c97db8950f7e8303889dee4343.tres"
+
+[deps]
+
+source_file="res://maps/piso_4_paredes_completo.map"
+dest_files=["res://.godot/imported/piso_4_paredes_completo.map-6ef5d1c97db8950f7e8303889dee4343.tres"]
+
+[params]
+

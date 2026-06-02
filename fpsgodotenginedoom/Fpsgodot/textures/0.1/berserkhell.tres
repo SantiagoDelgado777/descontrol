@@ -1,0 +1,8 @@
+[gd_resource type="StandardMaterial3D" load_steps=2 format=3 uid="uid://cng3etmdb0ymm"]
+
+[ext_resource type="Texture2D" uid="uid://4q68urp4swce" path="res://textures/0.1/berserkhell.png" id="1_1dq8u"]
+
+[resource]
+albedo_texture = ExtResource("1_1dq8u")
+metallic_specular = 0.0
+texture_filter = 2

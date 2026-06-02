@@ -1,0 +1,8 @@
+[gd_resource type="Resource" script_class="FuncGodotFGDFile" load_steps=2 format=3 uid="uid://cr7d7b7dqo868"]
+
+[ext_resource type="Script" uid="uid://drlmgulwbjwqu" path="res://addons/func_godot/src/fgd/func_godot_fgd_file.gd" id="1_nhv78"]
+
+[resource]
+script = ExtResource("1_nhv78")
+generate_model_point_class_models = false
+metadata/_custom_type_script = "uid://drlmgulwbjwqu"

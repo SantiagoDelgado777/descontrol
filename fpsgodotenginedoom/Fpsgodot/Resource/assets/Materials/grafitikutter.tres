@@ -1,0 +1,8 @@
+[gd_resource type="StandardMaterial3D" load_steps=2 format=3 uid="uid://h1scl4mc882k"]
+
+[ext_resource type="Texture2D" uid="uid://32tg0os6h20b" path="res://textures/0.1/bullet_decal_metal.png" id="1_82fs6"]
+
+[resource]
+transparency = 1
+albedo_texture = ExtResource("1_82fs6")
+uv1_scale = Vector3(0.125, 0.125, 0.125)

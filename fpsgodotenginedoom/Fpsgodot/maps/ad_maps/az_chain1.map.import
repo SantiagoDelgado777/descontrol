@@ -1,0 +1,14 @@
+[remap]
+
+importer="func_godot.map"
+type="Resource"
+uid="uid://573a8wph3k80"
+path="res://.godot/imported/az_chain1.map-2bc86f969077bc3f3b84f2d533ba9198.tres"
+
+[deps]
+
+source_file="res://maps/ad_maps/az_chain1.map"
+dest_files=["res://.godot/imported/az_chain1.map-2bc86f969077bc3f3b84f2d533ba9198.tres"]
+
+[params]
+

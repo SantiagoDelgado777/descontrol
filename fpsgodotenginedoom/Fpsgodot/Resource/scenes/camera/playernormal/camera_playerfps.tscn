@@ -1,0 +1,67 @@
+[gd_scene load_steps=6 format=3 uid="uid://c60ml1ywsevjn"]
+
+[ext_resource type="Texture2D" uid="uid://bctrrqueroidb" path="res://Resource/assets/images/damageblood/damageblood.png" id="1_8b1f5"]
+[ext_resource type="Texture2D" uid="uid://br68i45beiwjc" path="res://Resource/assets/images/shieldanimated/shieldbreak.png" id="2_s415b"]
+[ext_resource type="Texture2D" uid="uid://c0l1hsxeed33h" path="res://Resource/assets/images/shieldanimated/shieldhit.png" id="3_rvs5b"]
+[ext_resource type="Texture2D" uid="uid://bpp8robep473r" path="res://Resource/assets/images/flashlight.jpeg" id="4_4omwg"]
+[ext_resource type="Script" uid="uid://cakj1mc4wl774" path="res://Resource/scripts/flashlight.gd" id="5_6pwt1"]
+
+[node name="Camera3D" type="Camera3D"]
+fov = 109.3
+near = 0.005
+far = 100.0
+
+[node name="pantalla" type="TextureRect" parent="."]
+visible = false
+offset_right = 640.0
+offset_bottom = 480.0
+texture = ExtResource("1_8b1f5")
+
+[node name="Blood" type="TextureRect" parent="."]
+modulate = Color(1, 1, 1, 0)
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_8b1f5")
+
+[node name="ShieldBreak" type="TextureRect" parent="."]
+modulate = Color(1, 1, 1, 0)
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_s415b")
+
+[node name="Health" type="TextureRect" parent="."]
+modulate = Color(1, 1, 1, 0)
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_bottom = -160.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("3_rvs5b")
+
+[node name="RayCast3D" type="RayCast3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.387176)
+target_position = Vector3(0, 0, -50)
+
+[node name="HitBox" type="RayCast3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.00624023, -0.0103304, -0.371877)
+target_position = Vector3(0, 0, -2)
+
+[node name="Flashlight" type="SpotLight3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 0.443212, 0.896417, 0, -0.896417, 0.443212, 0, -0.0654514, -0.989312)
+light_color = Color(0.819177, 0.700584, 0.252565, 1)
+light_energy = 5.4
+light_projector = ExtResource("4_4omwg")
+light_specular = 0.8
+shadow_enabled = true
+spot_range = 38.8072
+spot_angle = 59.9673
+script = ExtResource("5_6pwt1")
+
+[node name="Audio3D_Flashlight" type="AudioStreamPlayer3D" parent="Flashlight"]

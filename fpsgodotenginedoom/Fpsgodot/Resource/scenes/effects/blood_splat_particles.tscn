@@ -1,0 +1,22 @@
+[gd_scene load_steps=6 format=3 uid="uid://bhtr5753ks7te"]
+
+[ext_resource type="Texture2D" uid="uid://iquviuwkctrb" path="res://textures/particles/blood_splat.png" id="1_w3h7e"]
+[ext_resource type="Script" uid="uid://cphb07kmnkrp3" path="res://Resource/scripts/Effects/OptimizedParticleSystem.gd" id="2_xvslo"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_xvslo"]
+albedo_texture = ExtResource("1_w3h7e")
+
+[sub_resource type="QuadMesh" id="QuadMesh_p0fx7"]
+material = SubResource("StandardMaterial3D_xvslo")
+size = Vector2(50, 50)
+
+[sub_resource type="MultiMesh" id="MultiMesh_ipdl4"]
+mesh = SubResource("QuadMesh_p0fx7")
+
+[node name="SparkParticles" type="MultiMeshInstance3D"]
+multimesh = SubResource("MultiMesh_ipdl4")
+script = ExtResource("2_xvslo")
+lifetime = 30.0
+particle_count = 1
+effect_type = "blood_splat"
+auto_play = true

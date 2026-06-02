@@ -1,0 +1,14 @@
+[remap]
+
+importer="func_godot.map"
+type="Resource"
+uid="uid://3fkkt817viqx"
+path="res://.godot/imported/arena_basica.map-a58ea9e62188ad6ae372f1dd7834e885.tres"
+
+[deps]
+
+source_file="res://maps/arena_basica.map"
+dest_files=["res://.godot/imported/arena_basica.map-a58ea9e62188ad6ae372f1dd7834e885.tres"]
+
+[params]
+

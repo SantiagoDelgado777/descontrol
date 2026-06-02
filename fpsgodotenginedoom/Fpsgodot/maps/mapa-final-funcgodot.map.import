@@ -1,0 +1,14 @@
+[remap]
+
+importer="func_godot.map"
+type="Resource"
+uid="uid://vetqigi3wvk"
+path="res://.godot/imported/mapa-final-funcgodot.map-864bfeeaef416fcb1f065e2b50e05f82.tres"
+
+[deps]
+
+source_file="res://maps/mapa-final-funcgodot.map"
+dest_files=["res://.godot/imported/mapa-final-funcgodot.map-864bfeeaef416fcb1f065e2b50e05f82.tres"]
+
+[params]
+

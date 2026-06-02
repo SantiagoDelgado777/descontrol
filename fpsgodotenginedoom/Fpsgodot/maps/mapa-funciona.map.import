@@ -1,0 +1,14 @@
+[remap]
+
+importer="func_godot.map"
+type="Resource"
+uid="uid://bxwyxikvjkr1v"
+path="res://.godot/imported/mapa-funciona.map-63816e45924e32bcde0070608c1cda95.tres"
+
+[deps]
+
+source_file="res://maps/mapa-funciona.map"
+dest_files=["res://.godot/imported/mapa-funciona.map-63816e45924e32bcde0070608c1cda95.tres"]
+
+[params]
+

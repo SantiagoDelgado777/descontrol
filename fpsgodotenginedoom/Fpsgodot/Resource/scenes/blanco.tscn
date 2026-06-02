@@ -1,0 +1,65 @@
+[gd_scene load_steps=8 format=3 uid="uid://bmvvp6kfbjimg"]
+
+[ext_resource type="Texture2D" uid="uid://cd50o3fwuc6jo" path="res://Resource/assets/images/blanco.png" id="1_eyo81"]
+[ext_resource type="Script" uid="uid://b64hvi6ppxrqn" path="res://Resource/scripts/blanco.gd" id="1_gpufe"]
+[ext_resource type="Texture2D" uid="uid://b6d017ju11wlg" path="res://Resource/assets/images/blanc_destroid.png" id="2_14rik"]
+[ext_resource type="Texture2D" uid="uid://dge1g5r1l0qw7" path="res://Resource/assets/images/blanc_hit.png" id="3_18hsl"]
+[ext_resource type="Texture2D" uid="uid://cbqlxkw73ok7k" path="res://Resource/assets/images/blanc_idle.png" id="4_14rik"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_m3d2f"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_14rik")
+}],
+"loop": true,
+"name": &"destroy",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("3_18hsl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_14rik")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_18hsl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_14rik")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_18hsl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_14rik")
+}],
+"loop": true,
+"name": &"hit",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_eyo81")
+}],
+"loop": true,
+"name": &"idle",
+"speed": 5.0
+}]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_wbx55"]
+size = Vector3(5, 7, 1)
+
+[node name="TargentDummy" type="CharacterBody3D" groups=["Enemy"]]
+script = ExtResource("1_gpufe")
+
+[node name="AnimatedSprite3D" type="AnimatedSprite3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.89845, 0)
+sprite_frames = SubResource("SpriteFrames_m3d2f")
+animation = &"hit"
+frame_progress = 0.407351
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.22418, 0.370832)
+shape = SubResource("BoxShape3D_wbx55")

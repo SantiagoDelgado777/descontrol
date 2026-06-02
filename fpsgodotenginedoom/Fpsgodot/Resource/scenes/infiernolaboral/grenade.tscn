@@ -1,0 +1,35 @@
+[gd_scene load_steps=7 format=3 uid="uid://bym4e6sm4f5hv"]
+
+[ext_resource type="Script" uid="uid://ckkf83lt7eb5w" path="res://Resource/scripts/enemy/grenade.gd" id="1_50dab"]
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_50dab"]
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_50dab"]
+radius = 1.0
+
+[sub_resource type="SphereMesh" id="SphereMesh_6kuw3"]
+radius = 1.0
+height = 2.0
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_sn5rk"]
+albedo_color = Color(0.9999998, 0.50705236, 0.24334845, 1)
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_jat16"]
+
+[node name="Grenade" type="RigidBody3D"]
+collision_mask = 6
+physics_material_override = SubResource("PhysicsMaterial_50dab")
+script = ExtResource("1_50dab")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+shape = SubResource("SphereShape3D_50dab")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="."]
+mesh = SubResource("SphereMesh_6kuw3")
+surface_material_override/0 = SubResource("StandardMaterial3D_sn5rk")
+
+[node name="OmniLight3D" type="OmniLight3D" parent="."]
+
+[node name="SmokeTrail" type="GPUParticles3D" parent="."]
+lifetime = 2.0
+process_material = SubResource("ParticleProcessMaterial_jat16")

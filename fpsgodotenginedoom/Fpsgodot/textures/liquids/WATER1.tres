@@ -1,0 +1,10 @@
+[gd_resource type="StandardMaterial3D" load_steps=2 format=3 uid="uid://cl6i15o0ah0lx"]
+
+[ext_resource type="Texture2D" uid="uid://plo2e2aro50i" path="res://textures/liquids/WATER1.png" id="1_kmjeu"]
+
+[resource]
+transparency = 1
+albedo_color = Color(1, 1, 1, 0.7764706)
+albedo_texture = ExtResource("1_kmjeu")
+metallic_specular = 0.0
+texture_filter = 2

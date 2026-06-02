@@ -1,0 +1,26 @@
+// Game: Quake
+// Format: Standard
+// entity 0
+{
+"classname" "worldspawn"
+
+// CUBO 1 - A la izquierda
+{
+( -96 -32 32 ) ( -96 32 32 ) ( -32 32 32 ) texture_name 0 0 0 1 1
+( -96 32 -32 ) ( -96 -32 -32 ) ( -32 -32 -32 ) texture_name 0 0 0 1 1
+( -96 -32 -32 ) ( -96 32 -32 ) ( -96 32 32 ) texture_name 0 0 0 1 1
+( -32 32 -32 ) ( -32 -32 -32 ) ( -32 -32 32 ) texture_name 0 0 0 1 1
+( -96 32 -32 ) ( -32 32 -32 ) ( -32 32 32 ) texture_name 0 0 0 1 1
+( -32 -32 -32 ) ( -96 -32 -32 ) ( -96 -32 32 ) texture_name 0 0 0 1 1
+}
+
+// CUBO 2 - A la derecha
+{
+( 32 -32 32 ) ( 32 32 32 ) ( 96 32 32 ) texture_name 0 0 0 1 1
+( 32 32 -32 ) ( 32 -32 -32 ) ( 96 -32 -32 ) texture_name 0 0 0 1 1
+( 32 -32 -32 ) ( 32 32 -32 ) ( 32 32 32 ) texture_name 0 0 0 1 1
+( 96 32 -32 ) ( 96 -32 -32 ) ( 96 -32 32 ) texture_name 0 0 0 1 1
+( 32 32 -32 ) ( 96 32 -32 ) ( 96 32 32 ) texture_name 0 0 0 1 1
+( 96 -32 -32 ) ( 32 -32 -32 ) ( 32 -32 32 ) texture_name 0 0 0 1 1
+}
+}

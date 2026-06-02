@@ -1,0 +1,14 @@
+[remap]
+
+importer="func_godot.map"
+type="Resource"
+uid="uid://3tfi8n7hlqp8"
+path="res://.godot/imported/explodebox_3.map-636baeeccb6ed293d40566090c8871de.tres"
+
+[deps]
+
+source_file="res://maps/ad_maps/explodebox_3.map"
+dest_files=["res://.godot/imported/explodebox_3.map-636baeeccb6ed293d40566090c8871de.tres"]
+
+[params]
+

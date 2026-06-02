@@ -1,0 +1,22 @@
+[gd_scene load_steps=5 format=3 uid="uid://7puqf3c4ulyp"]
+
+[ext_resource type="Texture2D" uid="uid://bu5w3h1m13fk7" path="res://textures/0.1/Orange/texture_05.png" id="1_x2v4m"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_2yo4y"]
+albedo_texture = ExtResource("1_x2v4m")
+uv1_scale = Vector3(9, 9, 9)
+
+[sub_resource type="BoxMesh" id="BoxMesh_dq0un"]
+material = SubResource("StandardMaterial3D_2yo4y")
+size = Vector3(2.5, 1, 2.5)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_2yo4y"]
+size = Vector3(2.5, 1, 2.5)
+
+[node name="Pillar" type="StaticBody3D"]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="."]
+mesh = SubResource("BoxMesh_dq0un")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+shape = SubResource("BoxShape3D_2yo4y")

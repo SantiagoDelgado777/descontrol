@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="PlatoRecipe" load_steps=3 format=3 uid="uid://cfxrwudc8pm04"]
+
+[ext_resource type="Script" uid="uid://6u7n8ccjv453" path="res://Resource/scripts/PlatoRecipe.gd" id="1_pr12s"]
+
+[sub_resource type="GDScript" id="GDScript_vsdx1"]
+
+[resource]
+script = ExtResource("1_pr12s")
+nombre = "Sandwitch"
+ingredientes_requeridos = Array[String](["", "", ""])
+recetas_alternativas = Array[SubResource("GDScript_vsdx1")]([])

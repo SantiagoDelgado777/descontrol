@@ -1,0 +1,47 @@
+[gd_scene load_steps=2 format=3 uid="uid://bc80xgudwkiuh"]
+
+[ext_resource type="Script" uid="uid://dq5a53y0dp6tc" path="res://addons/player_inspector/debug_console.gd" id="1_66s0r"]
+
+[node name="DebugConsole" type="CanvasLayer"]
+layer = 999
+script = ExtResource("1_66s0r")
+
+[node name="ConsolePanel" type="Panel" parent="."]
+custom_minimum_size = Vector2(600, 400)
+offset_right = 1904.0
+offset_bottom = 400.0
+metadata/_edit_use_anchors_ = true
+
+[node name="MarginContainer" type="MarginContainer" parent="ConsolePanel"]
+layout_mode = 0
+offset_right = 1888.0
+offset_bottom = 402.0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="ConsolePanel/MarginContainer"]
+layout_mode = 2
+
+[node name="OutputText" type="RichTextLabel" parent="ConsolePanel/MarginContainer/VBoxContainer"]
+layout_mode = 2
+bbcode_enabled = true
+fit_content = true
+scroll_following = true
+
+[node name="ModeIndicator" type="Label" parent="ConsolePanel/MarginContainer/VBoxContainer/OutputText"]
+layout_mode = 0
+offset_left = 5.0
+offset_top = 40.0
+offset_right = 522.0
+offset_bottom = 73.0
+
+[node name="HBoxContainer" type="HBoxContainer" parent="ConsolePanel/MarginContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="InputLine" type="LineEdit" parent="ConsolePanel/MarginContainer/VBoxContainer/HBoxContainer"]
+layout_mode = 2
+text = "\"Escribe un comando... (TAB para autocompletar)\""
+clear_button_enabled = true
+select_all_on_focus = true
+
+[node name="SubmitButton" type="Button" parent="ConsolePanel/MarginContainer/VBoxContainer/HBoxContainer"]
+layout_mode = 2
+text = "Enviar ▶"

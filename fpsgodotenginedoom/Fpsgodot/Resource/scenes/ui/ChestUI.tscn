@@ -1,0 +1,104 @@
+[gd_scene load_steps=2 format=3 uid="uid://oss7rpo2c4a4"]
+
+[ext_resource type="Script" uid="uid://bh1uyxxgj16u7" path="res://Resource/scripts/ui/ChestUI.gd" id="1_hmfve"]
+
+[node name="ChestUI" type="CanvasLayer"]
+script = ExtResource("1_hmfve")
+
+[node name="ChestPanel" type="Panel" parent="."]
+modulate = Color(1, 1, 1, 0.686275)
+self_modulate = Color(1, 1, 1, 0.427451)
+offset_right = 285.0
+offset_bottom = 226.0
+
+[node name="MarginContainer" type="MarginContainer" parent="ChestPanel"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="ChestPanel/MarginContainer"]
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+
+[node name="ChestTitle" type="Label" parent="ChestPanel/MarginContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="ChestPanel/MarginContainer/VBoxContainer"]
+custom_minimum_size = Vector2(120, 120)
+layout_mode = 2
+
+[node name="PlayerPanel" type="Panel" parent="ChestPanel/MarginContainer/VBoxContainer/HBoxContainer"]
+custom_minimum_size = Vector2(120, 120)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+
+[node name="VBoxContainer" type="VBoxContainer" parent="ChestPanel/MarginContainer/VBoxContainer/HBoxContainer/PlayerPanel"]
+layout_mode = 0
+offset_right = 117.0
+offset_bottom = 54.0
+
+[node name="PlayerTitle" type="Label" parent="ChestPanel/MarginContainer/VBoxContainer/HBoxContainer/PlayerPanel/VBoxContainer"]
+layout_mode = 2
+
+[node name="ScrollContainer" type="ScrollContainer" parent="ChestPanel/MarginContainer/VBoxContainer/HBoxContainer/PlayerPanel/VBoxContainer"]
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+
+[node name="PlayerSlotsGrid" type="GridContainer" parent="ChestPanel/MarginContainer/VBoxContainer/HBoxContainer/PlayerPanel/VBoxContainer/ScrollContainer"]
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+
+[node name="PlayerInfo" type="Label" parent="ChestPanel/MarginContainer/VBoxContainer/HBoxContainer/PlayerPanel/VBoxContainer"]
+layout_mode = 2
+
+[node name="VSeparator" type="VSeparator" parent="ChestPanel/MarginContainer/VBoxContainer/HBoxContainer"]
+custom_minimum_size = Vector2(16, 16)
+layout_mode = 2
+
+[node name="ChestPanel" type="Panel" parent="ChestPanel/MarginContainer/VBoxContainer/HBoxContainer"]
+custom_minimum_size = Vector2(120, 120)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+
+[node name="VBoxContainer" type="VBoxContainer" parent="ChestPanel/MarginContainer/VBoxContainer/HBoxContainer/ChestPanel"]
+layout_mode = 0
+offset_right = 119.0
+offset_bottom = 54.0
+
+[node name="ChestTitle" type="Label" parent="ChestPanel/MarginContainer/VBoxContainer/HBoxContainer/ChestPanel/VBoxContainer"]
+layout_mode = 2
+
+[node name="ScrollContainer" type="ScrollContainer" parent="ChestPanel/MarginContainer/VBoxContainer/HBoxContainer/ChestPanel/VBoxContainer"]
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+
+[node name="ChestSlotsGrid" type="GridContainer" parent="ChestPanel/MarginContainer/VBoxContainer/HBoxContainer/ChestPanel/VBoxContainer/ScrollContainer"]
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+
+[node name="ChestInfo" type="Label" parent="ChestPanel/MarginContainer/VBoxContainer/HBoxContainer/ChestPanel/VBoxContainer"]
+layout_mode = 2
+
+[node name="HBoxContainer2" type="HBoxContainer" parent="ChestPanel/MarginContainer/VBoxContainer"]
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+
+[node name="Instructions" type="Label" parent="ChestPanel/MarginContainer/VBoxContainer/HBoxContainer2"]
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+size_flags_horizontal = 4
+
+[node name="CloseButton" type="Button" parent="ChestPanel/MarginContainer/VBoxContainer/HBoxContainer2"]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+text = "close"

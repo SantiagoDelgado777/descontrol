@@ -1,0 +1,15 @@
+[gd_scene load_steps=3 format=3 uid="uid://bvwur2aj3o5ka"]
+
+[ext_resource type="PackedScene" uid="uid://bryh8v6sk63g6" path="res://Resource/scenes/infiernolaboral/enemy_base.tscn" id="1_base"]
+[ext_resource type="Script" uid="uid://ceb01p6tdmoq5" path="res://Resource/scripts/enemies/types/fast_enemy.gd" id="2_script"]
+
+[node name="FastEnemy" instance=ExtResource("1_base")]
+collision_layer = 1
+collision_mask = 7
+script = ExtResource("2_script")
+type_override = null
+avoidance_radius = null
+avoidance_strength = null
+
+[node name="AnimatedSprite3D" parent="." index="0"]
+animation = &"basic_dead_n"

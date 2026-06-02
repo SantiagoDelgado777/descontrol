@@ -1,0 +1,178 @@
+extends Node
+class_name EnemyFactory
+
+static var stats_data: Dictionary = {
+	"basic": {
+		"health": 100, "damage": 15, "speed": 5.0, 
+		"attack_range": 3.0, "experience": 25, "vision_range": 20.0,
+		"attack_cooldown": 2.0, "vision_angle": 120.0
+	},
+	"sniper": {
+		"health": 70, "damage": 40, "speed": 3.5, 
+		"attack_range": 25.0, "experience": 40, "vision_range": 35.0,
+		"attack_cooldown": 3.0, "vision_angle": 100.0,
+		"preferred_distance": 20.0, "aim_time": 1.5
+	},
+	"tank": {
+		"health": 300, "damage": 25, "speed": 2.5, 
+		"attack_range": 4.0, "experience": 60, "vision_range": 20.0,
+		"attack_cooldown": 2.5, "vision_angle": 90.0,
+		"damage_reduction": 0.3, "charge_damage": 40, 
+		"charge_cooldown": 10.0, "charge_speed_multiplier": 2.5
+	},
+	"medic": {
+		"health": 80, "damage": 5, "speed": 4.5, 
+		"attack_range": 20.0, "experience": 30, "vision_range": 25.0,
+		"attack_cooldown": 2.0, "vision_angle": 110.0,
+		"heal_amount": 30, "heal_range": 15.0, "heal_cooldown": 8.0
+	},
+	"technician": {
+		"health": 100, "damage": 10, "speed": 4.0, 
+		"attack_range": 10.0, "experience": 35, "vision_range": 20.0,
+		"attack_cooldown": 2.0, "vision_angle": 100.0,
+		"max_turrets": 2, "turret_cooldown": 10.0, "buff_cooldown": 10.0
+	},
+	"stalker": {
+		"health": 90, "damage": 35, "speed": 6.0, 
+		"attack_range": 2.5, "experience": 45, "vision_range": 20.0,
+		"attack_cooldown": 1.5, "vision_angle": 130.0,
+		"camouflage_cooldown": 6.0, "camouflage_duration": 4.0, 
+		"backstab_multiplier": 2.5
+	}
+}
+
+static func create_enemy(enemy_type: String, position: Vector3 = Vector3.ZERO) -> BaseEnemy:
+	var enemy: BaseEnemy
+	var stats = load_stats_for_type(enemy_type)
+	
+	match enemy_type:
+		"basic":
+			enemy = BasicEnemy.new()
+		"sniper":
+			enemy = SniperEnemy.new()
+		"tank":
+			enemy = TankEnemy.new()
+		"medic":
+			enemy = MedicEnemy.new()
+		"technician":
+			enemy = TechnicianEnemy.new()
+		"stalker":
+			enemy = StalkerEnemy.new()
+		_:
+			enemy = BasicEnemy.new()
+			enemy_type = "basic"
+	
+	if not enemy:
+		push_error("EnemyFactory: No se pudo crear enemigo de tipo ", enemy_type)
+		return null
+	
+	enemy.enemy_type = enemy_type
+	enemy.stats_resource = stats
+	
+	if position != Vector3.ZERO:
+		enemy.global_position = position
+	
+	return enemy
+
+static func load_stats_for_type(enemy_type: String) -> EnemyStats:
+	var stats = EnemyStats.new()
+	var data = stats_data.get(enemy_type, stats_data["basic"])
+	
+	stats.max_health = data.get("health", 100)
+	stats.damage = data.get("damage", 15)
+	stats.speed = data.get("speed", 5.0)
+	stats.attack_range = data.get("attack_range", 3.0)
+	stats.attack_cooldown = data.get("attack_cooldown", 2.0)
+	stats.vision_range = data.get("vision_range", 20.0)
+	stats.vision_angle = data.get("vision_angle", 120.0)
+	stats.experience_value = data.get("experience", 25)
+	
+	if data.has("damage_reduction"):
+		stats.damage_reduction = data["damage_reduction"]
+	if data.has("preferred_distance"):
+		stats.preferred_distance = data["preferred_distance"]
+	if data.has("aim_time"):
+		stats.aim_time = data["aim_time"]
+	if data.has("charge_damage"):
+		stats.charge_damage = data["charge_damage"]
+	if data.has("charge_cooldown"):
+		stats.charge_cooldown = data["charge_cooldown"]
+	if data.has("charge_speed_multiplier"):
+		stats.charge_speed_multiplier = data["charge_speed_multiplier"]
+	if data.has("heal_amount"):
+		stats.heal_amount = data["heal_amount"]
+	if data.has("heal_range"):
+		stats.heal_range = data["heal_range"]
+	if data.has("heal_cooldown"):
+		stats.heal_cooldown = data["heal_cooldown"]
+	if data.has("max_turrets"):
+		stats.max_turrets = data["max_turrets"]
+	if data.has("turret_cooldown"):
+		stats.turret_cooldown = data["turret_cooldown"]
+	if data.has("buff_cooldown"):
+		stats.buff_cooldown = data["buff_cooldown"]
+	if data.has("camouflage_cooldown"):
+		stats.camouflage_cooldown = data["camouflage_cooldown"]
+	if data.has("camouflage_duration"):
+		stats.camouflage_duration = data["camouflage_duration"]
+	if data.has("backstab_multiplier"):
+		stats.backstab_multiplier = data["backstab_multiplier"]
+	
+	return stats
+
+static func get_available_types() -> Array[String]:
+	var types: Array[String] = []
+	for key in stats_data.keys():
+		types.append(key)
+	return types
+
+static func get_stats_for_type(enemy_type: String) -> Dictionary:
+	return stats_data.get(enemy_type, stats_data["basic"]).duplicate()
+
+static func create_random_enemy(position: Vector3 = Vector3.ZERO) -> BaseEnemy:
+	var types = get_available_types()
+	var random_type = types[randi() % types.size()]
+	return create_enemy(random_type, position)
+
+static func create_wave_enemy(wave_number: int, position: Vector3 = Vector3.ZERO) -> BaseEnemy:
+	var enemy_type = "basic"
+	
+	if wave_number <= 3:
+		var random = randf()
+		if random < 0.8:
+			enemy_type = "basic"
+		elif random < 0.95:
+			enemy_type = "stalker"
+		else:
+			enemy_type = "sniper"
+	elif wave_number <= 7:
+		var random = randf()
+		if random < 0.4:
+			enemy_type = "basic"
+		elif random < 0.6:
+			enemy_type = "stalker"
+		elif random < 0.75:
+			enemy_type = "sniper"
+		elif random < 0.85:
+			enemy_type = "medic"
+		else:
+			enemy_type = "tank"
+	else:
+		var random = randf()
+		if random < 0.3:
+			enemy_type = "tank"
+		elif random < 0.55:
+			enemy_type = "technician"
+		elif random < 0.75:
+			enemy_type = "berserker"
+		else:
+			enemy_type = "sniper"
+	
+	var enemy = create_enemy(enemy_type, position)
+	
+	if enemy and wave_number > 5:
+		var multiplier = 1.0 + (wave_number - 5) * 0.1
+		enemy.enemy_stats.max_health = int(enemy.enemy_stats.max_health * multiplier)
+		enemy.enemy_stats.damage = int(enemy.enemy_stats.damage * multiplier)
+	
+	return enemy

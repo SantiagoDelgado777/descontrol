@@ -1,0 +1,14 @@
+[remap]
+
+importer="func_godot.map"
+type="Resource"
+uid="uid://dtgyfxcvgqnrw"
+path="res://.godot/imported/wbrick15_brk.map-fe19a299b4f77fe40b2a8991125a1bf9.tres"
+
+[deps]
+
+source_file="res://maps/ad_maps/wbrick15_brk.map"
+dest_files=["res://.godot/imported/wbrick15_brk.map-fe19a299b4f77fe40b2a8991125a1bf9.tres"]
+
+[params]
+

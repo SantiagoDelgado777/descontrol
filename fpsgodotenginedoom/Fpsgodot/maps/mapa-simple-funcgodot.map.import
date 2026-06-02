@@ -1,0 +1,14 @@
+[remap]
+
+importer="func_godot.map"
+type="Resource"
+uid="uid://bwkey2qx0633s"
+path="res://.godot/imported/mapa-simple-funcgodot.map-c73a541c435e06f42d276ce15bd35134.tres"
+
+[deps]
+
+source_file="res://maps/mapa-simple-funcgodot.map"
+dest_files=["res://.godot/imported/mapa-simple-funcgodot.map-c73a541c435e06f42d276ce15bd35134.tres"]
+
+[params]
+

@@ -1,0 +1,14 @@
+[remap]
+
+importer="func_godot.map"
+type="Resource"
+uid="uid://d03plyy3gbiho"
+path="res://.godot/imported/qbj2_chuma_cc.map-eac05bb876a3673c1d72cabed4ec1754.tres"
+
+[deps]
+
+source_file="res://maps/qbj2_chuma_cc.map"
+dest_files=["res://.godot/imported/qbj2_chuma_cc.map-eac05bb876a3673c1d72cabed4ec1754.tres"]
+
+[params]
+

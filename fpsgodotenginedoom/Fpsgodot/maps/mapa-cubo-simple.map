@@ -1,0 +1,15 @@
+// Game: Quake
+// Format: Standard
+// entity 0
+{
+"classname" "worldspawn"
+// brush 0 - Un cubo simple de 128x128x128
+{
+( 0 0 0 ) ( 128 0 0 ) ( 0 128 0 ) rock18clean 0 0 0 1 1
+( 0 0 128 ) ( 128 0 128 ) ( 0 128 128 ) rock18clean 0 0 0 1 1
+( 0 0 0 ) ( 0 0 128 ) ( 0 128 0 ) rock18clean 0 0 0 1 1
+( 128 0 0 ) ( 128 0 128 ) ( 128 128 0 ) rock18clean 0 0 0 1 1
+( 0 0 0 ) ( 128 0 0 ) ( 0 0 128 ) rock18clean 0 0 0 1 1
+( 0 128 0 ) ( 128 128 0 ) ( 0 128 128 ) rock18clean 0 0 0 1 1
+}
+}

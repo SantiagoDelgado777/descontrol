@@ -1,0 +1,43 @@
+[gd_scene load_steps=4 format=3 uid="uid://dx1s1na25wpa1"]
+
+[ext_resource type="PackedScene" uid="uid://dixe5cj2da3j4" path="res://Resource/ally00.glb" id="1_6hwdk"]
+[ext_resource type="Script" uid="uid://dh7a5b5c8w8fw" path="res://Resource/scripts/ally00.gd" id="1_ogilh"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_ogilh"]
+
+[node name="ally00" type="CharacterBody3D"]
+script = ExtResource("1_ogilh")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.973828, 0)
+shape = SubResource("CapsuleShape3D_ogilh")
+
+[node name="ally00" parent="." instance=ExtResource("1_6hwdk")]
+
+[node name="Skeleton3D" parent="ally00/Armature" index="0"]
+bones/0/position = Vector3(0.0490892, 1.11022, -0.029614)
+bones/0/rotation = Quaternion(0.0992997, -0.116705, 0.0117281, 0.98812)
+bones/1/rotation = Quaternion(-0.0135513, -9.87077e-10, -4.99671e-09, 0.999908)
+bones/2/rotation = Quaternion(-0.00203749, 0.127778, -0.0220861, 0.991555)
+bones/3/position = Vector3(0.232918, 0.325627, 0.00811878)
+bones/3/rotation = Quaternion(0.00462037, -0.0797112, 0.957333, -0.277737)
+bones/4/rotation = Quaternion(0.420761, -0.166118, -0.124552, 0.883092)
+bones/5/position = Vector3(-0.232918, 0.325628, 0.00811865)
+bones/5/rotation = Quaternion(-0.125929, 0.469117, 0.847957, 0.212225)
+bones/6/rotation = Quaternion(0.678527, 0.191174, 0.10881, 0.700867)
+bones/7/rotation = Quaternion(0.172613, -0.0968766, -0.129281, 0.971651)
+bones/8/rotation = Quaternion(-0.280153, 0.189011, 0.929261, -0.149211)
+bones/9/rotation = Quaternion(-0.187073, 0.00701941, -0.21778, 0.957876)
+bones/10/rotation = Quaternion(0.520555, -0.0891703, 0.520318, 0.671074)
+bones/11/rotation = Quaternion(0.385481, 0.321492, 0.851363, 0.152408)
+bones/12/rotation = Quaternion(-0.160081, -0.00710341, 0.186358, 0.969327)
+bones/13/rotation = Quaternion(0.457456, -0.012384, -0.420074, 0.783657)
+
+[node name="NavigationAgent3D" type="NavigationAgent3D" parent="."]
+path_height_offset = 0.8
+
+[node name="RayCast3D" type="RayCast3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.36618, 0)
+target_position = Vector3(0, 0, 10)
+
+[editable path="ally00"]

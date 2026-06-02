@@ -1,0 +1,11 @@
+# MTL for MAP010.wad, map MAP010
+# Created by Ultimate Doom Builder 3.0.0.4241
+
+newmtl CEIL1_1
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doommaps\CEIL1_1.png
+
+newmtl FLOOR0_1
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doommaps\FLOOR0_1.png
+

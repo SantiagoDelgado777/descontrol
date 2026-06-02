@@ -1,0 +1,8 @@
+[gd_scene load_steps=2 format=3 uid="uid://bfkvlkccrjv1c"]
+
+[ext_resource type="PackedScene" uid="uid://ceecdj3eh5uy1" path="res://Resource/scenes/maps/MAP08.tscn" id="1_6hm7x"]
+
+[node name="MAP8" type="Node"]
+
+[node name="MAP8" parent="." instance=ExtResource("1_6hm7x")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 97.7202, 24.4155, 0)

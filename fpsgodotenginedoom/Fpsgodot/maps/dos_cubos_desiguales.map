@@ -1,0 +1,26 @@
+// Game: Quake
+// Format: Standard
+// entity 0
+{
+"classname" "worldspawn"
+
+// CUBO 1 - Normal (64 unidades)
+{
+( -96 -32 32 ) ( -96 32 32 ) ( -32 32 32 ) texture_name 0 0 0 1 1
+( -96 32 -32 ) ( -96 -32 -32 ) ( -32 -32 -32 ) texture_name 0 0 0 1 1
+( -96 -32 -32 ) ( -96 32 -32 ) ( -96 32 32 ) texture_name 0 0 0 1 1
+( -32 32 -32 ) ( -32 -32 -32 ) ( -32 -32 32 ) texture_name 0 0 0 1 1
+( -96 32 -32 ) ( -32 32 -32 ) ( -32 32 32 ) texture_name 0 0 0 1 1
+( -32 -32 -32 ) ( -96 -32 -32 ) ( -96 -32 32 ) texture_name 0 0 0 1 1
+}
+
+// CUBO 2 - Gigante (128 unidades de alto y ancho)
+{
+( 32 -64 128 ) ( 32 64 128 ) ( 160 64 128 ) texture_name 0 0 0 1 1
+( 32 64 0 ) ( 32 -64 0 ) ( 160 -64 0 ) texture_name 0 0 0 1 1
+( 32 -64 0 ) ( 32 64 0 ) ( 32 64 128 ) texture_name 0 0 0 1 1
+( 160 64 0 ) ( 160 -64 0 ) ( 160 -64 128 ) texture_name 0 0 0 1 1
+( 32 64 0 ) ( 160 64 0 ) ( 160 64 128 ) texture_name 0 0 0 1 1
+( 160 -64 0 ) ( 32 -64 0 ) ( 32 -64 128 ) texture_name 0 0 0 1 1
+}
+}

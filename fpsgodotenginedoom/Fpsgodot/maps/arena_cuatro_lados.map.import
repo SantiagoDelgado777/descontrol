@@ -1,0 +1,14 @@
+[remap]
+
+importer="func_godot.map"
+type="Resource"
+uid="uid://tpkpqy24cjr4"
+path="res://.godot/imported/arena_cuatro_lados.map-80bd451885589dff52bd9e1bcac52af9.tres"
+
+[deps]
+
+source_file="res://maps/arena_cuatro_lados.map"
+dest_files=["res://.godot/imported/arena_cuatro_lados.map-80bd451885589dff52bd9e1bcac52af9.tres"]
+
+[params]
+

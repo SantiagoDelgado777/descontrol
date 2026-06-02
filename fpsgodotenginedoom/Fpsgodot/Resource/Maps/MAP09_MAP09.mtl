@@ -1,0 +1,15 @@
+# MTL for MAP09.wad, map MAP09
+# Created by Ultimate Doom Builder 3.0.0.4241
+
+newmtl STARTAN2
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\simplefps\Resource\Maps\STARTAN2.png
+
+newmtl CEIL1_1
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\simplefps\Resource\Maps\CEIL1_1.png
+
+newmtl FLOOR0_1
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\simplefps\Resource\Maps\FLOOR0_1.png
+

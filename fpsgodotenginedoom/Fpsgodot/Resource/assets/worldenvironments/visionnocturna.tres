@@ -1,0 +1,21 @@
+[gd_resource type="Environment" load_steps=2 format=3 uid="uid://hp14k0ht3r2m"]
+
+[ext_resource type="Texture2D" uid="uid://djpva12ie7iah" path="res://Resource/assets/enemy/ModeloEnemigoLow1/ModeloLowDelgado/ModeloFBX/Texturas/sky.webp" id="1_pp20y"]
+
+[resource]
+background_energy_multiplier = 0.3
+fog_enabled = true
+fog_light_color = Color(0.313053, 0.165791, 0.344853, 1)
+fog_light_energy = 2.05
+volumetric_fog_density = 0.0
+volumetric_fog_emission_energy = 0.0
+volumetric_fog_gi_inject = 0.0
+volumetric_fog_anisotropy = -0.9
+volumetric_fog_length = 0.01
+volumetric_fog_detail_spread = 0.5
+volumetric_fog_sky_affect = 0.0
+adjustment_enabled = true
+adjustment_brightness = 0.6
+adjustment_contrast = 0.47
+adjustment_saturation = 2.72
+adjustment_color_correction = ExtResource("1_pp20y")

@@ -1,0 +1,8 @@
+[gd_scene load_steps=2 format=3 uid="uid://jyudya6e3lyx"]
+
+[ext_resource type="Script" uid="uid://d4iuirvc5i3to" path="res://Resource/scenes/texture_browser/texture_browser.gd" id="1_t7uek"]
+
+[node name="TextureBrowser" type="Control"]
+layout_mode = 3
+anchors_preset = 0
+script = ExtResource("1_t7uek")

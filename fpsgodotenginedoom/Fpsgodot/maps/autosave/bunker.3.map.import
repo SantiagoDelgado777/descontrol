@@ -1,0 +1,14 @@
+[remap]
+
+importer="func_godot.map"
+type="Resource"
+uid="uid://bk82ttvw1g27k"
+path="res://.godot/imported/bunker.3.map-90cd820081f71589271a46c52b0c5f0b.tres"
+
+[deps]
+
+source_file="res://maps/autosave/bunker.3.map"
+dest_files=["res://.godot/imported/bunker.3.map-90cd820081f71589271a46c52b0c5f0b.tres"]
+
+[params]
+

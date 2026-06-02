@@ -1,0 +1,14 @@
+[remap]
+
+importer="func_godot.map"
+type="Resource"
+uid="uid://c0aei2x4p2qet"
+path="res://.godot/imported/floorup.2.map-d47f84f510bb04ab32f7368a185c2f39.tres"
+
+[deps]
+
+source_file="res://maps/autosave/floorup.2.map"
+dest_files=["res://.godot/imported/floorup.2.map-d47f84f510bb04ab32f7368a185c2f39.tres"]
+
+[params]
+

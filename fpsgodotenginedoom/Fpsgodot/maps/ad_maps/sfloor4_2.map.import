@@ -1,0 +1,14 @@
+[remap]
+
+importer="func_godot.map"
+type="Resource"
+uid="uid://dn4ptah551186"
+path="res://.godot/imported/sfloor4_2.map-455dd30015ead1d18a44e9016ec8addf.tres"
+
+[deps]
+
+source_file="res://maps/ad_maps/sfloor4_2.map"
+dest_files=["res://.godot/imported/sfloor4_2.map-455dd30015ead1d18a44e9016ec8addf.tres"]
+
+[params]
+

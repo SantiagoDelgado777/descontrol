@@ -1,0 +1,35 @@
+[gd_scene load_steps=3 format=3 uid="uid://dkkw033lxmdcx"]
+
+[ext_resource type="Script" uid="uid://dx77vhduqgl87" path="res://Resource/scripts/Systems/Inventory/InventorySlot.gd" id="1_butvm"]
+[ext_resource type="Texture2D" uid="uid://dpecr0rtol4fr" path="res://Resource/assets/SPRITES/UI/weapontarget.png" id="2_3lw7r"]
+
+[node name="TextureButton" type="TextureButton"]
+custom_minimum_size = Vector2(64, 64)
+offset_right = 64.0
+offset_bottom = 64.0
+button_mask = 3
+script = ExtResource("1_butvm")
+
+[node name="CenterContainer" type="CenterContainer" parent="."]
+layout_mode = 0
+offset_left = 2.0
+offset_top = 1.0
+offset_right = 63.0
+offset_bottom = 62.0
+
+[node name="IconLabel" type="Label" parent="CenterContainer"]
+layout_mode = 2
+
+[node name="Highlight" type="Panel" parent="."]
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 0
+offset_right = 64.0
+offset_bottom = 64.0
+
+[node name="TextureRect" type="TextureRect" parent="."]
+layout_mode = 0
+offset_left = -6.0000005
+offset_right = 350.0
+offset_bottom = 403.0
+scale = Vector2(0.2193589, 0.15909643)
+texture = ExtResource("2_3lw7r")

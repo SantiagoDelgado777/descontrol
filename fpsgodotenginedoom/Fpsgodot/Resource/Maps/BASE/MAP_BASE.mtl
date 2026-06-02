@@ -1,0 +1,7 @@
+# MTL for MAP013.wad, map MAP013
+# Created by Ultimate Doom Builder 3.0.0.4241
+
+newmtl METAL
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doommaps\BASE\METAL.png
+

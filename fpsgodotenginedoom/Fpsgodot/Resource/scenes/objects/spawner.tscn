@@ -1,0 +1,37 @@
+[gd_scene load_steps=7 format=3 uid="uid://bbktwlq4muvi2"]
+
+[ext_resource type="Texture2D" uid="uid://1t24v8m1djke" path="res://textures/0.1/Purple/texture_12.png" id="1_v0rep"]
+[ext_resource type="Script" uid="uid://cy3uy0edrajcb" path="res://Resource/scripts/Systems/Portal.gd" id="2_6hbx7"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_2yo4y"]
+albedo_texture = ExtResource("1_v0rep")
+uv1_scale = Vector3(9, 9, 9)
+
+[sub_resource type="BoxMesh" id="BoxMesh_dq0un"]
+material = SubResource("StandardMaterial3D_2yo4y")
+size = Vector3(2.5, 1, 2.5)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_2yo4y"]
+size = Vector3(2.5, 1, 2.5)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_7gv2l"]
+size = Vector3(2.5, 1, 2.5)
+
+[node name="Pillar" type="StaticBody3D"]
+collision_layer = 2
+collision_mask = 7
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="."]
+mesh = SubResource("BoxMesh_dq0un")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+shape = SubResource("BoxShape3D_2yo4y")
+
+[node name="Area3D" type="Area3D" parent="."]
+collision_layer = 2
+collision_mask = 7
+script = ExtResource("2_6hbx7")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Area3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.21256995, 0)
+shape = SubResource("BoxShape3D_7gv2l")

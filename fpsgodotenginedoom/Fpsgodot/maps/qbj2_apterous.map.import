@@ -1,0 +1,14 @@
+[remap]
+
+importer="func_godot.map"
+type="Resource"
+uid="uid://b0ylutgus6ly4"
+path="res://.godot/imported/qbj2_apterous.map-9e0c1eb6e19d691d89c635eb0a9fe4c5.tres"
+
+[deps]
+
+source_file="res://maps/qbj2_apterous.map"
+dest_files=["res://.godot/imported/qbj2_apterous.map-9e0c1eb6e19d691d89c635eb0a9fe4c5.tres"]
+
+[params]
+

@@ -1,0 +1,20 @@
+[gd_scene load_steps=6 format=3 uid="uid://jf0g0e7qm0gt"]
+
+[ext_resource type="Script" uid="uid://476t1wejnjrb" path="res://Resource/scripts/Effects/OptimizedGoreSystem.gd" id="1_4a2ph"]
+[ext_resource type="Texture2D" uid="uid://bgxe5cklns22q" path="res://textures/gore/chunk_sheet.png" id="1_fo2pr"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_i7xuy"]
+albedo_texture = ExtResource("1_fo2pr")
+
+[sub_resource type="QuadMesh" id="QuadMesh_he3ne"]
+material = SubResource("StandardMaterial3D_i7xuy")
+
+[sub_resource type="MultiMesh" id="MultiMesh_lermb"]
+mesh = SubResource("QuadMesh_he3ne")
+
+[node name="GibChunk" type="MultiMeshInstance3D"]
+multimesh = SubResource("MultiMesh_lermb")
+script = ExtResource("1_4a2ph")
+lifetime = 1.5
+particle_count = 2
+gib_type = "head"

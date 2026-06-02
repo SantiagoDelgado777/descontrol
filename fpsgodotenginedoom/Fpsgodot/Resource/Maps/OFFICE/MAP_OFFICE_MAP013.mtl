@@ -1,0 +1,23 @@
+# MTL for MAP_OFFICE.wad, map MAP013
+# Created by Ultimate Doom Builder 3.0.0.4241
+
+newmtl CEIL5_1
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doommaps\office\CEIL5_1.png
+
+newmtl COMPSPAN
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doommaps\office\COMPSPAN.png
+
+newmtl CEIL3_6
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doommaps\office\CEIL3_6.png
+
+newmtl CEIL4_1
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doommaps\office\CEIL4_1.png
+
+newmtl CEIL4_2
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doommaps\office\CEIL4_2.png
+

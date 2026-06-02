@@ -1,0 +1,14 @@
+[remap]
+
+importer="func_godot.map"
+type="Resource"
+uid="uid://cpa5xp5qgq7sg"
+path="res://.godot/imported/brick22.map-bb4a34aa9d7f1c4322cf96debdf6eed3.tres"
+
+[deps]
+
+source_file="res://maps/ad_maps/brick22.map"
+dest_files=["res://.godot/imported/brick22.map-bb4a34aa9d7f1c4322cf96debdf6eed3.tres"]
+
+[params]
+

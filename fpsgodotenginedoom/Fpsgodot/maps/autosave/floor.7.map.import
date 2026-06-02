@@ -1,0 +1,14 @@
+[remap]
+
+importer="func_godot.map"
+type="Resource"
+uid="uid://54i42bbybit0"
+path="res://.godot/imported/floor.7.map-34ef61e367d39096400583ee01293e2e.tres"
+
+[deps]
+
+source_file="res://maps/autosave/floor.7.map"
+dest_files=["res://.godot/imported/floor.7.map-34ef61e367d39096400583ee01293e2e.tres"]
+
+[params]
+

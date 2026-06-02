@@ -1,0 +1,14 @@
+[remap]
+
+importer="func_godot.map"
+type="Resource"
+uid="uid://dlesoyywextoy"
+path="res://.godot/imported/VALERIA.map-728d52aa5c8d9ae7ce6f0b7824025e05.tres"
+
+[deps]
+
+source_file="res://maps/VALERIA.map"
+dest_files=["res://.godot/imported/VALERIA.map-728d52aa5c8d9ae7ce6f0b7824025e05.tres"]
+
+[params]
+

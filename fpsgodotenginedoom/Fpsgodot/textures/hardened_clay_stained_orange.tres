@@ -1,0 +1,8 @@
+[gd_resource type="StandardMaterial3D" load_steps=2 format=3 uid="uid://dsmdmfw40dr40"]
+
+[ext_resource type="Texture2D" uid="uid://hvn7nap2ha8l" path="res://textures/hardened_clay_stained_orange.png" id="1_6lpdc"]
+
+[resource]
+albedo_texture = ExtResource("1_6lpdc")
+metallic_specular = 0.0
+texture_filter = 2

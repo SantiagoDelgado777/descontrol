@@ -1,0 +1,378 @@
+extends CharacterBody3D
+class_name BaseEnemy
+
+signal died()
+signal damaged(amount: int)
+signal killed(experience: int)
+signal state_changed(old_state: String, new_state: String)
+signal target_acquired()
+signal target_lost()
+signal target_updated(position: Vector3)
+
+var health_component: HealthComponent
+var movement_component: MovementComponent
+var vision_component: VisionComponent
+var animation_component: AnimationComponent
+var audio_component: AudioComponent
+var drop_component: DropComponent
+var buff_component: BuffComponent
+var lod_system: LODSystem
+var outline_material: StandardMaterial3D = null
+
+var current_behavior: EnemyBehavior
+var behaviors: Dictionary = {}
+
+var enemy_type: String = "basic"
+var is_dead: bool = false
+var enemy_stats: EnemyStats
+var target: Node3D
+
+@export var stats_resource: Resource
+@export var type_override: String = ""
+
+func _ready():
+	await get_tree().process_frame
+	
+	if stats_resource and stats_resource is EnemyStats:
+		enemy_stats = stats_resource
+	else:
+		enemy_stats = load_default_stats()
+	
+	if type_override != "":
+		enemy_type = type_override
+	
+	setup_components()
+	setup_behaviors()
+	change_behavior("idle")
+	
+	add_to_group("Enemy")
+	add_to_group("Enemigo")
+	
+	if not target:
+		target = get_tree().get_first_node_in_group("Player")
+
+func load_default_stats() -> EnemyStats:
+	var stats = EnemyStats.new()
+	stats.max_health = 100
+	stats.damage = 15
+	stats.speed = 5.0
+	stats.attack_range = 3.0
+	stats.attack_cooldown = 2.0
+	stats.vision_range = 20.0
+	stats.vision_angle = 120.0
+	stats.experience_value = 25
+	return stats
+
+func setup_components():
+	health_component = HealthComponent.new()
+	health_component.initialize(enemy_stats.max_health)
+	health_component.damage_reduction = enemy_stats.get_stat("damage_reduction", 0.0)
+	health_component.died.connect(_on_died)
+	health_component.damaged.connect(_on_damaged)
+	add_child(health_component)
+	
+	movement_component = MovementComponent.new()
+	movement_component.speed = enemy_stats.speed
+	add_child(movement_component)
+	
+	vision_component = VisionComponent.new()
+	vision_component.range = enemy_stats.vision_range
+	vision_component.angle = enemy_stats.vision_angle
+	vision_component.target = target
+	add_child(vision_component)
+	
+	animation_component = AnimationComponent.new()
+	if has_node("AnimatedSprite3D"):
+		animation_component.animated_sprite = $AnimatedSprite3D
+	animation_component.enemy_type = enemy_type
+	add_child(animation_component)
+	
+	audio_component = AudioComponent.new()
+	if has_node("AudioStreamPlayer3D"):
+		audio_component.audio_player = $AudioStreamPlayer3D
+	add_child(audio_component)
+	
+	drop_component = DropComponent.new()
+	drop_component.drop_chance = 0.5
+	add_child(drop_component)
+	
+	buff_component = BuffComponent.new()
+	add_child(buff_component)
+	
+	lod_system = LODSystem.new()
+	add_child(lod_system)
+
+func setup_behaviors():
+	behaviors = {
+		"idle": IdleBehavior.new(),
+		"patrol": PatrolBehavior.new(),
+		"chase": ChaseBehavior.new(),
+		"attack": AttackBehavior.new(),
+		"flee": FleeBehavior.new(),
+		"hit": HitBehavior.new(),
+		"dead": DeadBehavior.new(),
+		"investigate": InvestigateBehavior.new(),
+		"dodge": DodgeBehavior.new(),
+		"aim": AimBehavior.new(),
+		"throw": ThrowBehavior.new(),
+		"heal": HealBehavior.new(),
+		"placing_turret": PlaceTurretBehavior.new(),
+		"charge": ChargeBehavior.new(),
+		"berserk": BerserkBehavior.new(),
+		"stealth": StealthBehavior.new(),
+		"command": CommandBehavior.new()
+	}
+	
+	for behavior_name in behaviors:
+		var behavior = behaviors[behavior_name]
+		if behavior and behavior.has_method("initialize"):
+			behavior.initialize(self)
+			add_child(behavior)
+
+func change_behavior(behavior_name: String):
+	if current_behavior:
+		current_behavior.exit()
+	
+	current_behavior = behaviors.get(behavior_name)
+	if current_behavior:
+		current_behavior.enter()
+		state_changed.emit("", behavior_name)
+
+func _physics_process(delta):
+	if is_dead:
+		return
+	
+	if not target or not is_instance_valid(target):
+		target = get_tree().get_first_node_in_group("Player")
+	
+	if vision_component and target:
+		vision_component.target = target
+	
+	if lod_system and target:
+		var distance = global_position.distance_to(target.global_position)
+		lod_system.update_lod(delta, distance)
+	
+	if current_behavior:
+		current_behavior.update(delta)
+	
+	if movement_component:
+		movement_component.apply_gravity(delta)
+		movement_component.apply_movement()
+	
+	move_and_slide()
+	
+	if animation_component and current_behavior:
+		animation_component.update_animation(current_behavior.get_state_name())
+	elif animation_component:
+		animation_component.update_animation("idle")
+
+func _on_died():
+	is_dead = true
+	change_behavior("dead")
+	died.emit()
+	killed.emit(enemy_stats.experience_value)
+	
+	if drop_component:
+		drop_component.try_drop(global_position)
+	
+	await get_tree().create_timer(3.0).timeout
+	queue_free()
+
+func _on_damaged(amount: int):
+	damaged.emit(amount)
+	
+	if audio_component:
+		audio_component.play_hit()
+	
+	if animation_component:
+		animation_component.play_hit()
+	
+	if not is_dead and health_component and health_component.current_health > 0:
+		if current_behavior and current_behavior.get_state_name() != "hit":
+			change_behavior("hit")
+			await get_tree().create_timer(0.3).timeout
+			if not is_dead:
+				change_behavior("chase")
+
+func take_damage(amount: int):
+	if health_component:
+		health_component.take_damage(amount)
+
+func get_health() -> int:
+	return health_component.current_health if health_component else 0
+
+func get_max_health() -> int:
+	return health_component.max_health if health_component else 0
+
+func get_health_percentage() -> float:
+	return health_component.get_percentage() if health_component else 1.0
+
+func is_alive() -> bool:
+	return not is_dead
+
+func set_enemy_type(type_name: String):
+	enemy_type = type_name
+	if animation_component:
+		animation_component.enemy_type = type_name
+
+func get_enemy_type() -> String:
+	return enemy_type
+
+func get_state_name() -> String:
+	if current_behavior:
+		return current_behavior.get_state_name()
+	return "idle"
+
+# ============================================
+# MÉTODOS ADICIONALES
+# ============================================
+
+func set_last_known_position(pos: Vector3) -> void:
+	set_meta("last_known_player_position", pos)
+
+func get_last_known_position() -> Vector3:
+	if has_meta("last_known_player_position"):
+		return get_meta("last_known_player_position")
+	return Vector3.ZERO
+
+func try_dodge() -> void:
+	var dodge_chance_val = enemy_stats.get_stat("dodge_chance", 0.3)
+	if randf() < dodge_chance_val:
+		change_behavior("dodge")
+
+func add_active_turret(turret) -> void:
+	if not has_meta("active_turrets"):
+		set_meta("active_turrets", [])
+	var turrets = get_meta("active_turrets")
+	turrets.append(turret)
+	set_meta("active_turrets", turrets)
+
+func remove_active_turret(turret) -> void:
+	if has_meta("active_turrets"):
+		var turrets = get_meta("active_turrets")
+		turrets.erase(turret)
+		set_meta("active_turrets", turrets)
+
+func cleanup_turrets() -> void:
+	if has_meta("active_turrets"):
+		var turrets = get_meta("active_turrets")
+		for turret in turrets:
+			if is_instance_valid(turret):
+				turret.queue_free()
+		set_meta("active_turrets", [])
+
+func apply_buff(buff_type: String, multiplier: float, duration: float) -> void:
+	if buff_component:
+		buff_component.add_buff(buff_type, duration, multiplier)
+
+# ============================================
+# MÉTODOS DE TARGETING PARA LA UI
+# ============================================
+
+var is_targeted: bool = false
+
+func set_targeted(targeted: bool) -> void:
+	if is_targeted == targeted:
+		return
+	
+	is_targeted = targeted
+	
+	if is_targeted:
+		target_acquired.emit()
+		if animation_component and animation_component.animated_sprite:
+			set_outline_enabled(true)
+	else:
+		target_lost.emit()
+		if animation_component and animation_component.animated_sprite:
+			set_outline_enabled(false)
+
+func is_player_targeting() -> bool:
+	return is_targeted
+
+func get_enemy_name() -> String:
+	match enemy_type:
+		"basic":
+			return "Enemigo Básico"
+		"sniper":
+			return "Francotirador"
+		"tank":
+			return "Tanque"
+		"medic":
+			return "Médico"
+		"stalker":
+			return "Acechador"
+		"technician":
+			return "Técnico"
+		"grenadier":
+			return "Granadero"
+		"berserker":
+			return "Berserker"
+		"commander":
+			return "Comandante"
+		"rusher":
+			return "Corredor"
+		"fast":
+			return "Rápido"
+		_:
+			return "Enemigo"
+
+func get_health_percentage() -> float:
+	return float(health_component.current_health) / float(health_component.max_health) if health_component else 1.0
+
+func get_current_health() -> int:
+	return health_component.current_health if health_component else 0
+
+func get_max_health() -> int:
+	return health_component.max_health if health_component else 0
+
+# ============================================
+# OUTLINE VISUAL
+
+# ============================================
+# MÉTODOS DE HEALTH PARA UI
+# ============================================
+
+func get_health_percentage() -> float:
+	return health_component.get_percentage() if health_component else 1.0
+
+func get_current_health() -> int:
+	return health_component.current_health if health_component else 0
+
+func get_max_health() -> int:
+	return health_component.max_health if health_component else 0
+
+# ============================================
+
+func setup_outline() -> void:
+	var mesh_instance = find_child("*", true, false)
+	while mesh_instance and not (mesh_instance is MeshInstance3D):
+		mesh_instance = mesh_instance.find_child("*", true, false)
+	if not mesh_instance:
+		return
+	
+	outline_material = StandardMaterial3D.new()
+	outline_material.albedo_color = Color(1, 0, 0, 0.8)
+	outline_material.emission = Color(1, 0, 0)
+	outline_material.emission_energy_multiplier = 2.0
+	outline_material.params_grow = true
+	outline_material.params_grow_amount = 0.02
+	outline_material.params_cull_mode = StandardMaterial3D.CULL_FRONT
+	outline_material.params_blend_mode = StandardMaterial3D.BLEND_MODE_ADD
+	set_meta("outline_mesh", mesh_instance)
+	set_meta("outline_material", outline_material)
+
+func set_outline_enabled(enabled: bool) -> void:
+	if not has_meta("outline_mesh"):
+		setup_outline()
+		await get_tree().process_frame
+	
+	var mesh = get_meta("outline_mesh") if has_meta("outline_mesh") else null
+	var material = get_meta("outline_material") if has_meta("outline_material") else null
+	
+	if not mesh or not material:
+		return
+	
+	if enabled:
+		mesh.material_overlay = material
+	else:
+		mesh.material_overlay = null

@@ -1,0 +1,20 @@
+[gd_scene load_steps=4 format=3 uid="uid://cnf23aqx1rg0k"]
+
+[ext_resource type="Script" uid="uid://dah5tkvc60yx7" path="res://Resource/scripts/enemy_spawner.gd" id="1_1d34p"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_jo47m"]
+albedo_color = Color(0.546375, 0.203598, 0.264087, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_h3br1"]
+material = SubResource("StandardMaterial3D_jo47m")
+size = Vector3(1, 20, 1)
+
+[node name="Spawner" type="Node3D"]
+script = ExtResource("1_1d34p")
+
+[node name="Timer" type="Timer" parent="."]
+autostart = true
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 10.403219, 0)
+mesh = SubResource("BoxMesh_h3br1")

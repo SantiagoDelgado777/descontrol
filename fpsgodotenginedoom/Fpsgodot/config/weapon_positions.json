@@ -1,0 +1,10 @@
+
+{
+	"pistol": [ -50, 60 ],
+	"rifle": [ -45, 55 ],
+	"shotgun": [ -55, 65 ],
+	"grenade_launcher": [ 360, 200 ],
+	"rocket_launcher": [ -65, 75 ],
+	"fists": [ -40, 50 ],
+	"knife": [ -35, 45 ]
+}

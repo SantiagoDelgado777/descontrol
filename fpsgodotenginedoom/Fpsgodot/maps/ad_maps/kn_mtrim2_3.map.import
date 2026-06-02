@@ -1,0 +1,14 @@
+[remap]
+
+importer="func_godot.map"
+type="Resource"
+uid="uid://domv6cseqwuy6"
+path="res://.godot/imported/kn_mtrim2_3.map-0862ee0e9aff7ea9e100630fab0c7a21.tres"
+
+[deps]
+
+source_file="res://maps/ad_maps/kn_mtrim2_3.map"
+dest_files=["res://.godot/imported/kn_mtrim2_3.map-0862ee0e9aff7ea9e100630fab0c7a21.tres"]
+
+[params]
+

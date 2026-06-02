@@ -1,0 +1,51 @@
+// Game: Quake
+// Format: Standard
+// entity 0
+{
+"classname" "worldspawn"
+// Un solo brush que forma toda la habitación con puerta y ventanas
+{
+// Piso (2 caras)
+( -256 -256 0 ) ( 256 -256 0 ) ( -256 256 0 ) rock18clean 0 0 0 1 1
+( -256 -256 16 ) ( 256 -256 16 ) ( -256 256 16 ) rock18clean 0 0 0 1 1
+
+// Techo (2 caras)
+( -256 -256 240 ) ( 256 -256 240 ) ( -256 256 240 ) rock18clean 0 0 0 1 1
+( -256 -256 256 ) ( 256 -256 256 ) ( -256 256 256 ) rock18clean 0 0 0 1 1
+
+// Pared Norte - parte izquierda (2 caras)
+( -256 256 16 ) ( -80 256 16 ) ( -256 256 240 ) rock18clean 0 0 0 1 1
+( -256 256 16 ) ( -256 256 240 ) ( -80 256 16 ) rock18clean 0 0 0 1 1
+
+// Pared Norte - parte derecha (2 caras)
+( 80 256 16 ) ( 256 256 16 ) ( 80 256 240 ) rock18clean 0 0 0 1 1
+( 80 256 16 ) ( 80 256 240 ) ( 256 256 16 ) rock18clean 0 0 0 1 1
+
+// Pared Norte - dintel puerta (2 caras)
+( -80 256 192 ) ( 80 256 192 ) ( -80 256 240 ) rock18clean 0 0 0 1 1
+( -80 256 192 ) ( -80 256 240 ) ( 80 256 192 ) rock18clean 0 0 0 1 1
+
+// Pared Sur - parte izquierda con ventana (3 caras)
+( -256 -256 16 ) ( -128 -256 16 ) ( -256 -256 96 ) rock18clean 0 0 0 1 1
+( -256 -256 160 ) ( -128 -256 160 ) ( -256 -256 240 ) rock18clean 0 0 0 1 1
+( -256 -256 96 ) ( -128 -256 96 ) ( -256 -256 160 ) rock18clean 0 0 0 1 1
+
+// Pared Sur - parte central con ventana (3 caras)
+( -128 -256 16 ) ( 128 -256 16 ) ( -128 -256 96 ) rock18clean 0 0 0 1 1
+( -128 -256 160 ) ( 128 -256 160 ) ( -128 -256 240 ) rock18clean 0 0 0 1 1
+( -128 -256 96 ) ( 128 -256 96 ) ( -128 -256 160 ) rock18clean 0 0 0 1 1
+
+// Pared Sur - parte derecha con ventana (3 caras)
+( 128 -256 16 ) ( 256 -256 16 ) ( 128 -256 96 ) rock18clean 0 0 0 1 1
+( 128 -256 160 ) ( 256 -256 160 ) ( 128 -256 240 ) rock18clean 0 0 0 1 1
+( 128 -256 96 ) ( 256 -256 96 ) ( 128 -256 160 ) rock18clean 0 0 0 1 1
+
+// Pared Este (2 caras)
+( 256 -256 16 ) ( 256 256 16 ) ( 256 -256 240 ) rock18clean 0 0 0 1 1
+( 256 -256 16 ) ( 256 -256 240 ) ( 256 256 16 ) rock18clean 0 0 0 1 1
+
+// Pared Oeste (2 caras)
+( -256 -256 16 ) ( -256 256 16 ) ( -256 -256 240 ) rock18clean 0 0 0 1 1
+( -256 -256 16 ) ( -256 -256 240 ) ( -256 256 16 ) rock18clean 0 0 0 1 1
+}
+}

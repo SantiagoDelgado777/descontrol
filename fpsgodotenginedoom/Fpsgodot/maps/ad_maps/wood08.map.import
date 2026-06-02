@@ -1,0 +1,14 @@
+[remap]
+
+importer="func_godot.map"
+type="Resource"
+uid="uid://bljabqwscgmsj"
+path="res://.godot/imported/wood08.map-3b37f057f470f1ba33fe1f388a37f636.tres"
+
+[deps]
+
+source_file="res://maps/ad_maps/wood08.map"
+dest_files=["res://.godot/imported/wood08.map-3b37f057f470f1ba33fe1f388a37f636.tres"]
+
+[params]
+

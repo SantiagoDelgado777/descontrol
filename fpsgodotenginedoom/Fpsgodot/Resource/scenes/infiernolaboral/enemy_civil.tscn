@@ -1,0 +1,20 @@
+[gd_scene load_steps=4 format=3 uid="uid://couepdsx37n5r"]
+
+[ext_resource type="PackedScene" uid="uid://bryh8v6sk63g6" path="res://Resource/scenes/infiernolaboral/enemy_base.tscn" id="1_i8jyj"]
+[ext_resource type="Script" uid="uid://cimiurb4cgpm5" path="res://Resource/scripts/enemies/types/civil_enemy.gd" id="2_i8jyj"]
+[ext_resource type="Script" uid="uid://vqpvk6afbf5v" path="res://Resource/scripts/Components/HighlightComponent.gd" id="3_c4yui"]
+
+[node name="Civil_enemy" instance=ExtResource("1_i8jyj")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+collision_layer = 1
+collision_mask = 6
+script = ExtResource("2_i8jyj")
+
+[node name="AnimatedSprite3D" parent="." index="0"]
+transform = Transform3D(0.5, 0, 0, 0, 0.5, 0, 0, 0, 0.5, 0, 1, 0)
+billboard = 1
+animation = &"civil_hit_ne"
+
+[node name="HighlightComponent" type="Node" parent="." index="3"]
+script = ExtResource("3_c4yui")
+metadata/_custom_type_script = "uid://vqpvk6afbf5v"

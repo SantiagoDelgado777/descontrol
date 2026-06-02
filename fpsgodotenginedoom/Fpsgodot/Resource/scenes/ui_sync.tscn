@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://cw8urwyij4b3g"]
+
+[ext_resource type="Script" uid="uid://djj57ra6r8gwq" path="res://Resource/scripts/UISync.gd" id="1_xm61q"]
+
+[node name="UISync" type="Node"]
+script = ExtResource("1_xm61q")

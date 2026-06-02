@@ -1,0 +1,14 @@
+[remap]
+
+importer="func_godot.map"
+type="Resource"
+uid="uid://bub1qq8enqdxl"
+path="res://.godot/imported/mapa-puerta.map-01201bc5ca9dc0092cb88205220c72a0.tres"
+
+[deps]
+
+source_file="res://maps/mapa-puerta.map"
+dest_files=["res://.godot/imported/mapa-puerta.map-01201bc5ca9dc0092cb88205220c72a0.tres"]
+
+[params]
+

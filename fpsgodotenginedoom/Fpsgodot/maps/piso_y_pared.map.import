@@ -1,0 +1,14 @@
+[remap]
+
+importer="func_godot.map"
+type="Resource"
+uid="uid://bicxj8vfr1epv"
+path="res://.godot/imported/piso_y_pared.map-6e1141a867aba4add652081c2d002695.tres"
+
+[deps]
+
+source_file="res://maps/piso_y_pared.map"
+dest_files=["res://.godot/imported/piso_y_pared.map-6e1141a867aba4add652081c2d002695.tres"]
+
+[params]
+

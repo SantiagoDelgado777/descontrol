@@ -1,0 +1,9 @@
+[gd_resource type="LabelSettings" load_steps=2 format=3 uid="uid://0ib44jxxiyxf"]
+
+[ext_resource type="FontFile" uid="uid://p76ecrvro4pr" path="res://Resource/assets/font/NokiaKokia.ttf" id="1_wb2fo"]
+
+[resource]
+font = ExtResource("1_wb2fo")
+font_size = 39
+outline_size = 11
+outline_color = Color(0, 0, 0, 1)

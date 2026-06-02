@@ -1,0 +1,10 @@
+[gd_scene load_steps=2 format=3 uid="uid://cc6rblb7ljfic"]
+
+[ext_resource type="Script" uid="uid://caru6ohq14k3t" path="res://Resource/scripts/lvlgenerator/level_generator.gd" id="1_e4vc4"]
+
+[node name="LevelGenerator" type="Node3D"]
+script = ExtResource("1_e4vc4")
+
+[node name="Room01" type="Node3D" parent="."]
+
+[node name="root" type="Node3D" parent="Room01"]

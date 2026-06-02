@@ -1,0 +1,14 @@
+[remap]
+
+importer="func_godot.map"
+type="Resource"
+uid="uid://csrqd2p6tmeuq"
+path="res://.godot/imported/ws14_brk2.map-a764f2a69fe11c3093ec13f3ed4ace9e.tres"
+
+[deps]
+
+source_file="res://maps/ad_maps/ws14_brk2.map"
+dest_files=["res://.godot/imported/ws14_brk2.map-a764f2a69fe11c3093ec13f3ed4ace9e.tres"]
+
+[params]
+

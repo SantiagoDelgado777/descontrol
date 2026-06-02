@@ -1,0 +1,14 @@
+[remap]
+
+importer="func_godot.map"
+type="Resource"
+uid="uid://cd4kvbqbpnrkc"
+path="res://.godot/imported/baserub1.map-f254739ea41fc3d430b2a72e55357360.tres"
+
+[deps]
+
+source_file="res://maps/ad_maps/baserub1.map"
+dest_files=["res://.godot/imported/baserub1.map-f254739ea41fc3d430b2a72e55357360.tres"]
+
+[params]
+

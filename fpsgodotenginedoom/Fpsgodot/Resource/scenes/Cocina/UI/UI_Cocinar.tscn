@@ -1,0 +1,131 @@
+[gd_scene load_steps=6 format=3 uid="uid://bqdk0gb6iibub"]
+
+[ext_resource type="Script" uid="uid://s7xnh45he4m" path="res://Resource/scenes/Cocina/UI/UI_Cocinar.gd" id="1_lrbb0"]
+[ext_resource type="Texture2D" uid="uid://0mbbm675l4j4" path="res://Resource/assets/SPRITES/COCINA/kitchen1_asar.png" id="2_mi8a8"]
+[ext_resource type="PackedScene" uid="uid://nvoiba5hbqhq" path="res://Resource/scenes/Cocina/UI/UI_ingredientes.tscn" id="2_tod41"]
+[ext_resource type="Texture2D" uid="uid://dp68ib4bjtdk5" path="res://Resource/assets/images/bullet.png" id="4_y41vk"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_bl781"]
+
+[node name="UI_Cocinar" type="Control"]
+layout_mode = 3
+anchors_preset = 0
+scale = Vector2(1.72, 1)
+script = ExtResource("1_lrbb0")
+
+[node name="Fondo" type="Panel" parent="."]
+layout_mode = 0
+offset_left = -20.3488
+offset_top = -19.0
+offset_right = 231.651
+offset_bottom = 230.0
+scale = Vector2(1, 0.985529)
+
+[node name="TextureRect" type="TextureRect" parent="Fondo"]
+layout_mode = 0
+offset_left = 51.1628
+offset_top = 64.9397
+offset_right = 213.163
+offset_bottom = 226.94
+texture = ExtResource("2_mi8a8")
+
+[node name="Container" type="Control" parent="."]
+anchors_preset = 0
+offset_right = 374.0
+offset_bottom = 399.0
+
+[node name="Node2D" type="Node2D" parent="Container"]
+
+[node name="Ingredientes" parent="Container/Node2D" instance=ExtResource("2_tod41")]
+
+[node name="BarraProgreso" type="ProgressBar" parent="Container"]
+layout_mode = 0
+offset_left = 81.0
+offset_top = 12.0
+offset_right = 153.0
+offset_bottom = 39.0
+
+[node name="ZonaOptima" type="ColorRect" parent="Container"]
+layout_mode = 0
+offset_left = 37.0
+offset_top = 108.0
+offset_right = 160.0
+offset_bottom = 143.0
+color = Color(0.386598, 0.562072, 0.917687, 0.65098)
+
+[node name="IndicadorTemperatura" type="TextureRect" parent="Container"]
+layout_mode = 0
+offset_left = 96.0
+offset_top = 125.0
+offset_right = 112.0
+offset_bottom = 141.0
+texture = ExtResource("4_y41vk")
+
+[node name="LabelInstrucciones" type="Label" parent="Container"]
+layout_mode = 0
+offset_left = 64.5349
+offset_top = 201.0
+offset_right = 191.535
+offset_bottom = 224.0
+
+[node name="BotonesMetodo" type="HBoxContainer" parent="Container"]
+layout_mode = 0
+offset_left = 40.1163
+offset_top = 244.0
+offset_right = 324.116
+offset_bottom = 275.0
+metadata/_edit_group_ = true
+
+[node name="Cocinar" type="Button" parent="Container/BotonesMetodo"]
+layout_mode = 2
+text = "Voltear"
+
+[node name="Hervir" type="Button" parent="Container/BotonesMetodo"]
+layout_mode = 2
+text = "Revolver"
+
+[node name="Saltear" type="Button" parent="Container/BotonesMetodo"]
+layout_mode = 2
+text = "Saltear"
+
+[node name="Derretir" type="Button" parent="Container/BotonesMetodo"]
+layout_mode = 2
+text = "Derretir
+"
+
+[node name="AnimacionFuego" type="AnimatedSprite2D" parent="Container"]
+sprite_frames = SubResource("SpriteFrames_bl781")
+
+[node name="BarraTemperatura" type="ProgressBar" parent="."]
+layout_mode = 0
+offset_left = 172.0
+offset_top = 13.0
+offset_right = 244.0
+offset_bottom = 40.0
+
+[node name="TimerPrincipal" type="Timer" parent="."]
+
+[node name="PuntoGuia" type="TextureRect" parent="."]
+layout_mode = 0
+offset_left = 198.256
+offset_top = 128.0
+offset_right = 216.256
+offset_bottom = 145.0
+texture = ExtResource("4_y41vk")
+
+[node name="TextureRect" type="TextureRect" parent="PuntoGuia"]
+layout_mode = 0
+offset_left = 91.861
+offset_top = -39.0
+offset_right = 131.861
+offset_bottom = 1.0
+texture = ExtResource("4_y41vk")
+
+[node name="Cursor" type="TextureRect" parent="."]
+layout_mode = 0
+offset_left = 241.279
+offset_top = 144.0
+offset_right = 259.279
+offset_bottom = 161.0
+scale = Vector2(1.91715, 3.125)
+texture = ExtResource("4_y41vk")

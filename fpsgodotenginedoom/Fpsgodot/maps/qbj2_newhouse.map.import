@@ -1,0 +1,14 @@
+[remap]
+
+importer="func_godot.map"
+type="Resource"
+uid="uid://2ge6lhm31j1c"
+path="res://.godot/imported/qbj2_newhouse.map-da0dbb7d4f3e2409a53bee857faf7dd1.tres"
+
+[deps]
+
+source_file="res://maps/qbj2_newhouse.map"
+dest_files=["res://.godot/imported/qbj2_newhouse.map-da0dbb7d4f3e2409a53bee857faf7dd1.tres"]
+
+[params]
+

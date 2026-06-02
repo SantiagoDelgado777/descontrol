@@ -1,0 +1,14 @@
+[remap]
+
+importer="func_godot.map"
+type="Resource"
+uid="uid://brkh8jp0t121t"
+path="res://.godot/imported/dos_cubos.map-4e9be0bfcd1e9b8d420739d37e6d1e86.tres"
+
+[deps]
+
+source_file="res://maps/dos_cubos.map"
+dest_files=["res://.godot/imported/dos_cubos.map-4e9be0bfcd1e9b8d420739d37e6d1e86.tres"]
+
+[params]
+

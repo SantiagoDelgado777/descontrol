@@ -1,0 +1,8 @@
+[gd_resource type="StandardMaterial3D" load_steps=2 format=3 uid="uid://b6f08m447kgx2"]
+
+[ext_resource type="Texture2D" uid="uid://bc7v0yykfwtgg" path="res://textures/0.1/Dark/texture_03.png" id="1_hf2xs"]
+
+[resource]
+albedo_texture = ExtResource("1_hf2xs")
+metallic_specular = 0.0
+texture_filter = 2

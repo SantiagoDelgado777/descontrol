@@ -1,0 +1,13 @@
+[gd_scene load_steps=3 format=3 uid="uid://cnqmtkbhvyeux"]
+
+[ext_resource type="PackedScene" uid="uid://ctm6b84r7h4mu" path="res://Resource/scenes/play.tscn" id="1_1n8am"]
+[ext_resource type="Script" uid="uid://no1e0vu8wde5" path="res://Resource/scripts/player/playerautomatico/playautomatic.gd" id="2_8i80g"]
+
+[node name="Play" instance=ExtResource("1_1n8am")]
+script = ExtResource("2_8i80g")
+
+[node name="NavigationAgent3D" type="NavigationAgent3D" parent="." index="9"]
+
+[editable path="Head/Camera3D"]
+[editable path="Head/Gun/Gun2"]
+[editable path="Head/Gun/Subfusil2"]

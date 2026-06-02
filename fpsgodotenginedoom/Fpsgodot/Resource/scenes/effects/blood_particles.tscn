@@ -1,0 +1,21 @@
+[gd_scene load_steps=6 format=3 uid="uid://ryoixcfkoie2"]
+
+[ext_resource type="Script" uid="uid://cphb07kmnkrp3" path="res://Resource/scripts/Effects/OptimizedParticleSystem.gd" id="1_6o6pe"]
+[ext_resource type="Texture2D" uid="uid://dgt1mkeae5may" path="res://textures/particles/blood_sheet.png" id="1_ivvrl"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_hjlb1"]
+albedo_texture = ExtResource("1_ivvrl")
+
+[sub_resource type="QuadMesh" id="QuadMesh_til20"]
+material = SubResource("StandardMaterial3D_hjlb1")
+size = Vector2(0.5, 0.1)
+orientation = 1
+
+[sub_resource type="MultiMesh" id="MultiMesh_jh8tv"]
+mesh = SubResource("QuadMesh_til20")
+
+[node name="BloodParticles" type="MultiMeshInstance3D"]
+multimesh = SubResource("MultiMesh_jh8tv")
+script = ExtResource("1_6o6pe")
+lifetime = 0.8
+particle_count = 200

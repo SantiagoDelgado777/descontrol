@@ -1,0 +1,123 @@
+// Pared norte (con abertura para puerta)
+{
+( 0 0 0 ) ( 512 0 0 ) ( 0 64 0 ) common/caulk 0 0 0 1 1
+( 0 0 128 ) ( 512 0 128 ) ( 0 64 128 ) common/caulk 0 0 0 1 1
+( 0 0 0 ) ( 0 0 128 ) ( 0 64 0 ) common/caulk 0 0 0 1 1
+( 512 0 0 ) ( 512 0 128 ) ( 512 64 0 ) common/caulk 0 0 0 1 1
+( 0 0 0 ) ( 512 0 0 ) ( 0 0 128 ) common/caulk 0 0 0 1 1
+( 0 64 0 ) ( 512 64 0 ) ( 0 64 128 ) common/caulk 0 0 0 1 1
+}
+// Pared sur (con dos ventanas)
+{
+( 0 512 0 ) ( 512 512 0 ) ( 0 448 0 ) common/caulk 0 0 0 1 1
+( 0 512 128 ) ( 512 512 128 ) ( 0 448 128 ) common/caulk 0 0 0 1 1
+( 0 512 0 ) ( 0 512 128 ) ( 0 448 0 ) common/caulk 0 0 0 1 1
+( 512 512 0 ) ( 512 512 128 ) ( 512 448 0 ) common/caulk 0 0 0 1 1
+( 0 512 0 ) ( 512 512 0 ) ( 0 512 128 ) common/caulk 0 0 0 1 1
+( 0 448 0 ) ( 512 448 0 ) ( 0 448 128 ) common/caulk 0 0 0 1 1
+}
+// Pared este
+{
+( 512 0 0 ) ( 512 512 0 ) ( 512 0 64 ) common/caulk 0 0 0 1 1
+( 512 0 128 ) ( 512 512 128 ) ( 512 0 192 ) common/caulk 0 0 0 1 1
+( 512 0 0 ) ( 512 0 128 ) ( 512 512 0 ) common/caulk 0 0 0 1 1
+( 512 512 0 ) ( 512 512 128 ) ( 512 0 64 ) common/caulk 0 0 0 1 1
+( 512 0 0 ) ( 512 512 0 ) ( 512 0 128 ) common/caulk 0 0 0 1 1
+( 512 512 0 ) ( 512 0 64 ) ( 512 512 128 ) common/caulk 0 0 0 1 1
+}
+// Pared oeste
+{
+( 0 0 0 ) ( 0 512 0 ) ( 0 0 64 ) common/caulk 0 0 0 1 1
+( 0 0 128 ) ( 0 512 128 ) ( 0 0 192 ) common/caulk 0 0 0 1 1
+( 0 0 0 ) ( 0 0 128 ) ( 0 512 0 ) common/caulk 0 0 0 1 1
+( 0 512 0 ) ( 0 512 128 ) ( 0 0 64 ) common/caulk 0 0 0 1 1
+( 0 0 0 ) ( 0 512 0 ) ( 0 0 128 ) common/caulk 0 0 0 1 1
+( 0 512 0 ) ( 0 0 64 ) ( 0 512 128 ) common/caulk 0 0 0 1 1
+}
+#!/bin/bash
+
+cd /home/oem/Desktop/nuevo-proyecto-de-juego/fpsgodotenginedoom/Fpsgodot/maps
+
+cat > mapa-completo.map << 'EOF'
+{
+"classname" "worldspawn"
+// Piso
+{
+( 0 0 0 ) ( 512 0 0 ) ( 0 512 0 ) common/caulk 0 0 0 1 1
+( 0 0 128 ) ( 512 0 128 ) ( 0 512 128 ) common/caulk 0 0 0 1 1
+( 0 0 0 ) ( 0 0 128 ) ( 0 512 0 ) common/caulk 0 0 0 1 1
+( 512 0 0 ) ( 512 0 128 ) ( 512 512 0 ) common/caulk 0 0 0 1 1
+( 0 0 0 ) ( 512 0 0 ) ( 0 0 128 ) common/caulk 0 0 0 1 1
+( 0 512 0 ) ( 512 512 0 ) ( 0 512 128 ) common/caulk 0 0 0 1 1
+}
+// Techo
+{
+( 0 0 128 ) ( 512 0 128 ) ( 0 512 128 ) common/caulk 0 0 0 1 1
+( 0 0 256 ) ( 512 0 256 ) ( 0 512 256 ) common/caulk 0 0 0 1 1
+( 0 0 128 ) ( 0 0 256 ) ( 0 512 128 ) common/caulk 0 0 0 1 1
+( 512 0 128 ) ( 512 0 256 ) ( 512 512 128 ) common/caulk 0 0 0 1 1
+( 0 0 128 ) ( 512 0 128 ) ( 0 0 256 ) common/caulk 0 0 0 1 1
+( 0 512 128 ) ( 512 512 128 ) ( 0 512 256 ) common/caulk 0 0 0 1 1
+}
+// Pared norte con puerta
+{
+( 0 0 0 ) ( 512 0 0 ) ( 0 64 0 ) common/caulk 0 0 0 1 1
+( 0 0 128 ) ( 512 0 128 ) ( 0 64 128 ) common/caulk 0 0 0 1 1
+( 0 0 0 ) ( 0 0 128 ) ( 0 64 0 ) common/caulk 0 0 0 1 1
+( 512 0 0 ) ( 512 0 128 ) ( 512 64 0 ) common/caulk 0 0 0 1 1
+( 0 0 0 ) ( 512 0 0 ) ( 0 0 128 ) common/caulk 0 0 0 1 1
+( 0 64 0 ) ( 512 64 0 ) ( 0 64 128 ) common/caulk 0 0 0 1 1
+}
+// Pared sur con dos ventanas
+{
+( 0 512 0 ) ( 512 512 0 ) ( 0 448 0 ) common/caulk 0 0 0 1 1
+( 0 512 128 ) ( 512 512 128 ) ( 0 448 128 ) common/caulk 0 0 0 1 1
+( 0 512 0 ) ( 0 512 128 ) ( 0 448 0 ) common/caulk 0 0 0 1 1
+( 512 512 0 ) ( 512 512 128 ) ( 512 448 0 ) common/caulk 0 0 0 1 1
+( 0 512 0 ) ( 512 512 0 ) ( 0 512 128 ) common/caulk 0 0 0 1 1
+( 0 448 0 ) ( 512 448 0 ) ( 0 448 128 ) common/caulk 0 0 0 1 1
+}
+// Pared este
+{
+( 512 0 0 ) ( 512 512 0 ) ( 512 0 64 ) common/caulk 0 0 0 1 1
+( 512 0 128 ) ( 512 512 128 ) ( 512 0 192 ) common/caulk 0 0 0 1 1
+( 512 0 0 ) ( 512 0 128 ) ( 512 512 0 ) common/caulk 0 0 0 1 1
+( 512 512 0 ) ( 512 512 128 ) ( 512 0 64 ) common/caulk 0 0 0 1 1
+( 512 0 0 ) ( 512 512 0 ) ( 512 0 128 ) common/caulk 0 0 0 1 1
+( 512 512 0 ) ( 512 0 64 ) ( 512 512 128 ) common/caulk 0 0 0 1 1
+}
+// Pared oeste
+{
+( 0 0 0 ) ( 0 512 0 ) ( 0 0 64 ) common/caulk 0 0 0 1 1
+( 0 0 128 ) ( 0 512 128 ) ( 0 0 192 ) common/caulk 0 0 0 1 1
+( 0 0 0 ) ( 0 0 128 ) ( 0 512 0 ) common/caulk 0 0 0 1 1
+( 0 512 0 ) ( 0 512 128 ) ( 0 0 64 ) common/caulk 0 0 0 1 1
+( 0 0 0 ) ( 0 512 0 ) ( 0 0 128 ) common/caulk 0 0 0 1 1
+( 0 512 0 ) ( 0 0 64 ) ( 0 512 128 ) common/caulk 0 0 0 1 1
+}
+}
+EOF
+
+echo "Mapa creado exitosamente en: $(pwd)/mapa-completo.map"// Mapa de prueba generado desde consola
+// Entidad worldspawn (mundo base)
+{
+"classname" "worldspawn"
+// Piso
+{
+( 0 0 0 ) ( 1 0 0 ) ( 0 1 0 ) common/caulk 0 0 0 1 1
+( 0 0 512 ) ( 1 0 512 ) ( 0 1 512 ) common/caulk 0 0 0 1 1
+( 0 0 0 ) ( 0 0 1 ) ( 0 1 0 ) common/caulk 0 0 0 1 1
+( 512 0 0 ) ( 512 0 1 ) ( 512 1 0 ) common/caulk 0 0 0 1 1
+( 0 0 0 ) ( 1 0 0 ) ( 0 0 1 ) common/caulk 0 0 0 1 1
+( 0 512 0 ) ( 1 512 0 ) ( 0 512 1 ) common/caulk 0 0 0 1 1
+}
+// Techo
+{
+( 0 0 128 ) ( 1 0 128 ) ( 0 1 128 ) common/caulk 0 0 0 1 1
+( 0 0 640 ) ( 1 0 640 ) ( 0 1 640 ) common/caulk 0 0 0 1 1
+( 0 0 128 ) ( 0 0 129 ) ( 0 1 128 ) common/caulk 0 0 0 1 1
+( 512 0 128 ) ( 512 0 129 ) ( 512 1 128 ) common/caulk 0 0 0 1 1
+( 0 0 128 ) ( 1 0 128 ) ( 0 0 129 ) common/caulk 0 0 0 1 1
+( 0 512 128 ) ( 1 512 128 ) ( 0 512 129 ) common/caulk 0 0 0 1 1
+}
+}

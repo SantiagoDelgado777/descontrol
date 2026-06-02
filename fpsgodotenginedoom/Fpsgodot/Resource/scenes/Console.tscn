@@ -1,0 +1,50 @@
+[gd_scene load_steps=3 format=3 uid="uid://qaknkpemgcf0"]
+
+[ext_resource type="Script" uid="uid://6k36gbc3aikp" path="res://Resource/scripts/console.gd" id="1_77p07"]
+[ext_resource type="Theme" uid="uid://cdri7f47vlimr" path="res://Resource/assets/settings/theme.tres" id="2_ad24l"]
+
+[node name="Console" type="CanvasLayer"]
+script = ExtResource("1_77p07")
+
+[node name="ConsoleContainer" type="ColorRect" parent="."]
+custom_minimum_size = Vector2(50, 50)
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 8
+size_flags_vertical = 0
+color = Color(1, 1, 1, 0.141176)
+
+[node name="MarginContainer" type="MarginContainer" parent="ConsoleContainer"]
+custom_minimum_size = Vector2(600, 200)
+layout_mode = 1
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_top = -35.0
+offset_right = 107.0
+grow_vertical = 0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="ConsoleContainer/MarginContainer"]
+custom_minimum_size = Vector2(50, 50)
+layout_mode = 2
+size_flags_vertical = 0
+
+[node name="OutputLog" type="RichTextLabel" parent="ConsoleContainer/MarginContainer/VBoxContainer"]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 2
+
+[node name="InputField" type="LineEdit" parent="ConsoleContainer/MarginContainer/VBoxContainer"]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 2
+theme = ExtResource("2_ad24l")
+placeholder_text = " \"Escribe un comando o mensaje de chat...\""
+
+[node name="ToggleButton" type="Button" parent="."]
+offset_left = 159.0
+offset_top = 6.0
+offset_right = 177.0
+offset_bottom = 37.0
+text = "~"

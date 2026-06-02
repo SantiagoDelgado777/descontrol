@@ -1,0 +1,43 @@
+[gd_scene load_steps=6 format=3 uid="uid://drinbnyvh8eex"]
+
+[ext_resource type="Script" uid="uid://b2drbe8t8dopk" path="res://Resource/scripts/shot_2d.gd" id="1_7lsvn"]
+[ext_resource type="Texture2D" uid="uid://bojs23uug4raj" path="res://Space Shooter files/shoot/shoot1.png" id="2_3dvjj"]
+[ext_resource type="Texture2D" uid="uid://bx2p20etgbd13" path="res://Space Shooter files/shoot/shoot2.png" id="3_sc57g"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_fm7nb"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_3dvjj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_sc57g")
+}],
+"loop": true,
+"name": &"Shot",
+"speed": 8.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_kis8o"]
+size = Vector2(7, 18)
+
+[node name="Shot2D" type="Area2D" groups=["Shot"]]
+script = ExtResource("1_7lsvn")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+rotation = 1.5708
+sprite_frames = SubResource("SpriteFrames_fm7nb")
+animation = &"Shot"
+autoplay = "Shot"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+rotation = 1.5708
+shape = SubResource("RectangleShape2D_kis8o")
+
+[node name="VisibleOnScreenNotifier2D" type="VisibleOnScreenNotifier2D" parent="."]
+position = Vector2(2.38419e-07, 0)
+rotation = 1.5708
+scale = Vector2(0.3, 0.9)
+
+[connection signal="area_entered" from="." to="." method="_on_area_entered"]
+[connection signal="screen_exited" from="VisibleOnScreenNotifier2D" to="." method="_on_visible_on_screen_notifier_2d_screen_exited"]

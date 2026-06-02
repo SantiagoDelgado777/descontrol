@@ -1,0 +1,14 @@
+[remap]
+
+importer="func_godot.map"
+type="Resource"
+uid="uid://bdgykmlc5rk08"
+path="res://.godot/imported/mapa-habitacion.map-72ee9db757eb35e441b440b515e51d4d.tres"
+
+[deps]
+
+source_file="res://maps/mapa-habitacion.map"
+dest_files=["res://.godot/imported/mapa-habitacion.map-72ee9db757eb35e441b440b515e51d4d.tres"]
+
+[params]
+

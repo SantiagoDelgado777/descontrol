@@ -1,0 +1,932 @@
+[gd_scene load_steps=59 format=3 uid="uid://xlqwvg7s6hgv"]
+
+[ext_resource type="Script" uid="uid://dtqo0oct6ejj" path="res://Resource/scenes/play.gd" id="1_tq58s"]
+[ext_resource type="PackedScene" uid="uid://c60ml1ywsevjn" path="res://Resource/scenes/camera/playernormal/camera_playerfps.tscn" id="2_qtygd"]
+[ext_resource type="Texture2D" uid="uid://b1wfld2b6d2je" path="res://Resource/assets/images/nuke/Nuke.png" id="3_1pstq"]
+[ext_resource type="Script" uid="uid://c86p1y5yle3g4" path="res://Resource/scripts/weapones/subfusil.gd" id="3_8m3g4"]
+[ext_resource type="PackedScene" uid="uid://dffrgfyy42hxh" path="res://Resource/Gun.glb" id="4_bltxf"]
+[ext_resource type="Texture2D" uid="uid://t2jxdn4lq1pj" path="res://Resource/Effect.png" id="6_5c81h"]
+[ext_resource type="Script" uid="uid://2enqtts3wmbh" path="res://Resource/scripts/ui/guics16/guics_16.gd" id="9_qckr8"]
+[ext_resource type="Theme" uid="uid://cdri7f47vlimr" path="res://Resource/assets/settings/theme.tres" id="10_4cagl"]
+[ext_resource type="PackedScene" uid="uid://1urxbrp3wqkk" path="res://Resource/scenes/ui/GunBase.tscn" id="12_q0wwh"]
+[ext_resource type="LabelSettings" uid="uid://0ib44jxxiyxf" path="res://Resource/font/labelsetting/player.tres" id="18_fowdu"]
+[ext_resource type="LabelSettings" uid="uid://cl4ts1qstqcid" path="res://Resource/font/labelsetting/misionlabel.tres" id="19_1qyju"]
+[ext_resource type="Texture2D" uid="uid://qskcobhptcko" path="res://Resource/assets/images/2D/iasinxeldesarrollador1-Sheet.png" id="21_ekd1i"]
+[ext_resource type="AudioStream" uid="uid://dt1urhgo5xjlp" path="res://Resource/assets/Sounds/Sub/1.ogg" id="22_ssfj8"]
+[ext_resource type="AudioStream" uid="uid://dwfcr2ytqqko8" path="res://Resource/assets/Sounds/Sub/2.ogg" id="23_copvd"]
+[ext_resource type="PackedScene" uid="uid://ncrp2t2xf6lt" path="res://Resource/scenes/player_system.tscn" id="28_costh"]
+[ext_resource type="PackedScene" uid="uid://0t0utyjgu0nh" path="res://Resource/scenes/mobile/TouchControls.tscn" id="31_555mi"]
+[ext_resource type="PackedScene" uid="uid://dr1kulmkmn5aw" path="res://Resource/scenes/inventory/InventoryUI.tscn" id="39_l6luu"]
+[ext_resource type="Script" uid="uid://cgoaf870hc1dd" path="res://Resource/scripts/Systems/WeaponLevelSystem.gd" id="40_ym55v"]
+[ext_resource type="Script" uid="uid://caefdwcqvtjfq" path="res://Resource/scripts/Systems/WeaponUpgradeSystem.gd" id="41_cnly2"]
+[ext_resource type="Script" uid="uid://ohgwxyaehfej" path="res://Resource/scripts/player/CameraManager.gd" id="643_m3oxl"]
+[ext_resource type="Script" uid="uid://duspnk4b480h3" path="res://Resource/scripts/Systems/WeaponVisuals.gd" id="644_tvkos"]
+[ext_resource type="Script" uid="uid://vqpvk6afbf5v" path="res://Resource/scripts/Components/HighlightComponent.gd" id="648_vvr7q"]
+[ext_resource type="PackedScene" uid="uid://d3njn0edvlwwr" path="res://Resource/scenes/ui/DebugPanel.tscn" id="712_n76p8"]
+[ext_resource type="Texture2D" uid="uid://cnjo48n2bu6wr" path="res://Resource/assets/SPRITES/UI/misionui.png" id="719_fowdu"]
+[ext_resource type="Texture2D" uid="uid://ba1pj4xmg5aek" path="res://Resource/assets/SPRITES/UI/uidata.png" id="720_561gs"]
+[ext_resource type="Texture2D" uid="uid://c4xka5t657xmd" path="res://Resource/assets/SPRITES/UI/uibarexp.png" id="721_rv10y"]
+
+[sub_resource type="AudioStream" id="AudioStream_w2vi2"]
+
+[sub_resource type="AudioStream" id="AudioStream_lnet3"]
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_dmmg7"]
+gravity = Vector3(0, 0, 0)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_po0m8"]
+transparency = 1
+shading_mode = 0
+albedo_texture = ExtResource("6_5c81h")
+texture_filter = 0
+billboard_mode = 3
+particles_anim_h_frames = 1
+particles_anim_v_frames = 1
+particles_anim_loop = false
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_s4fs5"]
+material = SubResource("StandardMaterial3D_po0m8")
+size = Vector2(0.2, 0.2)
+orientation = 2
+
+[sub_resource type="AudioStream" id="AudioStream_q0wwh"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_6g6ir"]
+height = 1.8
+
+[sub_resource type="LabelSettings" id="LabelSettings_rv10y"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1qyju"]
+atlas = ExtResource("21_ekd1i")
+region = Rect2(0, 0, 67, 67)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vetg7"]
+atlas = ExtResource("21_ekd1i")
+region = Rect2(67, 0, 67, 67)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_b04ac"]
+atlas = ExtResource("21_ekd1i")
+region = Rect2(134, 0, 67, 67)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_80roi"]
+atlas = ExtResource("21_ekd1i")
+region = Rect2(201, 0, 67, 67)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_sgmsc"]
+atlas = ExtResource("21_ekd1i")
+region = Rect2(268, 0, 67, 67)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_eb1lh"]
+atlas = ExtResource("21_ekd1i")
+region = Rect2(335, 0, 67, 67)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_cdwe4"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1qyju")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_vetg7")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_b04ac")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_80roi")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_sgmsc")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_eb1lh")
+}],
+"loop": true,
+"name": &"idle",
+"speed": 1.0
+}]
+
+[sub_resource type="Animation" id="Animation_vqu2x"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Head/Camera3D:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(0, 4.87352e-10, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_qpmie"]
+resource_name = "Walk"
+length = 0.9
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Head/Camera3D:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.407695, 0.895014),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Vector3(0, 4.87352e-10, 0), Vector3(0, 0.09, 0), Vector3(0, 4.87352e-10, 0)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_po0m8"]
+_data = {
+&"RESET": SubResource("Animation_vqu2x"),
+&"Walk": SubResource("Animation_qpmie")
+}
+
+[sub_resource type="Animation" id="Animation_icqwe"]
+resource_name = "Fire"
+length = 0.3
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Head/Gun/Subfusil:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.1, 0.3),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Vector3(0.392164, -2.20757, -1.09767), Vector3(0.392, -2.25, -1.098), Vector3(0.392164, -2.20757, -1.09767)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Head/Gun/Subfusil:rotation")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.100188, 0.101789, 0.2, 0.201789, 0.3),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector3(0, 1.5708, 0.0314159), Vector3(0.00872665, 1.5708, 0.0383972), Vector3(0.00872665, 1.5708, 0), Vector3(-0.0174533, 1.5708, 0.0349066), Vector3(-0.0174533, 1.5708, 0), Vector3(0, 1.5708, 0.0314159)]
+}
+
+[sub_resource type="Animation" id="Animation_xoxqq"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Head/Gun/Subfusil:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(0.660493, -2.1865, -1.1255)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Head/Gun/Subfusil:rotation")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(0, 1.5708, 0.0174533)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Head/Camera3D:position")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(0, 4.87352e-10, 0)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("Head/Camera3D:rotation")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(0, 0, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_po0m8"]
+resource_name = "Run"
+length = 0.9
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Head/Gun/Subfusil:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0.00178907, 0.449056, 0.9),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Vector3(0.153316, -1.48495, -2.0362), Vector3(0.153, -1.585, -2.036), Vector3(0.153316, -1.48495, -2.0362)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Head/Gun/Subfusil:rotation")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0.00178907, 0.449056, 0.9),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Vector3(0.18326, 1.68424, 0.837758), Vector3(0.10472, 1.74533, 0.872665), Vector3(0.18326, 1.68424, 0.837758)]
+}
+
+[sub_resource type="Animation" id="Animation_e3xm7"]
+resource_name = "Walk"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Head/Gun/Subfusil:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.608283, 1),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Vector3(0.392164, -2.20757, -1.09767), Vector3(0.392, -2.108, -1.098), Vector3(0.392164, -2.20757, -1.09767)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Head/Gun/Subfusil:rotation")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector3(-2.22561e-16, 1.5708, 0.0314159), Vector3(-2.22561e-16, 1.5708, 0.0314159)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = false
+tracks/2/path = NodePath("Head/Camera3D:position")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 0.45, 1),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Vector3(0, 4.87352e-10, 0), Vector3(0, 0.05, 0), Vector3(0, 4.87352e-10, 0)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = false
+tracks/3/path = NodePath("Head/Camera3D:rotation")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector3(0, 0, 0), Vector3(0, 0, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_45i8m"]
+resource_name = "idle"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Head/Gun/Subfusil:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector3(0.392164, -2.20757, -1.09767), Vector3(0.392164, -2.20757, -1.09767)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Head/Gun/Subfusil:rotation")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector3(-2.22561e-16, 1.5708, 0.0314159), Vector3(-2.22561e-16, 1.5708, 0.0314159)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_icqwe"]
+_data = {
+&"Fire": SubResource("Animation_icqwe"),
+&"RESET": SubResource("Animation_xoxqq"),
+&"Run": SubResource("Animation_po0m8"),
+&"Walk": SubResource("Animation_e3xm7"),
+&"idle": SubResource("Animation_45i8m")
+}
+
+[sub_resource type="Animation" id="Animation_lfcye"]
+resource_name = "Pain"
+length = 0.2
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Head/Camera3D/Blood:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.05, 0.2),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_sjbm8"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Head/Camera3D/Blood:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 0)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_vqu2x"]
+_data = {
+&"Pain": SubResource("Animation_lfcye"),
+&"RESET": SubResource("Animation_sjbm8")
+}
+
+[sub_resource type="Animation" id="Animation_vkvvd"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Head/Camera3D/ShieldHit:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 0)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Head/Camera3D/ShieldBreak:modulate")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_1b43e"]
+resource_name = "ShieldBreak"
+length = 0.2
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Head/Camera3D/ShieldBreak:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.04, 0.2),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_cdwe4"]
+resource_name = "ShieldHit"
+length = 0.2
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Head/Camera3D/ShieldHit:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.04, 0.2),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_kd80r"]
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_ljg8r"]
+_data = {
+&"RESET": SubResource("Animation_vkvvd"),
+&"shieldbreak ": SubResource("Animation_1b43e"),
+&"shieldhit": SubResource("Animation_cdwe4"),
+&"shieldrecharge ": SubResource("Animation_kd80r")
+}
+
+[node name="Player" type="CharacterBody3D" groups=["Player", "player"]]
+collision_layer = 4
+collision_mask = 19
+script = ExtResource("1_tq58s")
+
+[node name="m5" type="Sprite2D" parent="."]
+position = Vector2(954.5, 536.5)
+scale = Vector2(1.5699633, 1.5325521)
+
+[node name="Head" type="Node3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.8863292, 0)
+
+[node name="Camera3D" parent="Head" instance=ExtResource("2_qtygd")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 4.87352e-10, 0)
+current = true
+far = 1000.0
+
+[node name="Blood" parent="Head/Camera3D" index="1"]
+visible = false
+
+[node name="ShieldBreak" parent="Head/Camera3D" index="2"]
+visible = false
+offset_left = -7.0
+offset_top = -1.0
+offset_right = -7.0
+offset_bottom = -1.0
+metadata/_edit_group_ = true
+
+[node name="Health" parent="Head/Camera3D" index="3"]
+visible = false
+offset_bottom = 0.0
+
+[node name="RayCast3D" parent="Head/Camera3D" index="4"]
+transform = Transform3D(30, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.387176)
+
+[node name="HitBox" parent="Head/Camera3D" index="5"]
+transform = Transform3D(100, 0, 0, 0, 2, 0, 0, 0, 1, 0.00624023, -0.1959836, -0.371877)
+
+[node name="Flashlight" parent="Head/Camera3D" index="6"]
+transform = Transform3D(1, 0, 0, 0, 0.944955, 0.327202, 0, -0.327202, 0.944955, 0, -0.0654514, -0.989312)
+spot_range = 47.8302
+
+[node name="Audio3D_Flashlight" parent="Head/Camera3D/Flashlight" index="0"]
+stream = SubResource("AudioStream_w2vi2")
+
+[node name="Nuke" type="TextureRect" parent="Head/Camera3D"]
+visible = false
+modulate = Color(1, 1, 1, 0)
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("3_1pstq")
+
+[node name="Gun" type="Node3D" parent="Head"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.0983973)
+visible = false
+script = ExtResource("3_8m3g4")
+
+[node name="Gun2" parent="Head/Gun" instance=ExtResource("4_bltxf")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.223013, -0.293887, -0.638555)
+
+[node name="Skeleton3D" parent="Head/Gun/Gun2/Armature" index="0"]
+bones/0/position = Vector3(-7.548446e-18, 0.021935629, 0.53140414)
+bones/0/rotation = Quaternion(-0.70773315, -9.2094815e-17, -9.165368e-17, 0.7064799)
+
+[node name="FireSound" type="AudioStreamPlayer" parent="Head/Gun"]
+stream = SubResource("AudioStream_lnet3")
+volume_db = -20.0
+
+[node name="FireEffect" type="GPUParticles3D" parent="Head/Gun"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.222146, -0.256354, -1.50773)
+visible = false
+emitting = false
+amount = 1
+lifetime = 0.05
+one_shot = true
+process_material = SubResource("ParticleProcessMaterial_dmmg7")
+draw_pass_1 = SubResource("PlaneMesh_s4fs5")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Head/Gun"]
+visible = false
+
+[node name="Subfusil" type="MeshInstance3D" parent="Head/Gun"]
+transform = Transform3D(-3.6194358e-06, 6.317752e-08, 1, 0.017452398, 0.9998469, 0, -0.9998469, 0.017452398, -3.6199901e-06, 0.660493, -2.1865, -1.1255)
+visible = false
+layers = 129
+
+[node name="InteractionRayCast3D" type="RayCast3D" parent="Head"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.165872, 0)
+visible = false
+target_position = Vector3(0, -1, -1)
+
+[node name="HandRight" type="Node3D" parent="Head"]
+
+[node name="spray" type="AudioStreamPlayer" parent="Head"]
+stream = SubResource("AudioStream_q0wwh")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.922626, 0)
+shape = SubResource("CapsuleShape3D_6g6ir")
+
+[node name="WeaponLevelSystem" type="Node" parent="."]
+script = ExtResource("40_ym55v")
+
+[node name="WeaponUpgradeSystem" type="Node" parent="."]
+script = ExtResource("41_cnly2")
+
+[node name="AudioStreamPlayer3D" type="AudioStreamPlayer3D" parent="."]
+stream = ExtResource("22_ssfj8")
+volume_db = -15.0
+
+[node name="AudioStreamPlayer3D2" type="AudioStreamPlayer3D" parent="."]
+stream = ExtResource("23_copvd")
+volume_db = -35.0
+
+[node name="PlayerUI" type="CanvasLayer" parent="."]
+offset = Vector2(1000, 650)
+transform = Transform2D(1, 0, 0, 1, 1000, 650)
+script = ExtResource("9_qckr8")
+
+[node name="GunBase" parent="PlayerUI" instance=ExtResource("12_q0wwh")]
+
+[node name="HealthLabel" type="Label" parent="PlayerUI"]
+unique_name_in_owner = true
+z_index = 10
+offset_left = -550.0
+offset_top = 373.0
+offset_right = -479.0
+offset_bottom = 420.0
+size_flags_vertical = 8
+theme = ExtResource("10_4cagl")
+text = "100"
+label_settings = ExtResource("18_fowdu")
+metadata/_edit_use_anchors_ = true
+
+[node name="TextureRect2" type="TextureRect" parent="PlayerUI"]
+offset_left = -409.99994
+offset_top = 352.0
+offset_right = -75.99994
+offset_bottom = 392.0
+scale = Vector2(2.2172694, 0.7807466)
+texture = ExtResource("721_rv10y")
+
+[node name="ExperienceBar" type="ProgressBar" parent="PlayerUI"]
+z_index = 10
+anchors_preset = -1
+anchor_left = 0.38943753
+anchor_top = 0.426
+anchor_right = 0.391
+anchor_bottom = 0.426
+offset_left = -1157.72
+offset_top = -108.07999
+offset_right = -702.72003
+offset_bottom = -81.07999
+grow_horizontal = 2
+grow_vertical = 0
+scale = Vector2(1.6486427, 1.1705432)
+size_flags_horizontal = 4
+size_flags_vertical = 4
+
+[node name="LevelLabel" type="Label" parent="PlayerUI"]
+z_index = 10
+anchors_preset = -1
+anchor_left = 0.959375
+anchor_top = 1.0
+anchor_right = 0.959375
+anchor_bottom = 1.0
+offset_left = -2232.0
+offset_top = -739.0
+offset_right = -2191.0
+offset_bottom = -692.0
+grow_horizontal = 0
+grow_vertical = 0
+size_flags_horizontal = 8
+text = "lvl"
+label_settings = ExtResource("18_fowdu")
+metadata/_edit_use_anchors_ = true
+
+[node name="ShieldLabel" type="Label" parent="PlayerUI"]
+unique_name_in_owner = true
+z_index = 10
+offset_left = -551.0
+offset_top = 327.0
+offset_right = -480.0
+offset_bottom = 374.0
+size_flags_vertical = 8
+theme = ExtResource("10_4cagl")
+text = "100"
+label_settings = ExtResource("18_fowdu")
+
+[node name="AmmoLabel" type="Label" parent="PlayerUI"]
+unique_name_in_owner = true
+z_index = 10
+offset_left = 464.0
+offset_top = 94.0
+offset_right = 504.0
+offset_bottom = 191.0
+scale = Vector2(2.437253, 1.5084511)
+theme = ExtResource("10_4cagl")
+text = "0
+"
+label_settings = ExtResource("18_fowdu")
+metadata/_edit_use_anchors_ = true
+
+[node name="WeaponNameLabel" type="Label" parent="PlayerUI"]
+z_index = 10
+anchors_preset = -1
+anchor_right = 0.048958335
+offset_left = 764.0
+offset_top = 185.0
+offset_right = 808.0
+offset_bottom = 208.0
+text = "name"
+label_settings = ExtResource("18_fowdu")
+metadata/_edit_use_anchors_ = true
+
+[node name="Panel" type="Panel" parent="PlayerUI"]
+offset_left = -989.0
+offset_top = -378.0
+offset_right = -757.0
+offset_bottom = -248.0
+
+[node name="TextureRect" type="TextureRect" parent="PlayerUI/Panel"]
+layout_mode = 0
+offset_left = -22.0
+offset_top = -74.0
+offset_right = 507.0
+offset_bottom = 332.0
+texture = ExtResource("719_fowdu")
+
+[node name="TimeLabel" type="Label" parent="PlayerUI"]
+visible = false
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 664.0
+offset_top = -638.0
+offset_right = -1001.0
+offset_bottom = -1504.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Mision" type="Label" parent="PlayerUI"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -873.0
+offset_top = -420.0
+offset_right = -2538.0
+offset_bottom = -1286.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "Mision"
+label_settings = ExtResource("19_1qyju")
+
+[node name="Mision2" type="Label" parent="PlayerUI"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -907.00006
+offset_top = -342.0
+offset_right = -2207.0
+offset_bottom = -1306.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(0.40814155, 0.71101165)
+text = "Mata a todos los Alienigenas "
+label_settings = ExtResource("19_1qyju")
+
+[node name="TimerLabel" type="Label" parent="PlayerUI"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -817.99994
+offset_top = -135.0
+offset_right = -2556.0
+offset_bottom = -1173.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(0.6676949, 0.39690903)
+text = "00"
+label_settings = ExtResource("19_1qyju")
+
+[node name="WaveLabel" type="Label" parent="PlayerUI"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -816.00006
+offset_top = -215.0
+offset_right = -2555.0
+offset_bottom = -1241.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(0.6237438, 0.54136616)
+text = "w"
+label_settings = ExtResource("19_1qyju")
+
+[node name="EnemiesLabel" type="Label" parent="PlayerUI"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -815.0
+offset_top = -270.0
+offset_right = -2549.0
+offset_bottom = -1255.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(0.63869697, 0.6027107)
+text = "enemies
+"
+label_settings = ExtResource("19_1qyju")
+
+[node name="DamageLabel" type="Label" parent="PlayerUI"]
+visible = false
+z_index = 10
+offset_left = 580.0
+offset_top = 96.0
+offset_right = 706.0
+offset_bottom = 129.0
+label_settings = SubResource("LabelSettings_rv10y")
+metadata/_edit_use_anchors_ = true
+
+[node name="TextureRect" type="TextureRect" parent="PlayerUI"]
+offset_left = -988.0
+offset_top = 125.0
+offset_right = -537.0
+offset_bottom = 419.0
+texture = ExtResource("720_561gs")
+
+[node name="HealthBar" type="ProgressBar" parent="PlayerUI"]
+z_index = 10
+offset_left = -989.0
+offset_top = 379.0
+offset_right = -560.0
+offset_bottom = 406.0
+show_percentage = false
+
+[node name="HoldProgressBar" type="ProgressBar" parent="PlayerUI"]
+visible = false
+z_index = 10
+offset_left = -937.0
+offset_top = 191.0
+offset_right = -507.0
+offset_bottom = 218.0
+show_percentage = false
+
+[node name="HoldLabel" type="ProgressBar" parent="PlayerUI"]
+visible = false
+z_index = 10
+offset_left = -937.0
+offset_top = 191.0
+offset_right = -507.0
+offset_bottom = 218.0
+show_percentage = false
+
+[node name="HealthBar2" type="ProgressBar" parent="PlayerUI"]
+z_index = 10
+offset_left = -990.0
+offset_top = 379.0
+offset_right = -560.0
+offset_bottom = 406.0
+show_percentage = false
+
+[node name="StaminaBar" type="ProgressBar" parent="PlayerUI"]
+z_index = 10
+offset_left = -986.0
+offset_top = 337.0
+offset_right = -556.0
+offset_bottom = 364.0
+scale = Vector2(1, 0.305)
+show_percentage = false
+
+[node name="StaminaBarDelay" type="ProgressBar" parent="PlayerUI"]
+z_index = 10
+offset_left = -986.0
+offset_top = 337.0
+offset_right = -556.0
+offset_bottom = 364.0
+scale = Vector2(1, 0.305)
+show_percentage = false
+
+[node name="ShieldBarDelay" type="ProgressBar" parent="PlayerUI"]
+z_index = 10
+offset_left = -989.0
+offset_top = 354.0
+offset_right = -559.0
+offset_bottom = 381.0
+scale = Vector2(1, 0.64)
+show_percentage = false
+metadata/_edit_use_anchors_ = true
+
+[node name="ShieldBar" type="ProgressBar" parent="PlayerUI"]
+z_index = 10
+offset_left = -989.0
+offset_top = 354.0
+offset_right = -559.0
+offset_bottom = 381.0
+scale = Vector2(1, 0.64)
+show_percentage = false
+metadata/_edit_use_anchors_ = true
+
+[node name="LevelUpLabel" type="Label" parent="PlayerUI"]
+z_index = 10
+offset_left = 585.0
+offset_top = 256.0
+offset_right = 720.0
+offset_bottom = 286.0
+text = "lvlup"
+label_settings = ExtResource("18_fowdu")
+metadata/_edit_use_anchors_ = true
+
+[node name="MoneyLabel" type="Label" parent="PlayerUI"]
+z_index = 10
+offset_left = 423.0
+offset_top = 9.0
+offset_right = 519.0
+offset_bottom = 106.0
+text = "money
+"
+label_settings = ExtResource("18_fowdu")
+metadata/_edit_use_anchors_ = true
+
+[node name="Timer" type="Timer" parent="PlayerUI"]
+
+[node name="AnimatedSprite2D3" type="AnimatedSprite2D" parent="PlayerUI"]
+visible = false
+z_index = 10
+position = Vector2(253.5, 69.5)
+scale = Vector2(3.9850745, 4.402985)
+sprite_frames = SubResource("SpriteFrames_cdwe4")
+animation = &"idle"
+frame_progress = 0.512398
+
+[node name="AudioStreamPlayer3D3" type="AudioStreamPlayer3D" parent="."]
+stream = ExtResource("23_copvd")
+
+[node name="PlayerSystem" parent="." instance=ExtResource("28_costh")]
+
+[node name="Node3D" type="Node3D" parent="."]
+
+[node name="AnimationHead" type="AnimationPlayer" parent="Node3D"]
+root_node = NodePath("../..")
+libraries = {
+&"": SubResource("AnimationLibrary_po0m8")
+}
+
+[node name="AnimationWeapone" type="AnimationPlayer" parent="Node3D"]
+root_node = NodePath("../..")
+libraries = {
+&"": SubResource("AnimationLibrary_icqwe")
+}
+
+[node name="InventoryUI" parent="." instance=ExtResource("39_l6luu")]
+
+[node name="ScreenBlood" type="AnimationPlayer" parent="."]
+libraries = {
+&"": SubResource("AnimationLibrary_vqu2x")
+}
+
+[node name="AnimationShield" type="AnimationPlayer" parent="."]
+libraries = {
+&"": SubResource("AnimationLibrary_ljg8r")
+}
+
+[node name="TouchControls" parent="." instance=ExtResource("31_555mi")]
+visible = false
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
+
+[node name="CameraManager" type="Node" parent="."]
+script = ExtResource("643_m3oxl")
+
+[node name="Node3D2" type="Node3D" parent="."]
+
+[node name="WeaponVisuals" type="Node" parent="."]
+script = ExtResource("644_tvkos")
+
+[node name="HighlightComponent" type="Node" parent="."]
+script = ExtResource("648_vvr7q")
+
+[node name="CanvasLayer" parent="." instance=ExtResource("712_n76p8")]
+visible = false
+
+[editable path="Head/Camera3D"]
+[editable path="Head/Gun/Gun2"]

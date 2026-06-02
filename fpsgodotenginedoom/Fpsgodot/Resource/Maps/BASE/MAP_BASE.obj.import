@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://c2xd8ycnhx8rb"
+path="res://.godot/imported/MAP_BASE.obj-360fe342ae37fb25f5f5ee5780d5a71f.mesh"
+
+[deps]
+
+files=["res://.godot/imported/MAP_BASE.obj-360fe342ae37fb25f5f5ee5780d5a71f.mesh"]
+
+source_file="res://Resource/Maps/BASE/MAP_BASE.obj"
+dest_files=["res://.godot/imported/MAP_BASE.obj-360fe342ae37fb25f5f5ee5780d5a71f.mesh", "res://.godot/imported/MAP_BASE.obj-360fe342ae37fb25f5f5ee5780d5a71f.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

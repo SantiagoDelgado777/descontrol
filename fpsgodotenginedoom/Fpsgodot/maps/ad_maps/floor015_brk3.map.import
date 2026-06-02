@@ -1,0 +1,14 @@
+[remap]
+
+importer="func_godot.map"
+type="Resource"
+uid="uid://ctj1k7ef3bcgr"
+path="res://.godot/imported/floor015_brk3.map-3cddb25080b742bad5246de6ce93c18e.tres"
+
+[deps]
+
+source_file="res://maps/ad_maps/floor015_brk3.map"
+dest_files=["res://.godot/imported/floor015_brk3.map-3cddb25080b742bad5246de6ce93c18e.tres"]
+
+[params]
+

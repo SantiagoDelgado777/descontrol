@@ -1,0 +1,14 @@
+[remap]
+
+importer="func_godot.map"
+type="Resource"
+uid="uid://bcjp7sjb20css"
+path="res://.godot/imported/bunker.map-ab4daf091fbf93e6f4edd374e70f144a.tres"
+
+[deps]
+
+source_file="res://maps/bunker.map"
+dest_files=["res://.godot/imported/bunker.map-ab4daf091fbf93e6f4edd374e70f144a.tres"]
+
+[params]
+

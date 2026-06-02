@@ -1,0 +1,36 @@
+
+func set_last_known_position(pos: Vector3) -> void:
+	set_meta("last_known_player_position", pos)
+
+func get_last_known_position() -> Vector3:
+	if has_meta("last_known_player_position"):
+		return get_meta("last_known_player_position")
+	return Vector3.ZERO
+
+func try_dodge() -> void:
+	var dodge_chance = enemy_stats.get_stat("dodge_chance", 0.3)
+	var dodge_cooldown = enemy_stats.get_stat("dodge_cooldown", 4.0)
+	
+	if randf() < dodge_chance:
+		change_behavior("dodge")
+
+func add_active_turret(turret) -> void:
+	if not has_meta("active_turrets"):
+		set_meta("active_turrets", [])
+	var turrets = get_meta("active_turrets")
+	turrets.append(turret)
+	set_meta("active_turrets", turrets)
+
+func remove_active_turret(turret) -> void:
+	if has_meta("active_turrets"):
+		var turrets = get_meta("active_turrets")
+		turrets.erase(turret)
+		set_meta("active_turrets", turrets)
+
+func cleanup_turrets() -> void:
+	if has_meta("active_turrets"):
+		var turrets = get_meta("active_turrets")
+		for turret in turrets:
+			if is_instance_valid(turret):
+				turret.queue_free()
+		set_meta("active_turrets", [])

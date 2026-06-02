@@ -1,0 +1,88 @@
+[gd_scene load_steps=11 format=3 uid="uid://cijifytm5u1hc"]
+
+[ext_resource type="PackedScene" uid="uid://bosrbh76ix8ti" path="res://Resource/Maps/presentacion/presentacion.tscn" id="1_dlopn"]
+[ext_resource type="Texture2D" uid="uid://c0i2vk0g2w2q1" path="res://Resource/assets/sky/skyuniverse.png" id="2_k5j2b"]
+[ext_resource type="PackedScene" uid="uid://c60ml1ywsevjn" path="res://Resource/scenes/camera/playernormal/camera_playerfps.tscn" id="3_k5j2b"]
+[ext_resource type="Texture2D" uid="uid://cm4dbs1vyewtn" path="res://Resource/Maps/presentacion/shin.png" id="4_lygdq"]
+
+[sub_resource type="PanoramaSkyMaterial" id="PanoramaSkyMaterial_lygdq"]
+panorama = ExtResource("2_k5j2b")
+
+[sub_resource type="Sky" id="Sky_nmod7"]
+sky_material = SubResource("PanoramaSkyMaterial_lygdq")
+
+[sub_resource type="Environment" id="Environment_fbd2f"]
+background_mode = 2
+background_energy_multiplier = 1.05
+sky = SubResource("Sky_nmod7")
+ambient_light_energy = 0.0
+fog_enabled = true
+fog_mode = 1
+fog_light_color = Color(0, 0.157252, 0.302625, 1)
+fog_light_energy = 0.0
+fog_density = 0.7632
+fog_sky_affect = 0.026
+fog_height = -80.84
+fog_height_density = 1.2632
+fog_depth_begin = 0.0
+volumetric_fog_enabled = true
+
+[sub_resource type="AudioStream" id="AudioStream_lygdq"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_p3ges"]
+atlas = ExtResource("4_lygdq")
+region = Rect2(0, 0, 1111, 500)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_fbd2f"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_p3ges")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}]
+
+[node name="menu3d" type="Node3D"]
+
+[node name="presentacion" parent="." instance=ExtResource("1_dlopn")]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = SubResource("Environment_fbd2f")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="."]
+transform = Transform3D(-0.707107, 0, 0.707107, 0, 1, 0, -0.707107, 0, -0.707107, 0, 42, 0)
+light_color = Color(0.568973, 0.568973, 0.568973, 1)
+light_energy = 0.6
+light_indirect_energy = 1.8
+light_volumetric_fog_energy = 0.6
+sky_mode = 1
+
+[node name="Camera3D" parent="." instance=ExtResource("3_k5j2b")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 5.18159, 11.858)
+
+[node name="ShieldBreak" parent="Camera3D" index="2"]
+offset_left = 1.0
+offset_top = -6.0
+offset_right = 1.0
+offset_bottom = -6.0
+
+[node name="ShieldHit" parent="Camera3D" index="3"]
+offset_left = -1.0
+offset_top = -4.0
+offset_right = -1.0
+offset_bottom = -4.0
+
+[node name="Flashlight" parent="Camera3D" index="6"]
+transform = Transform3D(1, 0, 0, 0, 0.944955, 0.327202, 0, -0.327202, 0.944955, 0, -0.0654514, -0.989312)
+spot_range = 47.8302
+
+[node name="Audio3D_Flashlight" parent="Camera3D/Flashlight" index="0"]
+stream = SubResource("AudioStream_lygdq")
+
+[node name="AnimatedSprite3D" type="AnimatedSprite3D" parent="Camera3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.10549, -2.92181)
+sprite_frames = SubResource("SpriteFrames_fbd2f")
+
+[editable path="Camera3D"]

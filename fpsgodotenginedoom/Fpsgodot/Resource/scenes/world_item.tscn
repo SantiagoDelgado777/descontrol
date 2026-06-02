@@ -1,0 +1,42 @@
+[gd_scene load_steps=4 format=3 uid="uid://dlnf337v7vdon"]
+
+[ext_resource type="Script" uid="uid://csvxxcf5sbbue" path="res://Resource/scripts/WorldItem.gd" id="1_a610w"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_4rm88"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_t1iaq"]
+
+[node name="WorldItem" type="Area3D" groups=["WorldItems"]]
+script = ExtResource("1_a610w")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="."]
+mesh = SubResource("BoxMesh_4rm88")
+
+[node name="Colisionador" type="CollisionShape3D" parent="."]
+shape = SubResource("BoxShape3D_t1iaq")
+
+[node name="SubViewport" type="SubViewport" parent="."]
+
+[node name="Control" type="Control" parent="SubViewport"]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+size_flags_horizontal = 4
+size_flags_vertical = 4
+
+[node name="Label" type="Label" parent="SubViewport/Control"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -92.0
+offset_top = -24.5
+offset_right = 92.0
+offset_bottom = 24.5
+grow_horizontal = 2
+grow_vertical = 2
+text = "Presiona E para recoger
+"

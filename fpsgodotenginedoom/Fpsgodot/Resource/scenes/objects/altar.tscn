@@ -1,0 +1,17 @@
+[gd_scene load_steps=4 format=3 uid="uid://clw31ndgewtxf"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_r6j1r"]
+albedo_color = Color(0.546375, 0.203598, 0.264087, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_hg1p0"]
+material = SubResource("StandardMaterial3D_r6j1r")
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_r6j1r"]
+
+[node name="Altar" type="StaticBody3D"]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="."]
+mesh = SubResource("BoxMesh_hg1p0")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+shape = SubResource("BoxShape3D_r6j1r")

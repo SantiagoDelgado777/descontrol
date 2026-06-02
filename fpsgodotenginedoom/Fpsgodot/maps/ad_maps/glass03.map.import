@@ -1,0 +1,14 @@
+[remap]
+
+importer="func_godot.map"
+type="Resource"
+uid="uid://defupealcbphy"
+path="res://.godot/imported/glass03.map-62888128274c2f4fdccd6fd6dada39cf.tres"
+
+[deps]
+
+source_file="res://maps/ad_maps/glass03.map"
+dest_files=["res://.godot/imported/glass03.map-62888128274c2f4fdccd6fd6dada39cf.tres"]
+
+[params]
+

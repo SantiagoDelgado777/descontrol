@@ -1,0 +1,20 @@
+[gd_scene load_steps=5 format=3 uid="uid://dilow4efpjr2x"]
+
+[ext_resource type="Script" uid="uid://dbr4eqnybu82" path="res://Resource/scripts/Teleport/Area3D_Teletransporte.gd" id="1_uwdu7"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_p5edo"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_a5cow"]
+albedo_color = Color(0.986849, 0.359885, 0.614798, 1)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ykq2v"]
+
+[node name="Area3D_Teletransporte" type="Area3D"]
+script = ExtResource("1_uwdu7")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="."]
+mesh = SubResource("BoxMesh_p5edo")
+surface_material_override/0 = SubResource("StandardMaterial3D_a5cow")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+shape = SubResource("BoxShape3D_ykq2v")

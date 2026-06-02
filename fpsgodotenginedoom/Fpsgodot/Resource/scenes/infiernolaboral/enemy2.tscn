@@ -1,0 +1,83 @@
+[gd_scene load_steps=12 format=3 uid="uid://ba1lg65sy0pkn"]
+
+[ext_resource type="Script" uid="uid://b1l8gv46ddv4q" path="res://Resource/scripts/follow.gd" id="1_w4f4k"]
+[ext_resource type="PackedScene" uid="uid://djxv6bu1bagbx" path="res://Resource/Soldier.glb" id="2_2lc0u"]
+[ext_resource type="Texture2D" uid="uid://c2aa11nfgjaad" path="res://Resource/assets/images/2D/jobaplicationdead.png" id="4_2lc0u"]
+[ext_resource type="Texture2D" uid="uid://c2clo82e7iako" path="res://Resource/assets/images/2D/BSOD-W11.jpg" id="5_f5hwh"]
+[ext_resource type="AudioStream" uid="uid://dwsgfujwqvxbr" path="res://Resource/assets/Sounds/windows/eliminar.wav" id="6_f5hwh"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_m3t7v"]
+size = Vector3(2, 2, 1)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7mveq"]
+atlas = ExtResource("4_2lc0u")
+region = Rect2(0, 0, 640, 828)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_npvyp"]
+atlas = ExtResource("4_2lc0u")
+region = Rect2(1280, 0, 640, 828)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pgfmt"]
+atlas = ExtResource("4_2lc0u")
+region = Rect2(2560, 0, 640, 828)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ec7e2"]
+atlas = ExtResource("5_f5hwh")
+region = Rect2(0, 0, 1000, 516)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_2lc0u"]
+animations = [{
+"frames": [{
+"duration": 0.5,
+"texture": SubResource("AtlasTexture_7mveq")
+}, {
+"duration": 0.5,
+"texture": SubResource("AtlasTexture_npvyp")
+}, {
+"duration": 0.5,
+"texture": SubResource("AtlasTexture_pgfmt")
+}, {
+"duration": 1.0,
+"texture": null
+}],
+"loop": true,
+"name": &"dead",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ec7e2")
+}],
+"loop": false,
+"name": &"default",
+"speed": 5.0
+}]
+
+[node name="Follow" type="CharacterBody3D" groups=["Enemy", "enemy"]]
+script = ExtResource("1_w4f4k")
+speed = 6.0
+damage_amount = 20
+attack_cooldown = 2.0
+
+[node name="Soldier" parent="." instance=ExtResource("2_2lc0u")]
+visible = false
+
+[node name="NavigationAgent3D" type="NavigationAgent3D" parent="."]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.57384, 0)
+shape = SubResource("BoxShape3D_m3t7v")
+
+[node name="RayCast3D" type="RayCast3D" parent="."]
+
+[node name="AnimatedSprite3D" type="AnimatedSprite3D" parent="." groups=["Wall"]]
+transform = Transform3D(0.3, 0, 0, 0, 0.3, 0, 0, 0, 0.3, 0, 2.36298, 0)
+sprite_frames = SubResource("SpriteFrames_2lc0u")
+autoplay = "default"
+
+[node name="AudioStreamPlayer3D" type="AudioStreamPlayer3D" parent="."]
+transform = Transform3D(3.11899, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+stream = ExtResource("6_f5hwh")
+volume_db = -14.286
+
+[editable path="Soldier"]

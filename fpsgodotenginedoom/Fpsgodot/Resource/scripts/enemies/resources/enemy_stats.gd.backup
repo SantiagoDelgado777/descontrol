@@ -1,0 +1,39 @@
+extends Resource
+class_name EnemyStats
+
+@export var max_health: int = 100
+@export var damage: int = 15
+@export var speed: float = 5.0
+@export var attack_range: float = 3.0
+@export var attack_cooldown: float = 2.0
+@export var vision_range: float = 20.0
+@export var vision_angle: float = 120.0
+@export var experience_value: int = 25
+
+@export var preferred_distance: float = 0.0
+@export var aim_time: float = 0.0
+
+@export var damage_reduction: float = 0.0
+@export var charge_damage: int = 0
+@export var charge_cooldown: float = 0.0
+@export var charge_speed_multiplier: float = 0.0
+
+@export var heal_amount: int = 0
+@export var heal_range: float = 0.0
+@export var heal_cooldown: float = 0.0
+
+@export var max_turrets: int = 0
+@export var turret_cooldown: float = 0.0
+@export var buff_cooldown: float = 0.0
+
+@export var camouflage_cooldown: float = 0.0
+@export var camouflage_duration: float = 0.0
+@export var backstab_multiplier: float = 1.0
+
+func get_stat(key: String, default = null):
+	if key in self:
+		return get(key)
+	return default
+
+func has_stat(key: String) -> bool:
+	return key in self

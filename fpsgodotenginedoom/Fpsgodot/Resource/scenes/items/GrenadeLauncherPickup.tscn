@@ -1,0 +1,54 @@
+[gd_scene load_steps=9 format=3 uid="uid://dv8ymclm1nvqa"]
+
+[ext_resource type="Script" uid="uid://c5qe54toopd0i" path="res://Resource/scripts/items/WeaponPickup.gd" id="1_v4j68"]
+[ext_resource type="AudioStream" uid="uid://fk2hay46mq58" path="res://Resource/assets/Sounds/Pickup/ammo_pick_up.ogg" id="2_p13sa"]
+[ext_resource type="Texture2D" uid="uid://cxvo2e8kb23xt" path="res://Resource/assets/SPRITES/WEAPONS/SLOT3/NUKE/NUKPB0.png" id="3_v4j68"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ks8to"]
+size = Vector3(1, 0.5, 0.5)
+
+[sub_resource type="BoxMesh" id="BoxMesh_ni316"]
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_ltjmv"]
+spread = 180.0
+initial_velocity_min = 5.0
+initial_velocity_max = 8.0
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_aey11"]
+albedo_color = Color(0.662745, 0, 0, 1)
+billboard_mode = 3
+particles_anim_h_frames = 1
+particles_anim_v_frames = 1
+particles_anim_loop = false
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_05fep"]
+material = SubResource("StandardMaterial3D_aey11")
+size = Vector2(0.1, 0.1)
+orientation = 2
+
+[node name="GrenadeLauncherPickup" type="Area3D"]
+transform = Transform3D(1, 0, 0, 0, -4.37114e-08, -1, 0, 1, -4.37114e-08, 0, 0, 0)
+script = ExtResource("1_v4j68")
+weapon_type = 11
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+shape = SubResource("BoxShape3D_ks8to")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="."]
+visible = false
+mesh = SubResource("BoxMesh_ni316")
+
+[node name="AudioStreamPlayer3D" type="AudioStreamPlayer3D" parent="."]
+stream = ExtResource("2_p13sa")
+
+[node name="PickupParticles" type="GPUParticles3D" parent="."]
+emitting = false
+one_shot = true
+explosiveness = 1.0
+process_material = SubResource("ParticleProcessMaterial_ltjmv")
+draw_pass_1 = SubResource("PlaneMesh_05fep")
+
+[node name="Sprite3D" type="Sprite3D" parent="."]
+transform = Transform3D(0.1, 0, 0, 0, 0.1, 0, 0, 0, 0.1, 0, 0, 0)
+billboard = 1
+texture = ExtResource("3_v4j68")

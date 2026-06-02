@@ -1,0 +1,14 @@
+[remap]
+
+importer="func_godot.map"
+type="Resource"
+uid="uid://bgp5qtvy1sihf"
+path="res://.godot/imported/m_bridge1.map-14d23e57746d09c1d6c800e885da8747.tres"
+
+[deps]
+
+source_file="res://maps/ad_maps/m_bridge1.map"
+dest_files=["res://.godot/imported/m_bridge1.map-14d23e57746d09c1d6c800e885da8747.tres"]
+
+[params]
+

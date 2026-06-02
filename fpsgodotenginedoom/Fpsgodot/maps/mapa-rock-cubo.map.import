@@ -1,0 +1,14 @@
+[remap]
+
+importer="func_godot.map"
+type="Resource"
+uid="uid://bp66blgp1gu6y"
+path="res://.godot/imported/mapa-rock-cubo.map-1a20c1dabd59b76ca0de70f3d01a409e.tres"
+
+[deps]
+
+source_file="res://maps/mapa-rock-cubo.map"
+dest_files=["res://.godot/imported/mapa-rock-cubo.map-1a20c1dabd59b76ca0de70f3d01a409e.tres"]
+
+[params]
+

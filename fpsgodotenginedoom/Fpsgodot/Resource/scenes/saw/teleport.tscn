@@ -1,0 +1,168 @@
+[gd_scene load_steps=23 format=3 uid="uid://cno31twbwkg2u"]
+
+[ext_resource type="Script" uid="uid://bur2rfn3i2g7y" path="res://Resource/scenes/saw/teleport.gd" id="1_3j77s"]
+[ext_resource type="Texture2D" uid="uid://cfdx5gx2qylpo" path="res://Resource/assets/images/2D/hellraizerbox.png" id="2_lfpfb"]
+[ext_resource type="AudioStream" uid="uid://qkkx6osqbcgu" path="res://Resource/assets/Sounds/UI/inventory_open.ogg" id="3_4tukl"]
+[ext_resource type="Texture2D" uid="uid://cmv7qor5vc0xw" path="res://Resource/assets/images/2D/matrixtexture.png" id="4_lfpfb"]
+[ext_resource type="Texture2D" uid="uid://qskcobhptcko" path="res://Resource/assets/images/2D/iasinxeldesarrollador1-Sheet.png" id="5_cg6b3"]
+[ext_resource type="Texture2D" uid="uid://dm43xau5o7lus" path="res://Resource/assets/SPRITES/PORTAL/SPR_PORTAL_GREEN.png" id="6_4tukl"]
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_cg6b3"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_4tukl"]
+albedo_texture = ExtResource("2_lfpfb")
+
+[sub_resource type="Animation" id="Animation_4tukl"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Teleport:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 1)]
+}
+
+[sub_resource type="Animation" id="Animation_cg6b3"]
+resource_name = "teleport"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Teleport:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.0666667, 0.2),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_vwcda"]
+_data = {
+&"RESET": SubResource("Animation_4tukl"),
+&"teleport": SubResource("Animation_cg6b3")
+}
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_j5543"]
+atlas = ExtResource("5_cg6b3")
+region = Rect2(0, 0, 67, 67)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_sdh3p"]
+atlas = ExtResource("5_cg6b3")
+region = Rect2(67, 0, 67, 67)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_tiu6f"]
+atlas = ExtResource("5_cg6b3")
+region = Rect2(134, 0, 67, 67)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_e3xm7"]
+atlas = ExtResource("5_cg6b3")
+region = Rect2(201, 0, 67, 67)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_45i8m"]
+atlas = ExtResource("5_cg6b3")
+region = Rect2(268, 0, 67, 67)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_o1qd5"]
+atlas = ExtResource("5_cg6b3")
+region = Rect2(335, 0, 67, 67)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_4tukl"]
+animations = [{
+"frames": [],
+"loop": true,
+"name": &"disappear",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_j5543")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_sdh3p")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_tiu6f")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_e3xm7")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_45i8m")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_o1qd5")
+}],
+"loop": true,
+"name": &"talk",
+"speed": 1.0
+}]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vwcda"]
+atlas = ExtResource("6_4tukl")
+region = Rect2(0, 0, 1024, 747)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_d4eks"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_vwcda")
+}],
+"loop": true,
+"name": &"default",
+"speed": 12.0
+}]
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_4tukl"]
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_4tukl"]
+
+[node name="Teleport" type="Area3D"]
+script = ExtResource("1_3j77s")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.453497, 0)
+mesh = SubResource("PlaneMesh_cg6b3")
+surface_material_override/0 = SubResource("StandardMaterial3D_4tukl")
+
+[node name="AudioStreamPlayer3D" type="AudioStreamPlayer3D" parent="."]
+stream = ExtResource("3_4tukl")
+volume_db = -20.465
+
+[node name="Teleport" type="TextureRect" parent="."]
+visible = false
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("4_lfpfb")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
+libraries = {
+&"": SubResource("AnimationLibrary_vwcda")
+}
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+position = Vector2(320, 150)
+scale = Vector2(2, 2)
+sprite_frames = SubResource("SpriteFrames_4tukl")
+animation = &"talk"
+
+[node name="AnimatedSprite3D" type="AnimatedSprite3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.4107044, 0.14211065)
+rotation_order = 0
+sprite_frames = SubResource("SpriteFrames_d4eks")
+frame_progress = 0.650687
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="."]
+mesh = SubResource("PlaneMesh_4tukl")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+transform = Transform3D(5, 0, 0, 0, -4.371139e-09, -5, 0, 0.1, -2.1855695e-07, 0, 2.2088802, 0.13506126)
+shape = SubResource("CylinderShape3D_4tukl")

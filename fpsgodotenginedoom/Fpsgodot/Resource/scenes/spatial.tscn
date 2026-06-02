@@ -1,0 +1,16 @@
+[gd_scene load_steps=3 format=3 uid="uid://bqx2hxd7r3nh6"]
+
+[ext_resource type="PackedScene" uid="uid://crx8nxuo34vqv" path="res://Resource/scenes/MAP00.tscn" id="1_ap0ym"]
+[ext_resource type="Script" uid="uid://dhmmcpaevls1p" path="res://Resource/scripts/camera_orbit.gd" id="2_1t8bq"]
+
+[node name="Spatial" type="Node3D"]
+
+[node name="doom" parent="." instance=ExtResource("1_ap0ym")]
+
+[node name="CameraOrbit" type="Node3D" parent="." node_paths=PackedStringArray("target", "camera")]
+transform = Transform3D(0.999935, -3.32029e-05, 0.0114223, 3.2141e-05, 0.999998, 9.60182e-05, -0.0114223, -9.56473e-05, 0.999933, 0, 0, 0)
+script = ExtResource("2_1t8bq")
+target = NodePath("../doom")
+camera = NodePath("Camera3D")
+
+[node name="Camera3D" type="Camera3D" parent="CameraOrbit"]

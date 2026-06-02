@@ -1,0 +1,14 @@
+[remap]
+
+importer="func_godot.map"
+type="Resource"
+uid="uid://2amhj4e2rn67"
+path="res://.godot/imported/win1ah_brk.map-8922a6dd5603befbf68f620ccdd31fb1.tres"
+
+[deps]
+
+source_file="res://maps/ad_maps/win1ah_brk.map"
+dest_files=["res://.godot/imported/win1ah_brk.map-8922a6dd5603befbf68f620ccdd31fb1.tres"]
+
+[params]
+

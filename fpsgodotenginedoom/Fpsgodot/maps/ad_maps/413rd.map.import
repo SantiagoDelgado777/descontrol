@@ -1,0 +1,14 @@
+[remap]
+
+importer="func_godot.map"
+type="Resource"
+uid="uid://4d1k64adofh2"
+path="res://.godot/imported/413rd.map-52948303cb1cfe86fe5e04c30231d74f.tres"
+
+[deps]
+
+source_file="res://maps/ad_maps/413rd.map"
+dest_files=["res://.godot/imported/413rd.map-52948303cb1cfe86fe5e04c30231d74f.tres"]
+
+[params]
+

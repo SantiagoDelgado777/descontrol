@@ -1,0 +1,9 @@
+[gd_scene load_steps=2 format=3 uid="uid://bj3rsmeyhabj0"]
+
+[ext_resource type="PackedScene" uid="uid://blhlysgmo0d43" path="res://Resource/Gun.glb" id="1_eo5r0"]
+
+[node name="Gun2" instance=ExtResource("1_eo5r0")]
+
+[node name="Skeleton3D" parent="Armature" index="0"]
+bones/0/position = Vector3(-7.54845e-18, 0.0219356, 0.531404)
+bones/0/rotation = Quaternion(-0.707733, -9.20948e-17, -9.16537e-17, 0.70648)

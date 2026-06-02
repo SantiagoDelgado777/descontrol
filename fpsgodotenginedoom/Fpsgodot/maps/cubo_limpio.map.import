@@ -1,0 +1,14 @@
+[remap]
+
+importer="func_godot.map"
+type="Resource"
+uid="uid://culdos3ptentp"
+path="res://.godot/imported/cubo_limpio.map-a5e5d80852dfceae8065e5ce985e5619.tres"
+
+[deps]
+
+source_file="res://maps/cubo_limpio.map"
+dest_files=["res://.godot/imported/cubo_limpio.map-a5e5d80852dfceae8065e5ce985e5619.tres"]
+
+[params]
+

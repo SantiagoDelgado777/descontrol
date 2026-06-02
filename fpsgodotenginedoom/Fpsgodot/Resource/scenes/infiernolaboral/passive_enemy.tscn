@@ -1,0 +1,12 @@
+[gd_scene load_steps=3 format=3 uid="uid://c334svkioa4fk"]
+
+[ext_resource type="PackedScene" uid="uid://bryh8v6sk63g6" path="res://Resource/scenes/infiernolaboral/enemy_base.tscn" id="1_mf1ld"]
+[ext_resource type="Script" uid="uid://btugp8ngqp4f6" path="res://Resource/scripts/enemies/types/basic_enemy.gd" id="2_2v16x"]
+
+[node name="BasicEnemy" instance=ExtResource("1_mf1ld")]
+collision_layer = 1
+collision_mask = 1
+script = ExtResource("2_2v16x")
+
+[node name="AnimatedSprite3D" parent="." index="0"]
+billboard = 1

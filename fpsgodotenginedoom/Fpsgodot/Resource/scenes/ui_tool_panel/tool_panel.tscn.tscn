@@ -1,0 +1,8 @@
+[gd_scene load_steps=2 format=3 uid="uid://cbv55lvar8eko"]
+
+[ext_resource type="Script" uid="uid://crubeyynyb1yq" path="res://Resource/scenes/ui_tool_panel/tool_panel.gd" id="1_pwjrl"]
+
+[node name="ToolPanel_tscn" type="Control"]
+layout_mode = 3
+anchors_preset = 0
+script = ExtResource("1_pwjrl")

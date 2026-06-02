@@ -1,0 +1,19 @@
+[gd_scene load_steps=4 format=3 uid="uid://dueir6f3bg4hm"]
+
+[ext_resource type="PackedScene" uid="uid://bryh8v6sk63g6" path="res://Resource/scenes/infiernolaboral/enemy_base.tscn" id="1_base"]
+[ext_resource type="Script" uid="uid://btugp8ngqp4f6" path="res://Resource/scripts/enemies/types/basic_enemy.gd" id="2_script"]
+[ext_resource type="Script" uid="uid://vqpvk6afbf5v" path="res://Resource/scripts/Components/HighlightComponent.gd" id="4_ytghh"]
+
+[node name="BasicEnemy" instance=ExtResource("1_base")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+collision_layer = 1
+collision_mask = 6
+script = ExtResource("2_script")
+
+[node name="AnimatedSprite3D" parent="." index="0"]
+transform = Transform3D(0.5, 0, 0, 0, 0.5, 0, 0, 0, 0.5, 0, 1.1785965, 0)
+billboard = 1
+
+[node name="HighlightComponent" type="Node" parent="." index="3"]
+script = ExtResource("4_ytghh")
+metadata/_custom_type_script = "uid://vqpvk6afbf5v"

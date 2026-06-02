@@ -1,0 +1,14 @@
+[remap]
+
+importer="func_godot.map"
+type="Resource"
+uid="uid://dbv0qw7blnboc"
+path="res://.godot/imported/all_rocka.map-62ec44c14bcc6e49390472a9ade54468.tres"
+
+[deps]
+
+source_file="res://maps/ad_maps/all_rocka.map"
+dest_files=["res://.godot/imported/all_rocka.map-62ec44c14bcc6e49390472a9ade54468.tres"]
+
+[params]
+

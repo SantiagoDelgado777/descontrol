@@ -1,0 +1,14 @@
+[remap]
+
+importer="func_godot.map"
+type="Resource"
+uid="uid://cswweap85ycpu"
+path="res://.godot/imported/rock02.map-488aa05b72bbb1e05adb7e3ab14d9580.tres"
+
+[deps]
+
+source_file="res://maps/ad_maps/rock02.map"
+dest_files=["res://.godot/imported/rock02.map-488aa05b72bbb1e05adb7e3ab14d9580.tres"]
+
+[params]
+

@@ -1,0 +1,14 @@
+[remap]
+
+importer="func_godot.map"
+type="Resource"
+uid="uid://cil8fhk1wmfn8"
+path="res://.godot/imported/parkourberser.1.map-62979b840eda4dcc4b2401da45782a7d.tres"
+
+[deps]
+
+source_file="res://maps/autosave/parkourberser.1.map"
+dest_files=["res://.godot/imported/parkourberser.1.map-62979b840eda4dcc4b2401da45782a7d.tres"]
+
+[params]
+

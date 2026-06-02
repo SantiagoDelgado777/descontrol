@@ -1,0 +1,14 @@
+[remap]
+
+importer="func_godot.map"
+type="Resource"
+uid="uid://buiprch26j20h"
+path="res://.godot/imported/az_ice05.map-5e6cc3f4764deb15789c4131588d44a8.tres"
+
+[deps]
+
+source_file="res://maps/ad_maps/az_ice05.map"
+dest_files=["res://.godot/imported/az_ice05.map-5e6cc3f4764deb15789c4131588d44a8.tres"]
+
+[params]
+

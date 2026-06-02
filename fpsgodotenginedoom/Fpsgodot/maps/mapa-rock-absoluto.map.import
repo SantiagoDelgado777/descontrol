@@ -1,0 +1,14 @@
+[remap]
+
+importer="func_godot.map"
+type="Resource"
+uid="uid://c153qrorcxky7"
+path="res://.godot/imported/mapa-rock-absoluto.map-c2acb41e31c5b0505d534220db8b9d00.tres"
+
+[deps]
+
+source_file="res://maps/mapa-rock-absoluto.map"
+dest_files=["res://.godot/imported/mapa-rock-absoluto.map-c2acb41e31c5b0505d534220db8b9d00.tres"]
+
+[params]
+

@@ -1,0 +1,1139 @@
+# MTL for DBP37_AUGZEN.wad, map MAP01
+# Created by Ultimate Doom Builder 3.0.0.4251
+
+newmtl 0BLACK
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\0BLACK.png
+
+newmtl ALPHA1
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\ALPHA1.png
+
+newmtl ALPHA2
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\ALPHA2.png
+
+newmtl ASHWALL2
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\ASHWALL2.png
+
+newmtl BIGDOOR1
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\BIGDOOR1.png
+
+newmtl BIGDOOR3
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\BIGDOOR3.png
+
+newmtl BIGDOOR4
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\BIGDOOR4.png
+
+newmtl BLODRIP1
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\BLODRIP1.png
+
+newmtl COMPSPAN
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\COMPSPAN.png
+
+newmtl COMPSTA1
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\COMPSTA1.png
+
+newmtl COMPSTA2
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\COMPSTA2.png
+
+newmtl COMPTALL
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\COMPTALL.png
+
+newmtl COMPWERD
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\COMPWERD.png
+
+newmtl CRATE1_1
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\CRATE1_1.png
+
+newmtl CRATE1_2
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\CRATE1_2.png
+
+newmtl CRATE1_3
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\CRATE1_3.png
+
+newmtl CRATE2_1
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\CRATE2_1.png
+
+newmtl CRATE2_2
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\CRATE2_2.png
+
+newmtl CRATE2_3
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\CRATE2_3.png
+
+newmtl CRATE3_1
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\CRATE3_1.png
+
+newmtl CRATE3_2
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\CRATE3_2.png
+
+newmtl CRATE3_3
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\CRATE3_3.png
+
+newmtl CRATE4_1
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\CRATE4_1.png
+
+newmtl CRATE4_2
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\CRATE4_2.png
+
+newmtl CRATE4_3
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\CRATE4_3.png
+
+newmtl CRATE5
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\CRATE5.png
+
+newmtl DBP_A000
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\DBP_A000.png
+
+newmtl DBP_A001
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\DBP_A001.png
+
+newmtl DBP_A002
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\DBP_A002.png
+
+newmtl DBP_A006
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\DBP_A006.png
+
+newmtl DBP_A009
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\DBP_A009.png
+
+newmtl DBP_A100
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\DBP_A100.png
+
+newmtl DBP_A101
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\DBP_A101.png
+
+newmtl DBP_A103
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\DBP_A103.png
+
+newmtl DBP_A105
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\DBP_A105.png
+
+newmtl DBP_A106
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\DBP_A106.png
+
+newmtl DBP_A108
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\DBP_A108.png
+
+newmtl DBP_A110
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\DBP_A110.png
+
+newmtl DBP_A200
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\DBP_A200.png
+
+newmtl DBP_A205
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\DBP_A205.png
+
+newmtl DBP_A206
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\DBP_A206.png
+
+newmtl DBP_A209
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\DBP_A209.png
+
+newmtl DBP_A211
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\DBP_A211.png
+
+newmtl DBP_A216
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\DBP_A216.png
+
+newmtl DBP_A220
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\DBP_A220.png
+
+newmtl DBP_A221
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\DBP_A221.png
+
+newmtl DBP_A224
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\DBP_A224.png
+
+newmtl DBP_A226
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\DBP_A226.png
+
+newmtl DBP_A237
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\DBP_A237.png
+
+newmtl DBP_A253
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\DBP_A253.png
+
+newmtl DBP_C001
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\DBP_C001.png
+
+newmtl DBP_C004
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\DBP_C004.png
+
+newmtl DBP_C005
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\DBP_C005.png
+
+newmtl DBP_C011
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\DBP_C011.png
+
+newmtl DBP_C013
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\DBP_C013.png
+
+newmtl DBP_C100
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\DBP_C100.png
+
+newmtl DBP_C102
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\DBP_C102.png
+
+newmtl DBP_C105
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\DBP_C105.png
+
+newmtl DBP_C107
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\DBP_C107.png
+
+newmtl DBP_C108
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\DBP_C108.png
+
+newmtl DBP_C109
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\DBP_C109.png
+
+newmtl DBP_C110
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\DBP_C110.png
+
+newmtl DBP_C111
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\DBP_C111.png
+
+newmtl DBP_C112
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\DBP_C112.png
+
+newmtl DBP_C200
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\DBP_C200.png
+
+newmtl DBP_C202
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\DBP_C202.png
+
+newmtl DBP_C203
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\DBP_C203.png
+
+newmtl DBP_C204
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\DBP_C204.png
+
+newmtl DBP_C205
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\DBP_C205.png
+
+newmtl DBP_C206
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\DBP_C206.png
+
+newmtl DBP_C209
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\DBP_C209.png
+
+newmtl DBP_C215
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\DBP_C215.png
+
+newmtl DBP_C217
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\DBP_C217.png
+
+newmtl DBP_C300
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\DBP_C300.png
+
+newmtl DBP_C302
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\DBP_C302.png
+
+newmtl DBP_C304
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\DBP_C304.png
+
+newmtl DBP_C305
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\DBP_C305.png
+
+newmtl DBP_C306
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\DBP_C306.png
+
+newmtl DBP_C307
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\DBP_C307.png
+
+newmtl DBP_C308
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\DBP_C308.png
+
+newmtl DBP_C309
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\DBP_C309.png
+
+newmtl DBP_C310
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\DBP_C310.png
+
+newmtl DBP_C311
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\DBP_C311.png
+
+newmtl DBP_C316
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\DBP_C316.png
+
+newmtl DBP_C323
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\DBP_C323.png
+
+newmtl DBP_D004
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\DBP_D004.png
+
+newmtl DBP_D005
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\DBP_D005.png
+
+newmtl DBP_D006
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\DBP_D006.png
+
+newmtl DBP_D007
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\DBP_D007.png
+
+newmtl DBP_D011
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\DBP_D011.png
+
+newmtl DBP_D012
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\DBP_D012.png
+
+newmtl DBP_I002
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\DBP_I002.png
+
+newmtl DBP_I003
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\DBP_I003.png
+
+newmtl DBP_I004
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\DBP_I004.png
+
+newmtl DBP_I006
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\DBP_I006.png
+
+newmtl DBP_I007
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\DBP_I007.png
+
+newmtl DBP_I008
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\DBP_I008.png
+
+newmtl DBP_I102
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\DBP_I102.png
+
+newmtl DBP_I113
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\DBP_I113.png
+
+newmtl DBP_I115
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\DBP_I115.png
+
+newmtl DBP_I116
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\DBP_I116.png
+
+newmtl DBP_I201
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\DBP_I201.png
+
+newmtl DBP_I207
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\DBP_I207.png
+
+newmtl DBP_I215
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\DBP_I215.png
+
+newmtl DBP_I216
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\DBP_I216.png
+
+newmtl DBP_I217
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\DBP_I217.png
+
+newmtl DBP_I300
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\DBP_I300.png
+
+newmtl DBP_I401
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\DBP_I401.png
+
+newmtl DBP_I404
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\DBP_I404.png
+
+newmtl DBP_P000
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\DBP_P000.png
+
+newmtl DBP_P001
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\DBP_P001.png
+
+newmtl DBP_P002
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\DBP_P002.png
+
+newmtl DBP_P003
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\DBP_P003.png
+
+newmtl DBP_P005
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\DBP_P005.png
+
+newmtl DBP_P006
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\DBP_P006.png
+
+newmtl DBP_P007
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\DBP_P007.png
+
+newmtl DBP_P009
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\DBP_P009.png
+
+newmtl DBP_P010
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\DBP_P010.png
+
+newmtl DBP_P011
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\DBP_P011.png
+
+newmtl DBP_P012
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\DBP_P012.png
+
+newmtl DBP_P013
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\DBP_P013.png
+
+newmtl DBP_P015
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\DBP_P015.png
+
+newmtl DBP_P028
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\DBP_P028.png
+
+newmtl DBP_P030
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\DBP_P030.png
+
+newmtl DBP_P032
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\DBP_P032.png
+
+newmtl DBP_P033
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\DBP_P033.png
+
+newmtl DBP_P034
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\DBP_P034.png
+
+newmtl DBP_P035
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\DBP_P035.png
+
+newmtl DBP_P036
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\DBP_P036.png
+
+newmtl DBP_P037
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\DBP_P037.png
+
+newmtl DBP_P042
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\DBP_P042.png
+
+newmtl DBP_P043
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\DBP_P043.png
+
+newmtl DBP_P048
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\DBP_P048.png
+
+newmtl DBP_R004
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\DBP_R004.png
+
+newmtl DBP_R006
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\DBP_R006.png
+
+newmtl DBP_R007
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\DBP_R007.png
+
+newmtl DBP_R008
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\DBP_R008.png
+
+newmtl DBP_R014
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\DBP_R014.png
+
+newmtl DBP_R015
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\DBP_R015.png
+
+newmtl DBP_R016
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\DBP_R016.png
+
+newmtl DBP_R017
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\DBP_R017.png
+
+newmtl DBP_T002
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\DBP_T002.png
+
+newmtl DBP_T003
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\DBP_T003.png
+
+newmtl DBP_T004
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\DBP_T004.png
+
+newmtl DBP_T009
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\DBP_T009.png
+
+newmtl DBP_T011
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\DBP_T011.png
+
+newmtl DBP_T101
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\DBP_T101.png
+
+newmtl DBP_T104
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\DBP_T104.png
+
+newmtl DBP_T105
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\DBP_T105.png
+
+newmtl DBP_T106
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\DBP_T106.png
+
+newmtl DBP_T107
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\DBP_T107.png
+
+newmtl DBP_T108
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\DBP_T108.png
+
+newmtl DBP_T109
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\DBP_T109.png
+
+newmtl DBP_T110
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\DBP_T110.png
+
+newmtl DBP_T111
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\DBP_T111.png
+
+newmtl DBP_T112
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\DBP_T112.png
+
+newmtl DBP_T113
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\DBP_T113.png
+
+newmtl DBP_T116
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\DBP_T116.png
+
+newmtl DBP_T117
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\DBP_T117.png
+
+newmtl DBP_T118
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\DBP_T118.png
+
+newmtl DBP_T119
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\DBP_T119.png
+
+newmtl DOOR3
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\DOOR3.png
+
+newmtl DOORRED
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\DOORRED.png
+
+newmtl DOORSTOP
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\DOORSTOP.png
+
+newmtl DOORTRAK
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\DOORTRAK.png
+
+newmtl EXITSIG2
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\EXITSIG2.png
+
+newmtl GRASSMID
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\GRASSMID.png
+
+newmtl GRAY2
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\GRAY2.png
+
+newmtl LITE3
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\LITE3.png
+
+newmtl LITE5
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\LITE5.png
+
+newmtl LITEBLU1
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\LITEBLU1.png
+
+newmtl LITEBLU4
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\LITEBLU4.png
+
+newmtl LITERED1
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\LITERED1.png
+
+newmtl LITEYEL1
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\LITEYEL1.png
+
+newmtl MIDBARS2
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\MIDBARS2.png
+
+newmtl MIDBLOD1
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\MIDBLOD1.png
+
+newmtl MIDBLOD2
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\MIDBLOD2.png
+
+newmtl MIDBLOD3
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\MIDBLOD3.png
+
+newmtl MIDCAGE
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\MIDCAGE.png
+
+newmtl MIDRAIL
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\MIDRAIL.png
+
+newmtl MIDRAIL2
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\MIDRAIL2.png
+
+newmtl MIDRAIL3
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\MIDRAIL3.png
+
+newmtl MIDRAIL4
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\MIDRAIL4.png
+
+newmtl MODWALL1
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\MODWALL1.png
+
+newmtl PIPEWAL1
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\PIPEWAL1.png
+
+newmtl PIPEWAL2
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\PIPEWAL2.png
+
+newmtl PLAT1
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\PLAT1.png
+
+newmtl SHAWN1
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\SHAWN1.png
+
+newmtl SHAWN3
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\SHAWN3.png
+
+newmtl SHAWNBL2
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\SHAWNBL2.png
+
+newmtl SHAWNGN2
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\SHAWNGN2.png
+
+newmtl SHAWNOR2
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\SHAWNOR2.png
+
+newmtl SHAWNRD2
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\SHAWNRD2.png
+
+newmtl SPCDOOR1
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\SPCDOOR1.png
+
+newmtl STEP2
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\STEP2.png
+
+newmtl STEP4
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\STEP4.png
+
+newmtl STEP7
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\STEP7.png
+
+newmtl STEP9
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\STEP9.png
+
+newmtl SUPP2_32
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\SUPP2_32.png
+
+newmtl SUPP3_16
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\SUPP3_16.png
+
+newmtl SUPP3_32
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\SUPP3_32.png
+
+newmtl SUPP5_08
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\SUPP5_08.png
+
+newmtl SUPP5_16
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\SUPP5_16.png
+
+newmtl SUPP5_32
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\SUPP5_32.png
+
+newmtl SUPPORT2
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\SUPPORT2.png
+
+newmtl SW1BRCOM
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\SW1BRCOM.png
+
+newmtl SW1BRNGN
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\SW1BRNGN.png
+
+newmtl SW1COMP
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\SW1COMP.png
+
+newmtl SW1HOT
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\SW1HOT.png
+
+newmtl SW1WDMET
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\SW1WDMET.png
+
+newmtl SW2BRCOM
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\SW2BRCOM.png
+
+newmtl SW2PIPE
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\SW2PIPE.png
+
+newmtl TEKLITE
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\TEKLITE.png
+
+newmtl WFALL1
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\WFALL1.png
+
+newmtl ZZWOLF5
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\ZZWOLF5.png
+
+newmtl 0001
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\0001.png
+
+newmtl BLOOD1
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\BLOOD1.png
+
+newmtl CEIL3_5
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\CEIL3_5.png
+
+newmtl CEIL4_1
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\CEIL4_1.png
+
+newmtl CEIL4_3
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\CEIL4_3.png
+
+newmtl CEIL4_4
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\CEIL4_4.png
+
+newmtl CEIL5_1
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\CEIL5_1.png
+
+newmtl CEIL5_2
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\CEIL5_2.png
+
+newmtl CEIL5_3
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\CEIL5_3.png
+
+newmtl CEIL5_5
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\CEIL5_5.png
+
+newmtl CEIL5_6
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\CEIL5_6.png
+
+newmtl CEIL5_7
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\CEIL5_7.png
+
+newmtl CEIL5_9
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\CEIL5_9.png
+
+newmtl CRATOP1
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\CRATOP1.png
+
+newmtl CRATOP2
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\CRATOP2.png
+
+newmtl CRATOP3
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\CRATOP3.png
+
+newmtl CRATOP4
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\CRATOP4.png
+
+newmtl D_1000
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\D_1000.png
+
+newmtl D_1001
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\D_1001.png
+
+newmtl D_1002
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\D_1002.png
+
+newmtl D_1004
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\D_1004.png
+
+newmtl D_1006
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\D_1006.png
+
+newmtl D_1007
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\D_1007.png
+
+newmtl D_1008
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\D_1008.png
+
+newmtl D_1011
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\D_1011.png
+
+newmtl D_2003
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\D_2003.png
+
+newmtl D_2004
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\D_2004.png
+
+newmtl D_2005
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\D_2005.png
+
+newmtl D_2006
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\D_2006.png
+
+newmtl D_2007
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\D_2007.png
+
+newmtl D_2008
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\D_2008.png
+
+newmtl D_2009
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\D_2009.png
+
+newmtl D_2013
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\D_2013.png
+
+newmtl D_2014
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\D_2014.png
+
+newmtl D_2015
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\D_2015.png
+
+newmtl D_2016
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\D_2016.png
+
+newmtl D_4000
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\D_4000.png
+
+newmtl D_4001
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\D_4001.png
+
+newmtl D_4004
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\D_4004.png
+
+newmtl D_4008
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\D_4008.png
+
+newmtl D_4019
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\D_4019.png
+
+newmtl D_4025
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\D_4025.png
+
+newmtl F_SKY1
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\F_SKY1.png
+
+newmtl FLAT1
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\FLAT1.png
+
+newmtl FLAT14
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\FLAT14.png
+
+newmtl FLAT20
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\FLAT20.png
+
+newmtl FLAT23
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\FLAT23.png
+
+newmtl FLAT27
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\FLAT27.png
+
+newmtl FLAT28
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\FLAT28.png
+
+newmtl FLAT5_3
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\FLAT5_3.png
+
+newmtl FLAT5_4
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\FLAT5_4.png
+
+newmtl FLOOR0_2
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\FLOOR0_2.png
+
+newmtl FLOOR1_6
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\FLOOR1_6.png
+
+newmtl FLOOR6_2
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\FLOOR6_2.png
+
+newmtl FWATER1
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\FWATER1.png
+
+newmtl GRASS5
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\GRASS5.png
+
+newmtl MFLR8_6
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\MFLR8_6.png
+
+newmtl MFLR8_9
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\MFLR8_9.png
+
+newmtl NUKAGE1
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\NUKAGE1.png
+
+newmtl RROCK03
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\RROCK03.png
+
+newmtl RROCK14
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\RROCK14.png
+
+newmtl SLIME05
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\SLIME05.png
+
+newmtl SLIME16
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\SLIME16.png
+
+newmtl STEP1
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\STEP1.png
+
+newmtl TLITE6_4
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\TLITE6_4.png
+
+newmtl TLITE6_5
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\TLITE6_5.png
+
+newmtl TLITE6_7
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\TLITE6_7.png
+
+newmtl TLITESB
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\TLITESB.png
+
+newmtl TLITESR
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doom\wadcyber\TLITESR.png
+

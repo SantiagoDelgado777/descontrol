@@ -1,0 +1,19 @@
+[gd_scene load_steps=2 format=3 uid="uid://dq8rugmu2h357"]
+
+[ext_resource type="Script" uid="uid://qvnuohywcqqb" path="res://Resource/scripts/Systems/loading_screen.gd" id="1_ofv7c"]
+
+[node name="LoadingScreen" type="CanvasLayer"]
+script = ExtResource("1_ofv7c")
+
+[node name="MarginContainer" type="MarginContainer" parent="."]
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer"]
+layout_mode = 2
+
+[node name="ProgressBar" type="ProgressBar" parent="MarginContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="StatusLabel" type="Label" parent="MarginContainer/VBoxContainer"]
+layout_mode = 2

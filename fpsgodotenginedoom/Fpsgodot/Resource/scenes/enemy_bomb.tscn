@@ -1,0 +1,55 @@
+[gd_scene load_steps=9 format=3 uid="uid://ckjqnvnimkjdw"]
+
+[ext_resource type="Script" uid="uid://gdpydnl3kvkq" path="res://Resource/scripts/enemy_bomb.gd" id="1_ro3hx"]
+[ext_resource type="Material" uid="uid://dy8b05cfikysi" path="res://Resource/assets/Concrete044.tres" id="2_41n7n"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ag8pv"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_ro3hx"]
+material = ExtResource("2_41n7n")
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_ro3hx"]
+spread = 180.0
+initial_velocity_min = 5.0
+initial_velocity_max = 8.0
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_rv8ii"]
+albedo_color = Color(0.662745, 0, 0, 1)
+billboard_mode = 3
+particles_anim_h_frames = 1
+particles_anim_v_frames = 1
+particles_anim_loop = false
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_41n7n"]
+material = SubResource("StandardMaterial3D_rv8ii")
+size = Vector2(0.1, 0.1)
+orientation = 2
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_41n7n"]
+size = Vector3(20, 20, 20)
+
+[node name="EnemyBomb" type="CharacterBody3D"]
+collision_mask = 3
+script = ExtResource("1_ro3hx")
+
+[node name="ExplosionTimer" type="Timer" parent="."]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+shape = SubResource("BoxShape3D_ag8pv")
+debug_color = Color(5.29438e-06, 0.590497, 0.751663, 0.42)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="."]
+mesh = SubResource("BoxMesh_ro3hx")
+
+[node name="WarningParticles" type="GPUParticles3D" parent="."]
+emitting = false
+one_shot = true
+explosiveness = 1.0
+process_material = SubResource("ParticleProcessMaterial_ro3hx")
+draw_pass_1 = SubResource("PlaneMesh_41n7n")
+
+[node name="DamageArea" type="Area3D" parent="."]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="DamageArea"]
+transform = Transform3D(0.1, 0, 0, 0, 0.1, 0, 0, 0, 0.1, 0, 0, 0)
+shape = SubResource("BoxShape3D_41n7n")

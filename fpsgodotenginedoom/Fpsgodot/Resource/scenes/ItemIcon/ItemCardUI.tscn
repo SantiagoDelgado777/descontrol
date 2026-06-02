@@ -1,0 +1,81 @@
+[gd_scene load_steps=2 format=3 uid="uid://df4koq4hmicmq"]
+
+[ext_resource type="Texture2D" uid="uid://n84nqrqrl0b3" path="res://icon.svg" id="1_7qso0"]
+
+[node name="ItemCardUI" type="CanvasLayer"]
+
+[node name="CardPanel" type="Panel" parent="."]
+offset_right = 255.0
+offset_bottom = 208.0
+
+[node name="CardBackground" type="ColorRect" parent="CardPanel"]
+layout_mode = 0
+offset_left = 4.0
+offset_top = 2.0
+offset_right = 253.0
+offset_bottom = 205.0
+color = Color(1, 1, 1, 0.729412)
+
+[node name="BorderGlow" type="ColorRect" parent="CardPanel"]
+layout_mode = 0
+offset_left = 18.0
+offset_top = 11.0
+offset_right = 239.0
+offset_bottom = 196.0
+color = Color(0.486275, 0.486275, 0.486275, 0.745098)
+
+[node name="MainContainer" type="VBoxContainer" parent="CardPanel"]
+layout_mode = 0
+offset_right = 318.0
+offset_bottom = 159.0
+
+[node name="HeaderSection" type="HBoxContainer" parent="CardPanel/MainContainer"]
+layout_mode = 2
+
+[node name="IconContainer" type="MarginContainer" parent="CardPanel/MainContainer/HeaderSection"]
+layout_mode = 2
+
+[node name="ItemIcon" type="TextureRect" parent="CardPanel/MainContainer/HeaderSection/IconContainer"]
+layout_mode = 2
+texture = ExtResource("1_7qso0")
+
+[node name="ComparisonTitle" type="Label" parent="CardPanel/MainContainer/HeaderSection"]
+layout_mode = 2
+
+[node name="ComparisonContainer" type="VBoxContainer" parent="CardPanel/MainContainer/HeaderSection"]
+layout_mode = 2
+
+[node name="TitleContainer" type="VBoxContainer" parent="CardPanel/MainContainer/HeaderSection"]
+layout_mode = 2
+
+[node name="ItemNameLabel" type="Label" parent="CardPanel/MainContainer/HeaderSection/TitleContainer"]
+layout_mode = 2
+
+[node name="ItemLevelContainer" type="HBoxContainer" parent="CardPanel/MainContainer/HeaderSection/TitleContainer"]
+layout_mode = 2
+
+[node name="LevelIcon" type="TextureRect" parent="CardPanel/MainContainer/HeaderSection/TitleContainer/ItemLevelContainer"]
+layout_mode = 2
+texture = ExtResource("1_7qso0")
+
+[node name="ItemLevelLabel" type="Label" parent="CardPanel/MainContainer/HeaderSection/TitleContainer/ItemLevelContainer"]
+layout_mode = 2
+text = "asd"
+
+[node name="RarityIndicator" type="ColorRect" parent="CardPanel/MainContainer/HeaderSection"]
+layout_mode = 2
+
+[node name="Separator1" type="ColorRect" parent="CardPanel/MainContainer"]
+layout_mode = 2
+
+[node name="StatsSection" type="VBoxContainer" parent="CardPanel/MainContainer"]
+layout_mode = 2
+
+[node name="StatsTitle" type="Label" parent="CardPanel/MainContainer/StatsSection"]
+layout_mode = 2
+
+[node name="StatsContainer" type="VBoxContainer" parent="CardPanel/MainContainer/StatsSection"]
+layout_mode = 2
+
+[node name="Separator2" type="ColorRect" parent="CardPanel/MainContainer"]
+layout_mode = 2

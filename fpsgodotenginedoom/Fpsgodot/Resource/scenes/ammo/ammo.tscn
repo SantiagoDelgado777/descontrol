@@ -1,0 +1,54 @@
+[gd_scene load_steps=10 format=3 uid="uid://dt37j4cs7pgc7"]
+
+[ext_resource type="Script" uid="uid://d3yq4dgjqjjim" path="res://Resource/scripts/ammo/ammo.gd" id="1_ftr7u"]
+[ext_resource type="Texture2D" uid="uid://enkpwip2slhe" path="res://Resource/assets/images/2D/bulletbox.jpg" id="2_155hn"]
+[ext_resource type="AudioStream" uid="uid://cosq41fu6lnjn" path="res://Resource/assets/Sounds/Pickup/ammo_pick_up.ogg" id="3_155hn"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_od6ue"]
+albedo_texture = ExtResource("2_155hn")
+
+[sub_resource type="BoxMesh" id="BoxMesh_cfrmf"]
+lightmap_size_hint = Vector2i(11, 16)
+material = SubResource("StandardMaterial3D_od6ue")
+size = Vector3(1, 0.5, 0.5)
+
+[sub_resource type="ConcavePolygonShape3D" id="ConcavePolygonShape3D_p6ulk"]
+data = PackedVector3Array(-0.5, 0.25, 0.25, 0.5, 0.25, 0.25, -0.5, -0.25, 0.25, 0.5, 0.25, 0.25, 0.5, -0.25, 0.25, -0.5, -0.25, 0.25, 0.5, 0.25, -0.25, -0.5, 0.25, -0.25, 0.5, -0.25, -0.25, -0.5, 0.25, -0.25, -0.5, -0.25, -0.25, 0.5, -0.25, -0.25, 0.5, 0.25, 0.25, 0.5, 0.25, -0.25, 0.5, -0.25, 0.25, 0.5, 0.25, -0.25, 0.5, -0.25, -0.25, 0.5, -0.25, 0.25, -0.5, 0.25, -0.25, -0.5, 0.25, 0.25, -0.5, -0.25, -0.25, -0.5, 0.25, 0.25, -0.5, -0.25, 0.25, -0.5, -0.25, -0.25, 0.5, 0.25, 0.25, -0.5, 0.25, 0.25, 0.5, 0.25, -0.25, -0.5, 0.25, 0.25, -0.5, 0.25, -0.25, 0.5, 0.25, -0.25, -0.5, -0.25, 0.25, 0.5, -0.25, 0.25, -0.5, -0.25, -0.25, 0.5, -0.25, 0.25, 0.5, -0.25, -0.25, -0.5, -0.25, -0.25)
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_ftr7u"]
+spread = 180.0
+initial_velocity_min = 5.0
+initial_velocity_max = 8.0
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_155hn"]
+albedo_color = Color(0.662745, 0, 0, 1)
+billboard_mode = 3
+particles_anim_h_frames = 1
+particles_anim_v_frames = 1
+particles_anim_loop = false
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_155hn"]
+material = SubResource("StandardMaterial3D_155hn")
+size = Vector2(0.1, 0.1)
+orientation = 2
+
+[node name="ammo" type="Area3D"]
+script = ExtResource("1_ftr7u")
+float_height = 0.0
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="."]
+mesh = SubResource("BoxMesh_cfrmf")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+shape = SubResource("ConcavePolygonShape3D_p6ulk")
+
+[node name="AudioStreamPlayer3D" type="AudioStreamPlayer3D" parent="."]
+stream = ExtResource("3_155hn")
+volume_db = 13.023
+
+[node name="PickupParticles" type="GPUParticles3D" parent="."]
+emitting = false
+one_shot = true
+explosiveness = 1.0
+process_material = SubResource("ParticleProcessMaterial_ftr7u")
+draw_pass_1 = SubResource("PlaneMesh_155hn")

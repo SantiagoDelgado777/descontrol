@@ -1,0 +1,27 @@
+[gd_scene load_steps=6 format=3 uid="uid://b7yt24wvoibgy"]
+
+[ext_resource type="PackedScene" uid="uid://0vathvnufdk6" path="res://Resource/scenes/objects/bunker_01.tscn" id="1_8l2r3"]
+[ext_resource type="PackedScene" uid="uid://bsg7pm1lnfw8l" path="res://Resource/scenes/shop/Shop.tscn" id="2_8l2r3"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ljmhr"]
+albedo_color = Color(0.49003017, 0.80942094, 0.99999994, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_5ekhn"]
+material = SubResource("StandardMaterial3D_ljmhr")
+size = Vector3(5, 5, 5)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_wytdg"]
+size = Vector3(5, 5, 5)
+
+[node name="Pillar" type="StaticBody3D"]
+
+[node name="entity_0_mesh_instance" parent="." instance=ExtResource("1_8l2r3")]
+
+[node name="Shop" parent="." instance=ExtResource("2_8l2r3")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.85532, 0.98276997, 5.6885633)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="."]
+mesh = SubResource("BoxMesh_5ekhn")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+shape = SubResource("BoxShape3D_wytdg")

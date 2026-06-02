@@ -1,0 +1,120 @@
+[gd_scene load_steps=18 format=3 uid="uid://ba70ouhr30g54"]
+
+[ext_resource type="Script" uid="uid://1rhq5tlpki52" path="res://Resource/scripts/enemies/base/enemy_base.gd" id="1_khru4"]
+[ext_resource type="Texture2D" uid="uid://cgo3yexwopqqc" path="res://Resource/assets/enemies/stalker/camouflage.png" id="3_qwwla"]
+[ext_resource type="Texture2D" uid="uid://slvdnrqs5pyb" path="res://Resource/assets/enemies/tank/TANKSLIME.png" id="5_j3w7q"]
+[ext_resource type="Script" uid="uid://c2aknpkj3q6vh" path="res://Resource/scripts/Systems/MaterialGroupAssigner.gd" id="5_khru4"]
+[ext_resource type="AudioStream" uid="uid://dbx3swtentck3" path="res://Resource/Maps/presentacion/alienscream.ogg" id="5_qyspe"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_qyspe"]
+radius = 1.5
+height = 3.0
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_khru4"]
+atlas = ExtResource("3_qwwla")
+region = Rect2(0, 0, 204, 256)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qyspe"]
+atlas = ExtResource("3_qwwla")
+region = Rect2(204, 0, 204, 256)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_j3w7q"]
+atlas = ExtResource("3_qwwla")
+region = Rect2(408, 0, 204, 256)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qwwla"]
+atlas = ExtResource("3_qwwla")
+region = Rect2(612, 0, 204, 256)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_s0kda"]
+atlas = ExtResource("3_qwwla")
+region = Rect2(816, 0, 204, 256)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6fjip"]
+atlas = ExtResource("5_j3w7q")
+region = Rect2(0, 0, 204, 256)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ihrsc"]
+atlas = ExtResource("5_j3w7q")
+region = Rect2(204, 0, 204, 256)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_heo7n"]
+atlas = ExtResource("5_j3w7q")
+region = Rect2(408, 0, 204, 256)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_i7u85"]
+atlas = ExtResource("5_j3w7q")
+region = Rect2(612, 0, 204, 256)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ekvfs"]
+atlas = ExtResource("5_j3w7q")
+region = Rect2(816, 0, 204, 256)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_6fjip"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_khru4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qyspe")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_j3w7q")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qwwla")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_s0kda")
+}],
+"loop": true,
+"name": &"basic_idle",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6fjip")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ihrsc")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_heo7n")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_i7u85")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ekvfs")
+}],
+"loop": true,
+"name": &"sniper_walk",
+"speed": 5.0
+}]
+
+[node name="enemie" type="CharacterBody3D" groups=["Enemy", "Flesh", "Wall", "enemy"]]
+script = ExtResource("1_khru4")
+
+[node name="NavigationAgent3D" type="NavigationAgent3D" parent="."]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.4808251, 0)
+shape = SubResource("CapsuleShape3D_qyspe")
+
+[node name="RayCast3D" type="RayCast3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.36438704, 0)
+
+[node name="AnimatedSprite3D" type="AnimatedSprite3D" parent="."]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 0.45369738, 1.0825644, 1.1673357)
+billboard = 1
+sprite_frames = SubResource("SpriteFrames_6fjip")
+animation = &"sniper_walk"
+autoplay = "basic_idle"
+
+[node name="AudioStreamPlayer3D" type="AudioStreamPlayer3D" parent="."]
+stream = ExtResource("5_qyspe")
+volume_db = -14.286
+
+[node name="Node" type="Node" parent="."]
+script = ExtResource("5_khru4")

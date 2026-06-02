@@ -1,0 +1,14 @@
+[remap]
+
+importer="func_godot.map"
+type="Resource"
+uid="uid://dysms451su52p"
+path="res://.godot/imported/rock_sw04.map-64956404ecef7cd806058e5b11297430.tres"
+
+[deps]
+
+source_file="res://maps/ad_maps/rock_sw04.map"
+dest_files=["res://.godot/imported/rock_sw04.map-64956404ecef7cd806058e5b11297430.tres"]
+
+[params]
+

@@ -1,0 +1,10 @@
+[gd_resource type="StandardMaterial3D" load_steps=2 format=3 uid="uid://bc1kbgnkpheo0"]
+
+[ext_resource type="Texture2D" uid="uid://b1a6lf5vqr1ha" path="res://Resource/assets/Texure/decalholeshot.png" id="1_tyn36"]
+
+[resource]
+transparency = 2
+alpha_scissor_threshold = 0.5
+alpha_antialiasing_mode = 0
+albedo_color = Color(0.29219, 0.29219, 0.29219, 1)
+albedo_texture = ExtResource("1_tyn36")

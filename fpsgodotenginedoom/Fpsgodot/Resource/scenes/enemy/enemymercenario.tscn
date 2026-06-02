@@ -1,0 +1,87 @@
+[gd_scene load_steps=14 format=3 uid="uid://dfk1it53315f0"]
+
+[ext_resource type="Script" uid="uid://ckk8xrtwhjcg1" path="res://Resource/scripts/enemy/enemymercenarie.gd" id="1_lx7mk"]
+[ext_resource type="PackedScene" uid="uid://c60ml1ywsevjn" path="res://Resource/scenes/camera/playernormal/camera_playerfps.tscn" id="2_h5m7r"]
+[ext_resource type="Script" uid="uid://divsnisyvkm6f" path="res://Resource/scripts/Systems/MovementController.gd" id="3_vqtev"]
+[ext_resource type="Script" uid="uid://lgpvx8xib0nm" path="res://Resource/scripts/Systems/CombatSystem.gd" id="4_1hvwf"]
+[ext_resource type="Script" uid="uid://cpmv8jdnsln" path="res://Resource/scripts/Systems/WeaponManager.gd" id="5_pml2h"]
+[ext_resource type="Script" uid="uid://ddjdtypmds535" path="res://Resource/scenes/enemy/weapon_visuals.gd" id="6_afqu0"]
+[ext_resource type="Script" uid="uid://ceipdm1grqv46" path="res://Resource/scripts/Systems/TargetingSystem.gd" id="7_oxgx7"]
+[ext_resource type="Script" uid="uid://dfyqssyssf0vr" path="res://Resource/scripts/Systems/Inventory/InventoryManager.gd" id="8_ocwyg"]
+[ext_resource type="Script" uid="uid://cf2xqba4hd3f0" path="res://Resource/scripts/Systems/HeadBobManager.gd" id="9_oox5w"]
+
+[sub_resource type="AudioStream" id="AudioStream_8omk4"]
+
+[sub_resource type="AudioStream" id="AudioStream_ix1ge"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_vqtev"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_1hvwf"]
+
+[node name="Enemigo" type="CharacterBody3D"]
+script = ExtResource("1_lx7mk")
+
+[node name="Head" type="Node3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.7, 0)
+
+[node name="Camera3D" parent="Head" instance=ExtResource("2_h5m7r")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 4.87352e-10, 0)
+current = true
+far = 1000.0
+
+[node name="Blood" parent="Head/Camera3D" index="1"]
+visible = false
+
+[node name="ShieldBreak" parent="Head/Camera3D" index="2"]
+visible = false
+offset_left = -7.0
+offset_top = -1.0
+offset_right = -7.0
+offset_bottom = -1.0
+metadata/_edit_group_ = true
+
+[node name="ShieldHit" parent="Head/Camera3D" index="3"]
+offset_left = -1.0
+offset_top = -27.0
+offset_right = -1.0
+offset_bottom = -27.0
+metadata/_edit_lock_ = true
+
+[node name="Flashlight" parent="Head/Camera3D" index="6"]
+transform = Transform3D(1, 0, 0, 0, 0.944955, 0.327202, 0, -0.327202, 0.944955, 0, -0.0654514, -0.989312)
+spot_range = 47.8302
+
+[node name="Audio3D_Flashlight" parent="Head/Camera3D/Flashlight" index="0"]
+stream = SubResource("AudioStream_8omk4")
+
+[node name="spray" type="AudioStreamPlayer" parent="Head"]
+stream = SubResource("AudioStream_ix1ge")
+
+[node name="MovementController" type="Node" parent="."]
+script = ExtResource("3_vqtev")
+
+[node name="CombatSystem" type="Node" parent="."]
+script = ExtResource("4_1hvwf")
+
+[node name="WeaponManager" type="Node" parent="."]
+script = ExtResource("5_pml2h")
+
+[node name="WeaponVisuals" type="Node" parent="."]
+script = ExtResource("6_afqu0")
+
+[node name="TargetingSystem" type="Node" parent="."]
+script = ExtResource("7_oxgx7")
+
+[node name="InventoryManager" type="Node" parent="."]
+script = ExtResource("8_ocwyg")
+
+[node name="HeadBobManager" type="Node" parent="."]
+script = ExtResource("9_oox5w")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="."]
+mesh = SubResource("BoxMesh_vqtev")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+shape = SubResource("BoxShape3D_1hvwf")
+
+[editable path="Head/Camera3D"]

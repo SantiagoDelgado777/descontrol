@@ -1,0 +1,14 @@
+[remap]
+
+importer="func_godot.map"
+type="Resource"
+uid="uid://cejjs7lpjoof6"
+path="res://.godot/imported/mapa-rock-final.map-203ae23aaabf2c56e3a7928b879396da.tres"
+
+[deps]
+
+source_file="res://maps/mapa-rock-final.map"
+dest_files=["res://.godot/imported/mapa-rock-final.map-203ae23aaabf2c56e3a7928b879396da.tres"]
+
+[params]
+

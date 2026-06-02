@@ -1,0 +1,14 @@
+[remap]
+
+importer="func_godot.map"
+type="Resource"
+uid="uid://bpdcjjco8ebip"
+path="res://.godot/imported/pared_con_hueco.map-c757b6729e644a6a0ef86a7995b39e19.tres"
+
+[deps]
+
+source_file="res://maps/pared_con_hueco.map"
+dest_files=["res://.godot/imported/pared_con_hueco.map-c757b6729e644a6a0ef86a7995b39e19.tres"]
+
+[params]
+

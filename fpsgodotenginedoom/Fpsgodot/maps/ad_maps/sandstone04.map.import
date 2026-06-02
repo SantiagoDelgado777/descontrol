@@ -1,0 +1,14 @@
+[remap]
+
+importer="func_godot.map"
+type="Resource"
+uid="uid://c4li75mq744vp"
+path="res://.godot/imported/sandstone04.map-0fcd6916b9d8d01c2120a87f46c9891c.tres"
+
+[deps]
+
+source_file="res://maps/ad_maps/sandstone04.map"
+dest_files=["res://.godot/imported/sandstone04.map-0fcd6916b9d8d01c2120a87f46c9891c.tres"]
+
+[params]
+

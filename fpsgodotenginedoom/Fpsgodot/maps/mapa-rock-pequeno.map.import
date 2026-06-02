@@ -1,0 +1,14 @@
+[remap]
+
+importer="func_godot.map"
+type="Resource"
+uid="uid://cvl2qu3fbapyj"
+path="res://.godot/imported/mapa-rock-pequeno.map-22931adf74bb44e49eae4f2a655484f9.tres"
+
+[deps]
+
+source_file="res://maps/mapa-rock-pequeno.map"
+dest_files=["res://.godot/imported/mapa-rock-pequeno.map-22931adf74bb44e49eae4f2a655484f9.tres"]
+
+[params]
+

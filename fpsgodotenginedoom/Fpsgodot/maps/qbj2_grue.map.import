@@ -1,0 +1,14 @@
+[remap]
+
+importer="func_godot.map"
+type="Resource"
+uid="uid://b4k12cj6wegsp"
+path="res://.godot/imported/qbj2_grue.map-d8c0e586281d6c4342b341dc6405c1d0.tres"
+
+[deps]
+
+source_file="res://maps/qbj2_grue.map"
+dest_files=["res://.godot/imported/qbj2_grue.map-d8c0e586281d6c4342b341dc6405c1d0.tres"]
+
+[params]
+

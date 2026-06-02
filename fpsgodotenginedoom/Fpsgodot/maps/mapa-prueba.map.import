@@ -1,0 +1,14 @@
+[remap]
+
+importer="func_godot.map"
+type="Resource"
+uid="uid://di8mjrpuhv3vt"
+path="res://.godot/imported/mapa-prueba.map-88bb35cb449be8c5bcac67790a0432a4.tres"
+
+[deps]
+
+source_file="res://maps/mapa-prueba.map"
+dest_files=["res://.godot/imported/mapa-prueba.map-88bb35cb449be8c5bcac67790a0432a4.tres"]
+
+[params]
+

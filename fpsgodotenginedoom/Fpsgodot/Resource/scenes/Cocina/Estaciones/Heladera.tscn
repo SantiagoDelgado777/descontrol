@@ -1,0 +1,21 @@
+[gd_scene load_steps=4 format=3 uid="uid://cl1xungbcnq46"]
+
+[ext_resource type="Script" uid="uid://byti284nkkoie" path="res://Resource/scenes/Cocina/Estaciones/Heladera.gd" id="1_goefm"]
+[ext_resource type="Texture2D" uid="uid://c7pd0eollpp47" path="res://Resource/assets/SPRITES/COCINA/heladera.png" id="2_mtjfl"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_f65b4"]
+size = Vector2(34, 72)
+
+[node name="Heladera" type="Area2D"]
+scale = Vector2(2, 2)
+collision_mask = 16
+script = ExtResource("1_goefm")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+scale = Vector2(2, 2)
+texture = ExtResource("2_mtjfl")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(1, 5)
+scale = Vector2(2, 2)
+shape = SubResource("RectangleShape2D_f65b4")

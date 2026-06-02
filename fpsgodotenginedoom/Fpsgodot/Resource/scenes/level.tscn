@@ -1,0 +1,118 @@
+[gd_scene load_steps=7 format=3 uid="uid://b315srrvfyhb7"]
+
+[ext_resource type="Script" uid="uid://dsgptf8x3a5wt" path="res://Resource/scripts/level.gd" id="1_ew4tt"]
+[ext_resource type="PackedScene" uid="uid://c75880ysrtur" path="res://Resource/scenes/2D/Enemys/enemy_2d.tscn" id="2_8bl01"]
+[ext_resource type="PackedScene" uid="uid://dg16rgmy4jff" path="res://Resource/scenes/gui.tscn" id="2_s2gd8"]
+[ext_resource type="Texture2D" uid="uid://nkskwt2d0nv7" path="res://Resource/assets/images/2D/background/level1_bg.png" id="3_s2gd8"]
+[ext_resource type="PackedScene" uid="uid://dj1fcuyh7gjo6" path="res://Resource/scenes/player2D.tscn" id="6_p2qtq"]
+
+[sub_resource type="Curve2D" id="Curve2D_p2qtq"]
+_data = {
+"points": PackedVector2Array(0, 0, 0, 0, 380.314, 35.8633, 0, 0, 0, 0, 570.406, 45.6021, 0, 0, 0, 0, 599.099, 83.008, 0, 0, 0, 0, 446.667, 94.0748, 0, 0, 0, 0, 282.578, 90.0907, 0, 0, 0, 0, 260.161, 54.8982, 0, 0, 0, 0, 381.21, 34.9779)
+}
+point_count = 7
+
+[node name="Level" type="Node2D" groups=["Level"]]
+script = ExtResource("1_ew4tt")
+
+[node name="GUI" type="CanvasLayer" parent="."]
+visible = false
+
+[node name="Settings" type="Node" parent="."]
+
+[node name="MusicBG" type="AudioStreamPlayer" parent="Settings"]
+volume_db = -12.435
+autoplay = true
+
+[node name="Timer" type="Timer" parent="Settings"]
+autostart = true
+
+[node name="Timer2" type="Timer" parent="Settings"]
+wait_time = 60.0
+autostart = true
+
+[node name="Timer3" type="Timer" parent="Settings"]
+wait_time = 60.0
+one_shot = true
+autostart = true
+
+[node name="BackGround" type="Node" parent="."]
+
+[node name="ParallaxBackground" type="ParallaxBackground" parent="BackGround"]
+visible = false
+
+[node name="ParallaxLayer" type="ParallaxLayer" parent="BackGround/ParallaxBackground"]
+motion_mirroring = Vector2(639, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="BackGround/ParallaxBackground/ParallaxLayer"]
+position = Vector2(2, -39)
+scale = Vector2(0.771739, 1.44134)
+texture = ExtResource("3_s2gd8")
+centered = false
+
+[node name="Stars" type="ParallaxBackground" parent="BackGround"]
+
+[node name="ParallaxLayer" type="ParallaxLayer" parent="BackGround/Stars"]
+
+[node name="Sprite2D" type="Sprite2D" parent="BackGround/Stars/ParallaxLayer"]
+centered = false
+
+[node name="Planet_1" type="ParallaxBackground" parent="BackGround"]
+visible = false
+
+[node name="ParallaxLayer" type="ParallaxLayer" parent="BackGround/Planet_1"]
+
+[node name="Sprite2D" type="Sprite2D" parent="BackGround/Planet_1/ParallaxLayer"]
+centered = false
+
+[node name="Planet_2" type="ParallaxBackground" parent="BackGround"]
+visible = false
+
+[node name="ParallaxLayer" type="ParallaxLayer" parent="BackGround/Planet_2"]
+
+[node name="Sprite2D" type="Sprite2D" parent="BackGround/Planet_2/ParallaxLayer"]
+centered = false
+offset = Vector2(272, 0)
+flip_v = true
+
+[node name="PathSpawn" type="Path2D" parent="."]
+position = Vector2(-69.145, -73.0306)
+scale = Vector2(1.11525, 4.51801)
+curve = SubResource("Curve2D_p2qtq")
+
+[node name="PathFollow" type="PathFollow2D" parent="PathSpawn" groups=["Level"]]
+position = Vector2(380.314, 35.8633)
+rotation = 0.0511873
+
+[node name="Player" parent="." instance=ExtResource("6_p2qtq")]
+position = Vector2(65, 235)
+
+[node name="GUI2" parent="." instance=ExtResource("2_s2gd8")]
+
+[node name="StartSound" type="AudioStreamPlayer2D" parent="."]
+volume_db = -12.093
+
+[node name="SpawnTimer" type="Timer" parent="."]
+
+[node name="LevelTimer" type="Timer" parent="."]
+
+[node name="WaveTimer" type="Timer" parent="."]
+
+[node name="ParallaxBackground" type="ParallaxBackground" parent="."]
+
+[node name="ParallaxLayer" type="ParallaxLayer" parent="ParallaxBackground"]
+motion_mirroring = Vector2(353, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer"]
+scale = Vector2(1, 1.00473)
+texture = ExtResource("3_s2gd8")
+centered = false
+
+[node name="Enemy2D" parent="." instance=ExtResource("2_8bl01")]
+position = Vector2(500, 197)
+
+[connection signal="tree_entered" from="Settings/MusicBG" to="." method="_on_music_bg_tree_entered"]
+[connection signal="timeout" from="Settings/Timer" to="." method="_on_timer_timeout"]
+[connection signal="timeout" from="Settings/Timer2" to="." method="_on_timer_2_timeout"]
+[connection signal="timeout" from="Settings/Timer3" to="." method="_on_timer_3_timeout"]
+[connection signal="timeout" from="SpawnTimer" to="." method="_on_spawn_timer_timeout"]

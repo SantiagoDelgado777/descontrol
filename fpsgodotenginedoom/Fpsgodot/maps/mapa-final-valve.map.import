@@ -1,0 +1,14 @@
+[remap]
+
+importer="func_godot.map"
+type="Resource"
+uid="uid://b1xbstr7jxfvx"
+path="res://.godot/imported/mapa-final-valve.map-65ecc5946bf06478ab9aa54b18b474da.tres"
+
+[deps]
+
+source_file="res://maps/mapa-final-valve.map"
+dest_files=["res://.godot/imported/mapa-final-valve.map-65ecc5946bf06478ab9aa54b18b474da.tres"]
+
+[params]
+

@@ -1,0 +1,14 @@
+[remap]
+
+importer="func_godot.map"
+type="Resource"
+uid="uid://blj7dhk7k2i3u"
+path="res://.godot/imported/qbj2_magnetbox.map-b4860b90d4c859327f1c824867b83108.tres"
+
+[deps]
+
+source_file="res://maps/qbj2_magnetbox.map"
+dest_files=["res://.godot/imported/qbj2_magnetbox.map-b4860b90d4c859327f1c824867b83108.tres"]
+
+[params]
+

@@ -1,0 +1,15 @@
+[gd_scene load_steps=3 format=3 uid="uid://chmk7xfb5l585"]
+
+[ext_resource type="PackedScene" uid="uid://bryh8v6sk63g6" path="res://Resource/scenes/infiernolaboral/enemy_base.tscn" id="1_6ua0r"]
+[ext_resource type="Script" uid="uid://cth8li5c5wwsn" path="res://Resource/scripts/enemies/types/npc_inofensivo.gd" id="2_6ua0r"]
+
+[node name="BasicEnemy" instance=ExtResource("1_6ua0r")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+collision_layer = 1
+collision_mask = 6
+script = ExtResource("2_6ua0r")
+
+[node name="AnimatedSprite3D" parent="." index="0"]
+transform = Transform3D(0.5, 0, 0, 0, 0.5, 0, 0, 0, 0.5, 0, 0.82545304, 0)
+billboard = 1
+animation = &"basic_walk"

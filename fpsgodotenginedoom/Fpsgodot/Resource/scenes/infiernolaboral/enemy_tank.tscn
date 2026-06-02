@@ -1,0 +1,16 @@
+[gd_scene load_steps=4 format=3 uid="uid://0g50tvcjqvef"]
+
+[ext_resource type="PackedScene" uid="uid://bryh8v6sk63g6" path="res://Resource/scenes/infiernolaboral/enemy_base.tscn" id="1_base"]
+[ext_resource type="Script" uid="uid://bss6avrlaaej" path="res://Resource/scripts/enemies/types/tank_enemy.gd" id="2_script"]
+[ext_resource type="SpriteFrames" uid="uid://jcpnxm7fmvbr" path="res://Resource/scenes/infiernolaboral/enemy_basic.tres" id="3_6xsja"]
+
+[node name="TankEnemy" instance=ExtResource("1_base")]
+collision_layer = 1
+collision_mask = 6
+script = ExtResource("2_script")
+
+[node name="AnimatedSprite3D" parent="." index="0"]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 0, 2.0838027, 0)
+sprite_frames = ExtResource("3_6xsja")
+animation = &"tank_"
+frame_progress = 0.0

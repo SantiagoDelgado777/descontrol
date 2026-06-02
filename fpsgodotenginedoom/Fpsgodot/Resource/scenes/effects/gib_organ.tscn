@@ -1,0 +1,21 @@
+[gd_scene load_steps=6 format=3 uid="uid://b4paisddrkelx"]
+
+[ext_resource type="Script" uid="uid://476t1wejnjrb" path="res://Resource/scripts/Effects/OptimizedGoreSystem.gd" id="1_5ayb6"]
+[ext_resource type="Texture2D" uid="uid://cdwymbp1tsvt7" path="res://textures/gore/organ_sheet.png" id="1_l1s5s"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_l1s5s"]
+albedo_texture = ExtResource("1_l1s5s")
+
+[sub_resource type="QuadMesh" id="QuadMesh_wxeep"]
+material = SubResource("StandardMaterial3D_l1s5s")
+size = Vector2(50, 50)
+
+[sub_resource type="MultiMesh" id="MultiMesh_h0wvi"]
+mesh = SubResource("QuadMesh_wxeep")
+
+[node name="GibChunk" type="MultiMeshInstance3D"]
+multimesh = SubResource("MultiMesh_h0wvi")
+script = ExtResource("1_5ayb6")
+lifetime = 1.2
+particle_count = 4
+gib_type = "organ"

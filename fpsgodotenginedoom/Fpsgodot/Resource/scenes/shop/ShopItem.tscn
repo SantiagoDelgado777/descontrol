@@ -1,0 +1,117 @@
+[gd_scene load_steps=6 format=3 uid="uid://dmyin28ckjhpr"]
+
+[ext_resource type="Script" uid="uid://bvuqaynnmjhln" path="res://Resource/scripts/Systems/ShopItem.gd" id="1_us3kl"]
+[ext_resource type="LabelSettings" uid="uid://cacfok87gvcvw" path="res://Resource/font/labelsetting/shoitemlabel.tres" id="2_200jb"]
+
+[sub_resource type="Animation" id="Animation_200jb"]
+resource_name = "close"
+
+[sub_resource type="Animation" id="Animation_us3kl"]
+resource_name = "open"
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_hskkf"]
+_data = {
+&"close": SubResource("Animation_200jb"),
+&"open": SubResource("Animation_us3kl")
+}
+
+[node name="ShopItem" type="Panel"]
+custom_minimum_size = Vector2(200, 125)
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -100.0
+offset_top = -62.5
+offset_right = 100.0
+offset_bottom = 63.19348
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(1.8580564, 2.9142215)
+size_flags_horizontal = 4
+size_flags_vertical = 4
+script = ExtResource("1_us3kl")
+
+[node name="TextureRect" type="TextureRect" parent="."]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Background" type="ColorRect" parent="."]
+layout_mode = 0
+offset_left = 1.0
+offset_top = 2.5
+offset_right = 627.0965
+offset_bottom = 282.5
+scale = Vector2(0.58263767, 0.44204715)
+color = Color(0.32172796, 0.32172796, 0.32172796, 0.3372549)
+
+[node name="GlowEffect" type="ColorRect" parent="."]
+layout_mode = 0
+offset_top = 1.5
+offset_right = 342.0
+offset_bottom = 282.5
+scale = Vector2(1.0528104, 0.43580756)
+color = Color(1, 1, 1, 0.14902)
+
+[node name="Highlight" type="ColorRect" parent="."]
+layout_mode = 0
+offset_left = 1.7558289
+offset_top = 124.3235
+offset_right = 121.441925
+offset_bottom = 174.22148
+scale = Vector2(3.0267594, -2.4443364)
+color = Color(0.31431612, 0.31431612, 0.3143161, 0.2784314)
+
+[node name="HBoxContainer" type="HBoxContainer" parent="."]
+custom_minimum_size = Vector2(200, 256)
+layout_mode = 0
+offset_left = 1.0
+offset_top = 1.5
+offset_right = 349.0
+offset_bottom = 287.53174
+scale = Vector2(1.3705965, 0.42450222)
+
+[node name="ItemIcon" type="TextureRect" parent="HBoxContainer"]
+layout_mode = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="HBoxContainer"]
+custom_minimum_size = Vector2(64, 125)
+layout_mode = 2
+
+[node name="ItemNameLabel" type="Label" parent="HBoxContainer/VBoxContainer"]
+layout_mode = 2
+text = "name"
+label_settings = ExtResource("2_200jb")
+
+[node name="ItemDescriptionLabel" type="Label" parent="HBoxContainer/VBoxContainer"]
+layout_mode = 2
+text = "descrip"
+label_settings = ExtResource("2_200jb")
+
+[node name="ItemPriceLabel" type="Label" parent="HBoxContainer/VBoxContainer"]
+layout_mode = 2
+text = "price"
+label_settings = ExtResource("2_200jb")
+
+[node name="ItemStockLabel" type="Label" parent="HBoxContainer/VBoxContainer"]
+layout_mode = 2
+text = "stock"
+label_settings = ExtResource("2_200jb")
+
+[node name="ActionButton" type="Button" parent="HBoxContainer"]
+custom_minimum_size = Vector2(32, 32)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 0
+text = "action"
+
+[node name="HoverSound" type="AudioStreamPlayer" parent="."]
+
+[node name="ClickSound" type="AudioStreamPlayer" parent="."]
+
+[node name="PulseAnimation" type="AnimationPlayer" parent="."]
+libraries = {
+&"": SubResource("AnimationLibrary_hskkf")
+}

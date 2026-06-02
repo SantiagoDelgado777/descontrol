@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://gb1bn7l1l4p2"]
+
+[ext_resource type="Script" uid="uid://bv6qbd31l5nv7" path="res://Resource/scripts/InventorySystem.gd" id="1_jyinv"]
+
+[node name="InventorySystem" type="Node"]
+script = ExtResource("1_jyinv")

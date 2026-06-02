@@ -1,0 +1,26 @@
+[gd_scene load_steps=6 format=3 uid="uid://bvit2f43a3nj6"]
+
+[ext_resource type="Script" uid="uid://bihcvhd7elmhn" path="res://Resource/scripts/Systems/DamageAreaUniversal.gd" id="1_yrowo"]
+[ext_resource type="Texture2D" uid="uid://1mrok52buwff" path="res://textures/0.1/Red/texture_05.png" id="2_cw4lp"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_cw4lp"]
+size = Vector3(128, 1, 128)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_np74p"]
+albedo_texture = ExtResource("2_cw4lp")
+uv1_scale = Vector3(100, 100, 100)
+
+[sub_resource type="BoxMesh" id="BoxMesh_np74p"]
+material = SubResource("StandardMaterial3D_np74p")
+size = Vector3(128, 1, 128)
+
+[node name="Damage" type="Area3D"]
+collision_layer = 2
+collision_mask = 7
+script = ExtResource("1_yrowo")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+shape = SubResource("BoxShape3D_cw4lp")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="."]
+mesh = SubResource("BoxMesh_np74p")

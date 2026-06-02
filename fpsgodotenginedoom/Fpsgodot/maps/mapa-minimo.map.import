@@ -1,0 +1,14 @@
+[remap]
+
+importer="func_godot.map"
+type="Resource"
+uid="uid://coboj16wmu2ye"
+path="res://.godot/imported/mapa-minimo.map-12cf1d50847e23d0606c127c7f439a78.tres"
+
+[deps]
+
+source_file="res://maps/mapa-minimo.map"
+dest_files=["res://.godot/imported/mapa-minimo.map-12cf1d50847e23d0606c127c7f439a78.tres"]
+
+[params]
+

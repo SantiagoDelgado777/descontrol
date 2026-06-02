@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://yvb8ktpelk0w"]
+
+[ext_resource type="Script" uid="uid://j804bx3nurik" path="res://Resource/scripts/MovementController.gd" id="1_86ix0"]
+
+[node name="MovementController" type="Node"]
+script = ExtResource("1_86ix0")

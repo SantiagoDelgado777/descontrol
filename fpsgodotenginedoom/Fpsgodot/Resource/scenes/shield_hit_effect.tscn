@@ -1,0 +1,30 @@
+[gd_scene load_steps=5 format=3 uid="uid://dq288qmw05xn2"]
+
+[ext_resource type="Script" uid="uid://cxrykwqy5jcec" path="res://Resource/scripts/hit.gd" id="1_tmk4c"]
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_tmk4c"]
+spread = 180.0
+initial_velocity_min = 5.0
+initial_velocity_max = 8.0
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ox136"]
+albedo_color = Color(0, 0.528929, 0.637291, 1)
+billboard_mode = 3
+particles_anim_h_frames = 1
+particles_anim_v_frames = 1
+particles_anim_loop = false
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_26rrs"]
+material = SubResource("StandardMaterial3D_ox136")
+size = Vector2(0.1, 0.1)
+orientation = 2
+
+[node name="shield_hit_effect" type="Node3D"]
+script = ExtResource("1_tmk4c")
+
+[node name="GPUParticles3D" type="GPUParticles3D" parent="."]
+emitting = false
+one_shot = true
+explosiveness = 1.0
+process_material = SubResource("ParticleProcessMaterial_tmk4c")
+draw_pass_1 = SubResource("PlaneMesh_26rrs")

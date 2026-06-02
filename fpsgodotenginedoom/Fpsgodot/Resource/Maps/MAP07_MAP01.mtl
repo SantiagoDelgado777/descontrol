@@ -1,0 +1,23 @@
+# MTL for MAP07.wad, map MAP01
+# Created by Ultimate Doom Builder 3.0.0.4241
+
+newmtl COMPUTE3
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doommaps\COMPUTE3.png
+
+newmtl SLADRIP1
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doommaps\SLADRIP1.png
+
+newmtl STARTAN2
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doommaps\STARTAN2.png
+
+newmtl CEIL3_5
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doommaps\CEIL3_5.png
+
+newmtl CEIL4_3
+Kd 1.0 1.0 1.0
+map_Kd C:\Users\santi\Documents\doommaps\CEIL4_3.png
+
